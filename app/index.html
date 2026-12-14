@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADR Explorer</title>
+<style>
+:root{--bg:#0d1722;--bg2:#12202e;--card:#162738;--line:#26394d;--ink:#eaf1f7;--ink2:#9db0c2;--accent:#3fd0c9;--flag:#ffb454;--neg:#7d8b99;--ill:#6aa9ff;--glow:rgba(63,208,201,.18)}
+@media (prefers-color-scheme:light){:root{--bg:#f3f6f9;--bg2:#e9eff5;--card:#ffffff;--line:#d5dee7;--ink:#0f1c29;--ink2:#566a7d;--accent:#0c8f89;--flag:#c26a00;--neg:#7d8b99;--ill:#2468c8;--glow:rgba(12,143,137,.14)}}
+*{box-sizing:border-box}html,body{height:100%}
+html{background:var(--bg)}
+body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,var(--glow),transparent 60%) no-repeat fixed;color:var(--ink);font:16px/1.55 "Segoe UI Variable","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;display:flex;flex-direction:column;min-height:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+.top{display:flex;align-items:center;gap:18px;padding:16px 20px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.02em}.brand b{color:var(--accent)}
+.rail{display:flex;gap:6px;flex:1;min-width:220px;max-width:640px;margin-left:auto}
+.rail i{flex:1;height:5px;border-radius:9px;background:var(--line);transition:background .4s}.rail i.done{background:var(--accent);opacity:.55}.rail i.now{background:var(--accent)}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:10px 20px 30px}
+.stage{width:100%;max-width:880px;animation:in .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.kicker{color:var(--accent);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+h1{font:600 clamp(1.7rem,4.4vw,2.7rem)/1.15 Georgia,"Iowan Old Style","Times New Roman",serif;margin:6px 0 10px;letter-spacing:-.01em}
+.lead{color:var(--ink2);margin:0 0 22px;max-width:60ch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 18px 50px rgba(0,0,0,.18)}
+.foot{position:sticky;bottom:0;display:flex;gap:12px;align-items:center;padding:14px 20px;background:linear-gradient(transparent,var(--bg) 40%)}
+.foot .sp{flex:1}.foot .lab{color:var(--ink2);font-size:.85rem}
+.btn{border:0;border-radius:12px;padding:12px 22px;background:var(--accent);color:#04201f;font-weight:700;transition:transform .15s,opacity .2s}.btn:hover:not(:disabled){transform:translateY(-1px)}.btn:disabled{opacity:.35;cursor:default}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:600}
+.link{background:none;border:0;color:var(--accent);padding:0;text-decoration:underline;text-underline-offset:3px}
+.pick{position:relative}.pick input{width:100%;font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:1.15rem;outline:none;transition:border-color .2s,box-shadow .2s}
+.pick input:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--glow)}
+.sug{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;z-index:5;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.sug div{padding:10px 18px;display:flex;justify-content:space-between;gap:12px;cursor:pointer}.sug div.on,.sug div:hover{background:var(--bg2)}.sug small{color:var(--ink2)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.chip{border:1px solid var(--line);background:transparent;border-radius:99px;padding:6px 14px;color:var(--ink2);transition:all .2s}.chip:hover{border-color:var(--accent);color:var(--ink)}
+.proc{display:flex;align-items:center;gap:14px;color:var(--ink2);margin:6px 0 14px}
+.ring{width:22px;height:22px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--accent);animation:sp .8s linear infinite;flex:none}@keyframes sp{to{transform:rotate(360deg)}}
+.pbar{height:4px;background:var(--line);border-radius:9px;overflow:hidden;flex:1;min-width:60px}.pbar i{display:block;height:100%;width:0;background:var(--accent);transition:width linear}
+.reveal{animation:in .5s cubic-bezier(.2,.7,.2,1)}
+.big{font:600 clamp(2.4rem,8vw,4.4rem)/1 Georgia,serif;color:var(--accent);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.stat .v{font:600 2rem/1.1 Georgia,serif;font-variant-numeric:tabular-nums}.stat .l{color:var(--ink2);font-size:.88rem}
+.box{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;white-space:pre-wrap;word-wrap:break-word;max-height:300px;overflow:auto}
+.meta{color:var(--ink2);font-size:.85rem;margin:10px 0 8px}
+.hl{border-radius:5px;padding:0 3px;transition:background .35s,color .35s,box-shadow .35s}.hl.on.yes{background:var(--flag);color:#1b1000;box-shadow:0 0 0 3px var(--glow)}.hl.on.neg{background:var(--line);color:var(--neg);text-decoration:line-through}.hl.on.ill{background:var(--ill);color:#06172e}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--ink2);margin:10px 0}.legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.legend .y::before{background:var(--flag)}.legend .n::before{background:var(--neg)}.legend .i::before{background:var(--ill)}
+.found{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;min-height:34px}.pill{border-radius:99px;padding:5px 13px;font-size:.88rem;border:1px solid var(--line);animation:pop .35s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+.pill.yes{border-color:var(--flag);color:var(--flag)}.pill.neg{color:var(--neg);text-decoration:line-through}.pill.ill{border-color:var(--ill);color:var(--ill)}
+.gauge{width:100%;max-width:420px;margin:0 auto;display:block}.needle{transform-origin:150px 150px;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.meter{height:14px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);overflow:hidden}.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--flag));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.fun{display:grid;grid-template-columns:minmax(120px,230px) 1fr 70px;gap:12px;align-items:center;margin:11px 0}.fun .t{height:22px;background:var(--bg2);border-radius:7px;overflow:hidden}.fun .t i{display:block;height:100%;width:0;background:var(--accent);opacity:.75;transition:width .5s cubic-bezier(.2,.8,.2,1)}.fun .t i.hi{background:var(--flag);opacity:1}.fun .n{text-align:right;font-variant-numeric:tabular-nums}
+.rows .r{display:grid;grid-template-columns:minmax(110px,190px) 1fr 70px;gap:12px;align-items:center;margin:9px 0}.rows .t{height:12px;background:var(--bg2);border-radius:9px;overflow:hidden}.rows .t i{display:block;height:100%;width:0;background:var(--flag);transition:width .5s cubic-bezier(.2,.8,.2,1)}.rows .n{text-align:right}
+.note{color:var(--ink2);font-size:.88rem;margin-top:14px}.warn{border-left:3px solid var(--flag);padding:8px 12px;color:var(--ink2);font-size:.88rem;margin-top:14px;background:var(--bg2);border-radius:0 8px 8px 0}
+.rev{border-top:1px solid var(--line);padding:14px 0}.rev:first-child{border-top:0}
+input.t,textarea,select{width:100%;font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}textarea{min-height:130px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>*{flex:1 1 170px;min-width:0}.row>.btn{flex:0 0 auto}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:600px){.fun{grid-template-columns:100px 1fr 54px}.rows .r{grid-template-columns:90px 1fr 54px}.rail{order:3;flex-basis:100%;max-width:none}}
+</style></head><body>
+<div class="top"><div class="brand">ADR <b>Explorer</b></div><nav class="rail" id="rail"></nav></div>
+<main><section class="stage" id="stage"></section></main>
+<div class="foot"><button class="btn ghost" id="back">Back</button><span class="sp"></span><span class="lab" id="lab"></span><button class="btn" id="next">Start</button></div>
+<script>
+const $=id=>document.getElementById(id);
+const REDUCE=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sleep=ms=>new Promise(r=>setTimeout(r,REDUCE?0:ms));
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function clear(n){while(n.firstChild)n.removeChild(n.firstChild)}
+async function api(p,o){const r=await fetch(p,o);const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);return j}
+const dec=t=>new DOMParser().parseFromString(String(t==null?'':t),'text/html').documentElement.textContent;
+const f=(x,d)=>x==null?'-':Number(x).toFixed(d);
+function count(node,to,ms,dec){if(REDUCE){node.textContent=dec?to.toFixed(dec):Math.round(to).toLocaleString();return}
+  const t0=performance.now();(function s(t){const k=Math.min(1,(t-t0)/ms),e=1-Math.pow(1-k,3),v=to*e;node.textContent=dec?v.toFixed(dec):Math.round(v).toLocaleString();if(k<1)requestAnimationFrame(s)})(t0)}
+function head(kicker,title,lead){const s=$('stage');clear(s);s.style.animation='none';void s.offsetWidth;s.style.animation='';s.appendChild(el('div','kicker',kicker));s.appendChild(el('h1',null,title));if(lead)s.appendChild(el('p','lead',lead));return s}
+let TOKEN=0;
+async function proc(stage,msg,ms){const my=TOKEN;const w=el('div','proc');w.appendChild(el('div','ring'));w.appendChild(el('span',null,msg));const b=el('div','pbar');const i=el('i');b.appendChild(i);w.appendChild(b);stage.appendChild(w);
+  const d=REDUCE?0:(V.has(S.step)?Math.min(350,ms):ms);i.style.transitionDuration=d+'ms';requestAnimationFrame(()=>requestAnimationFrame(()=>{i.style.width='100%'}));await sleep(d);w.remove();return my===TOKEN}
+const NAMES=['Choose','Collect','Clean','Sentiment','Find','Classify','Scale up','Result'];
+const S={step:0,drug:'',names:[],data:null,i:0,extra:''};const V=new Set();
+function rail(){const r=$('rail');clear(r);if(S.step===0||S.extra){r.style.visibility='hidden';return}r.style.visibility='visible';for(let k=1;k<NAMES.length;k++){const i=el('i',k<S.step?'done':k===S.step?'now':'');i.title=NAMES[k];r.appendChild(i)}}
+function foot(){$('back').style.visibility=(S.step===0&&!S.extra)?'hidden':'visible';const n=$('next');
+  if(S.extra){n.textContent='Back to result';$('lab').textContent='';n.disabled=false;return}
+  n.textContent=S.step===0?'Start':S.step===7?'Choose another drug':'Next: '+NAMES[S.step+1];$('lab').textContent=S.step>0?'Step '+S.step+' of 7 - '+NAMES[S.step]:''}
+async function go(k){TOKEN++;S.step=k;S.extra='';rail();foot();try{await SCREENS[k]()}catch(e){head('','Something went wrong',e.message);$('next').disabled=false}V.add(k)}
+
+async function s0(){
+  const st=head('ADR surveillance on patient reviews','Which medicine shall we look at?','Pick a drug from '+S.names.length.toLocaleString()+' in the Drugs.com review data. We will follow its reviews step by step, from raw text to the final result.');
+  const p=el('div','pick');const inp=el('input');inp.placeholder='Start typing, for example Sertraline';inp.autocomplete='off';inp.value=S.drug||'';p.appendChild(inp);
+  const sug=el('div','sug');sug.hidden=true;p.appendChild(sug);st.appendChild(p);
+  st.appendChild(el('div','note','Most reviewed:'));const ch=el('div','chips');st.appendChild(ch);let sel=-1,list=[];
+  function pick(n){S.drug=n;inp.value=n;sug.hidden=true;$('next').disabled=false}
+  function upd(){const q=inp.value.trim().toLowerCase();S.drug='';$('next').disabled=true;sel=-1;if(!q){sug.hidden=true;return}
+    list=S.names.filter(d=>d.name.toLowerCase().includes(q)).sort((a,b)=>(b.name.toLowerCase().startsWith(q))-(a.name.toLowerCase().startsWith(q))||b.n-a.n).slice(0,8);
+    const ex=S.names.find(d=>d.name.toLowerCase()===q);if(ex){S.drug=ex.name;$('next').disabled=false}
+    clear(sug);list.forEach(d=>{const r=el('div');r.appendChild(el('span',null,d.name));r.appendChild(el('small',null,d.n.toLocaleString()+' reviews'));r.onmousedown=e=>{e.preventDefault();pick(d.name)};sug.appendChild(r)});sug.hidden=!list.length}
+  inp.addEventListener('input',upd);inp.addEventListener('keydown',e=>{const rows=[...sug.children];
+    if(e.key==='ArrowDown'&&rows.length){sel=(sel+1)%rows.length;rows.forEach((r,i)=>r.classList.toggle('on',i===sel));e.preventDefault()}
+    else if(e.key==='ArrowUp'&&rows.length){sel=(sel-1+rows.length)%rows.length;rows.forEach((r,i)=>r.classList.toggle('on',i===sel));e.preventDefault()}
+    else if(e.key==='Enter'){if(sel>=0&&list[sel])pick(list[sel].name);if(S.drug)next();e.preventDefault()}});
+  inp.addEventListener('blur',()=>setTimeout(()=>{sug.hidden=true},120));
+  S.names.slice(0,6).forEach(d=>{const c=el('button','chip',d.name+'  '+d.n.toLocaleString());c.onclick=()=>pick(d.name);ch.appendChild(c)});
+  $('next').disabled=!S.drug;inp.focus();
+}
+async function s1(){
+  const st=head('Step 1 of 7','Collecting the reviews','Every review of '+S.drug+' in the dataset, exactly as patients wrote them.');
+  const my=TOKEN;$('next').disabled=true;
+  if(!await proc(st,'Reading '+S.drug+' from the review table...',450))return;
+  const data=await api('/api/walkthrough?drug='+encodeURIComponent(S.drug)+'&i='+S.i);
+  if(my!==TOKEN)return;S.data=data;
+  const d=S.data,pr=d.profile,box=el('div','panel reveal');
+  const g=el('div','grid');const big=el('div','stat');const v=el('div','big','0');big.appendChild(v);big.appendChild(el('div','l','reviews of '+d.drug));g.appendChild(big);
+  const s2=el('div','stat');s2.appendChild(el('div','v',f(pr.mean_rating,2)+' / 10'));s2.appendChild(el('div','l','average rating'));g.appendChild(s2);
+  const s3=el('div','stat');s3.appendChild(el('div','v',String(pr.date_min||'').slice(0,4)+' - '+String(pr.date_max||'').slice(0,4)));s3.appendChild(el('div','l','years covered'));g.appendChild(s3);
+  box.appendChild(g);count(v,pr.n_reviews,700);
+  box.appendChild(el('div','note','Used for: '+pr.conditions.slice(0,4).map(c=>c.condition).join(', ')));st.appendChild(box);
+  const ex=d.example,rb=el('div','panel reveal');rb.style.marginTop='16px';rb.appendChild(el('div','meta','One of them (#'+ex.uniqueID+', '+ex.date+', '+ex.condition+', rated '+f(ex.rating,0)+'/10)'));rb.appendChild(el('div','box',dec(ex.raw)));
+  const b=el('button','link','Show a different review');b.onclick=async()=>{S.i++;V.delete(1);await go(1)};const w=el('div','note');w.appendChild(b);rb.appendChild(w);st.appendChild(rb);$('next').disabled=false;
+}
+async function s2(){
+  const e=S.data.example,st=head('Step 2 of 7','Cleaning the text','Symbols and spelling are made consistent so the same word always looks the same.');
+  $('next').disabled=true;const rb=el('div','panel');rb.appendChild(el('div','meta','Before'));rb.appendChild(el('div','box',dec(e.raw)));st.appendChild(rb);
+  if(!await proc(st,'Normalising quotes, symbols and case...',500))return;
+  const my=TOKEN,ab=el('div','panel reveal');ab.style.marginTop='14px';ab.appendChild(el('div','meta','After'));const bx=el('div','box');ab.appendChild(bx);st.appendChild(ab);
+  const words=e.light.split(' ');
+  if(!REDUCE){for(let i=0;i<words.length&&my===TOKEN;i+=3){bx.textContent=words.slice(0,i+3).join(' ');await sleep(Math.max(8,450/Math.max(1,words.length/3)))}}
+  if(my!==TOKEN)return;bx.textContent=e.light;
+  ab.appendChild(el('div','note','For the classifier a stricter version is made (stop words and punctuation removed): '+e.clean.slice(0,220)+(e.clean.length>220?'...':'')));$('next').disabled=false;
+}
+function gaugeSVG(){const ns='http://www.w3.org/2000/svg';const s=document.createElementNS(ns,'svg');s.setAttribute('viewBox','0 0 300 175');s.setAttribute('class','gauge');
+  s.innerHTML='<defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#ff7a6b"/><stop offset=".5" stop-color="#9db0c2"/><stop offset="1" stop-color="#3fd0c9"/></linearGradient></defs><path d="M20 150 A130 130 0 0 1 280 150" fill="none" stroke="url(#gg)" stroke-width="16" stroke-linecap="round" opacity=".9"/><g class="needle" id="nd" style="transform:rotate(-90deg)"><line x1="150" y1="150" x2="150" y2="42" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="150" cy="150" r="9" fill="currentColor"/></g><text x="20" y="172" fill="currentColor" font-size="11" opacity=".7">negative</text><text x="280" y="172" fill="currentColor" font-size="11" text-anchor="end" opacity=".7">positive</text>';return s}
+function needAnalysis(st){const a=S.data.analysis;if(!a){st.appendChild(el('p','note','Models are not loaded: '+S.data.analysis_error));$('next').disabled=false}return a}
+async function s3(){
+  const e=S.data.example,st=head('Step 3 of 7','Reading the tone','A language tool (TextBlob) scores how positive or negative the wording is, from -1 to +1.');
+  const a=needAnalysis(st);if(!a)return;
+  $('next').disabled=true;if(!await proc(st,'Scoring the wording...',400))return;
+  const p=el('div','panel reveal');p.style.textAlign='center';p.appendChild(gaugeSVG());st.appendChild(p);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{$('nd').style.transform='rotate('+(a.polarity*90)+'deg)'}));
+  const v=el('div','big','0.00');v.style.fontSize='2.6rem';p.appendChild(v);
+  if(REDUCE)v.textContent=f(a.polarity,2);else{const t0=performance.now();(function s(t){const k=Math.min(1,(t-t0)/650);v.textContent=f(a.polarity*(1-Math.pow(1-k,3)),2);if(k<1)requestAnimationFrame(s)})(t0)}
+  p.appendChild(el('div','lead','Tone: '+a.sentiment+'. The patient rated this drug '+f(e.rating,0)+' out of 10.'));
+  p.appendChild(el('div','note','A rough guide only: a review can sound upbeat and still describe a side effect.'));$('next').disabled=false;
+}
+function mkHighlight(box,text,mentions){
+  const spans=[];const forms=[...new Set(mentions.map(m=>m.surface_form))].sort((a,b)=>b.length-a.length);
+  if(!forms.length){box.textContent=text;return spans}
+  const re=new RegExp('\\b('+forms.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b','gi');
+  const pool={};mentions.forEach(m=>{const k=m.surface_form.toLowerCase();(pool[k]=pool[k]||[]).push(m)});
+  let last=0,m;while((m=re.exec(text))!==null){box.appendChild(document.createTextNode(text.slice(last,m.index)));
+    const q=pool[m[0].toLowerCase()]||[];const men=q.length>1?q.shift():q[0];const k=!men?'yes':men.negated?'neg':men.matches_condition?'ill':'yes';
+    const sp=el('span','hl '+k,m[0]);sp.dataset.k=k;sp.dataset.adr=men?men.canonical_adr:m[0];box.appendChild(sp);spans.push(sp);last=m.index+m[0].length}
+  box.appendChild(document.createTextNode(text.slice(last)));return spans}
+async function s4(){
+  const st=head('Step 4 of 7','Looking for side-effect wording','A hand-checked word list of 80 side effects is searched, then each hit is tested: is it negated, or is it just the illness itself?');
+  const a=needAnalysis(st);if(!a)return;
+  $('next').disabled=true;const p=el('div','panel');const bx=el('div','box');p.appendChild(bx);const spans=mkHighlight(bx,a.review_light,a.mentions);
+  const lg=el('div','legend');[['y','counted as a potential side effect'],['n','negated ("no nausea"): not counted'],['i','the illness itself: not counted']].forEach(([c,t])=>lg.appendChild(el('span',c,t)));p.appendChild(lg);
+  const found=el('div','found');p.appendChild(found);st.appendChild(p);
+  if(!await proc(st,'Scanning '+a.review_light.split(' ').length+' words against the list...',450))return;
+  const my=TOKEN;for(const sp of spans){if(my!==TOKEN)return;sp.classList.add('on');found.appendChild(el('span','pill '+sp.dataset.k,sp.dataset.adr));await sleep(160)}
+  if(my!==TOKEN)return;
+  const msg=el('div','lead reveal');msg.style.marginTop='14px';msg.textContent=a.potential_adr_rule?'Result for this review: potential side-effect flag ('+a.adr_list.join(', ')+').':'Result for this review: no flag.';p.appendChild(msg);
+  p.appendChild(el('div','warn','Known limit: the negation rule looks about five words ahead, so a "no" can wrongly cancel a term later in a comma list.'));$('next').disabled=false;
+}
+async function s5(){
+  const st=head('Step 5 of 7','A second opinion from a classifier','A logistic regression, trained on training reviews only, estimates the chance this review carries a flag.');
+  const a=needAnalysis(st);if(!a)return;
+  $('next').disabled=true;if(!await proc(st,'Turning the text into 10,000 word features and scoring...',500))return;
+  const my=TOKEN,p=el('div','panel reveal'),pr=a.model_probability_potential_adr;st.appendChild(p);
+  if(pr!=null){const v=el('div','big','0.00');p.appendChild(v);p.appendChild(el('div','note','probability of a potential side-effect flag'));const m=el('div','meter');m.style.marginTop='12px';const i=el('i');m.appendChild(i);p.appendChild(m);
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{i.style.width=(pr*100)+'%'}));count(v,pr,600,2)}
+  if(a.top_terms&&a.top_terms.length){p.appendChild(el('div','meta','Words that pushed the score most'));const w=el('div','found');p.appendChild(w);
+    for(const t of a.top_terms){if(my!==TOKEN)return;w.appendChild(el('span','pill '+(t[1]>0?'yes':'neg'),t[0]+'  '+(t[1]>0?'+':'')+f(t[1],1)));await sleep(100)}}
+  p.appendChild(el('div','note','It learned from the word list, so it mostly agrees with it. On 300 labelled reviews it scored F1 0.74, no better than the word list (0.77).'));$('next').disabled=false;
+}
+async function s6(){
+  const d=S.data,fu=d.funnel,st=head('Step 6 of 7','Now the whole drug','The same steps, run on all '+fu.reviews.toLocaleString()+' reviews of '+d.drug+'.');
+  $('next').disabled=true;if(!await proc(st,'Processing '+fu.reviews.toLocaleString()+' reviews...',550))return;
+  const my=TOKEN,p=el('div','panel reveal');st.appendChild(p);
+  const rows=[['All reviews',fu.reviews,0],['Word list found a match',fu.with_word_list_match,0],['Removed: only negated',fu.dropped_negated,0],['Removed: only the illness itself',fu.dropped_illness,0],['Potential side-effect flag',fu.flagged,1]];
+  const bars=[];rows.forEach(([l,v,h])=>{const r=el('div','fun');r.appendChild(el('div',null,l));const t=el('div','t');const i=el('i',h?'hi':'');t.appendChild(i);r.appendChild(t);const n=el('div','n','0');r.appendChild(n);p.appendChild(r);bars.push([i,n,v])});
+  for(const [i,n,v] of bars){if(my!==TOKEN)return;i.style.width=Math.max(.8,v/fu.reviews*100)+'%';count(n,v,500);await sleep(170)}
+  p.appendChild(el('div','note',fu.with_word_list_match.toLocaleString()+' matches = '+fu.flagged.toLocaleString()+' flagged + '+fu.dropped_negated.toLocaleString()+' negated only + '+fu.dropped_illness.toLocaleString()+' illness only.'));$('next').disabled=false;
+}
+async function s7(){
+  const d=S.data,pr=d.profile,fu=d.funnel,st=head('Step 7 of 7','The result for '+d.drug,'');
+  $('next').disabled=true;const p=el('div','panel reveal');st.appendChild(p);
+  const g=el('div','grid');const a=el('div','stat');const v=el('div','big','0%');a.appendChild(v);a.appendChild(el('div','l','of reviews carry a potential side-effect flag ('+fu.flagged.toLocaleString()+' of '+fu.reviews.toLocaleString()+')'));g.appendChild(a);
+  const b=el('div','stat');b.appendChild(el('div','v',f(pr.mean_rating,2)+' / 10'));b.appendChild(el('div','l','average rating'));g.appendChild(b);
+  const c=el('div','stat');c.appendChild(el('div','v',f(pr.mean_polarity,2)));c.appendChild(el('div','l','average tone (-1 to +1)'));g.appendChild(c);p.appendChild(g);
+  count(v,pr.pct_flagged,700,1);setTimeout(()=>{v.textContent=pr.pct_flagged.toFixed(1)+'%'},REDUCE?0:750);
+  p.appendChild(el('div','meta','Most mentioned potential side effects (share of this drug\'s reviews)'));const rw=el('div','rows');p.appendChild(rw);
+  const top=pr.top_adrs.slice(0,6),mx=Math.max(1,...top.map(x=>x.pct_of_drug)),bars=[];
+  top.forEach(x=>{const r=el('div','r');r.appendChild(el('div',null,x.adr));const t=el('div','t');const i=el('i');t.appendChild(i);r.appendChild(t);r.appendChild(el('div','n',x.pct_of_drug+'%'));rw.appendChild(r);bars.push([i,x.pct_of_drug/mx*100])});
+  requestAnimationFrame(()=>requestAnimationFrame(()=>bars.forEach(([i,w])=>{i.style.width=w+'%'})));
+  const ill=top.filter(x=>pr.conditions.some(cd=>{const q=cd.condition.toLowerCase(),n=x.adr.toLowerCase(),w=n.split(' ')[0];return q.includes(n)||(w.length>=5&&q.includes(w))})).map(x=>x.adr);
+  if(ill.length)p.appendChild(el('div','warn','Check before reading these as reactions: '+ill.join(', ')+' also match what '+d.drug+' is prescribed for, so many of these mentions may be the illness itself.'));
+  p.appendChild(el('div','note','Screening hints for a human reader, not safety conclusions. The word list scored F1 0.77 on 300 labelled reviews and 0.88 on an outside set of forum posts (CADEC).'));
+  const act=el('div','row');act.style.marginTop='16px';[['Browse these reviews',()=>extra('browse')],['Analyze my own review',()=>extra('analyze')]].forEach(([t,fn])=>{const bt=el('button','btn ghost',t);bt.onclick=fn;act.appendChild(bt)});p.appendChild(act);$('next').disabled=false
+}
+async function extra(kind){TOKEN++;S.extra=kind;rail();foot();$('back').style.visibility='hidden';if(kind==='browse')await browse();else analyzeScreen()}
+const B={adr:'',page:1,flag:'',q:''};
+async function browse(){
+  const st=head('Browse','Reviews of '+S.drug,'Newest first.');const p=el('div','panel');st.appendChild(p);
+  const row=el('div','row');const sel=el('select');[['','All reviews'],['1','Flagged only'],['0','Not flagged']].forEach(([v,t])=>{const o=el('option',null,t);o.value=v;sel.appendChild(o)});sel.value=B.flag;
+  const q=el('input','t');q.placeholder='contains the text';q.value=B.q;const ap=el('button','btn','Apply');row.appendChild(sel);row.appendChild(q);row.appendChild(ap);p.appendChild(row);
+  const list=el('div');list.style.marginTop='10px';p.appendChild(list);const pg=el('div','row');pg.style.marginTop='10px';p.appendChild(pg);
+  const my=TOKEN;async function load(){const r=await api('/api/reviews?drug='+encodeURIComponent(S.drug)+'&adr='+encodeURIComponent(B.adr)+'&flagged='+B.flag+'&q='+encodeURIComponent(B.q)+'&page='+B.page);if(my!==TOKEN)return;clear(list);
+    if(!r.rows.length)list.appendChild(el('p','note','No reviews match.'));
+    r.rows.forEach(v=>{const d=el('div','rev');d.appendChild(el('div','meta',[v.date,v.condition,'rating '+f(v.rating,0)+'/10','tone '+f(v.polarity,2)].join('  |  ')));d.appendChild(el('div',null,dec(v.text)));
+      const w=el('div','found');(v.flagged?v.adr_list:['no flag']).forEach(x=>w.appendChild(el('span','pill '+(v.flagged?'yes':''),x)));d.appendChild(w);list.appendChild(d)});
+    const pages=Math.max(1,Math.ceil(r.total/r.per_page));clear(pg);const pv=el('button','btn ghost','Previous');pv.disabled=r.page<=1;pv.onclick=()=>{B.page--;load()};const nx=el('button','btn ghost','Next page');nx.disabled=r.page>=pages;nx.onclick=()=>{B.page++;load()};
+    pg.appendChild(pv);pg.appendChild(el('span','note','page '+r.page+' of '+pages+' ('+r.total.toLocaleString()+' reviews)'));pg.appendChild(nx)}
+  ap.onclick=()=>{B.flag=sel.value;B.q=q.value;B.page=1;load()};await load();
+}
+function analyzeScreen(){
+  const st=head('Try it','Analyze any review','Paste a review. The same word list, negation rule, tone score and classifier run on it.');const p=el('div','panel');st.appendChild(p);
+  const ta=el('textarea');ta.placeholder='Paste a patient review here';p.appendChild(ta);const row=el('div','row');row.style.marginTop='10px';
+  const dr=el('input','t');dr.placeholder='drug (optional)';dr.value=S.drug;const cn=el('input','t');cn.placeholder='condition (optional)';const bt=el('button','btn','Analyze');row.appendChild(dr);row.appendChild(cn);row.appendChild(bt);p.appendChild(row);
+  const out=el('div');out.style.marginTop='14px';p.appendChild(out);
+  bt.onclick=async()=>{clear(out);bt.disabled=true;try{const r=await api('/api/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:ta.value,drug:dr.value,condition:cn.value})});
+    const bx=el('div','box');mkHighlight(bx,r.review_light,r.mentions).forEach(s=>s.classList.add('on'));out.appendChild(bx);
+    const lg=el('div','legend');[['y','counted'],['n','negated'],['i','the illness itself']].forEach(([c,t])=>lg.appendChild(el('span',c,t)));out.appendChild(lg);
+    out.appendChild(el('p',null,'Flag: '+(r.potential_adr_rule?'yes ('+r.adr_list.join(', ')+')':'no')+'  |  tone: '+r.sentiment+' ('+f(r.polarity,2)+')  |  classifier probability: '+f(r.model_probability_potential_adr,2)));
+    out.appendChild(el('div','note',r.disclaimer))}catch(e){out.appendChild(el('p','note',e.message))}finally{bt.disabled=false}};
+}
+const SCREENS=[s0,s1,s2,s3,s4,s5,s6,s7];
+function next(){if($('next').disabled)return;if(S.extra){go(7);return}
+  if(S.step===7){S.drug='';S.i=0;S.data=null;V.clear();B.adr='';B.page=1;B.flag='';B.q='';go(0);return}
+  if(S.step===0){if(!S.drug)return;V.clear()}go(S.step+1)}
+function back(){if(S.step>0)go(S.step-1)}
+$('next').onclick=next;$('back').onclick=back;
+document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;if(e.key==='ArrowRight'||e.key==='Enter')next();if(e.key==='ArrowLeft'&&!S.extra)back()});
+(async()=>{try{S.names=await api('/api/drugs')}catch(e){head('','Could not start',e.message);return}go(0)})();
+</script></body></html>

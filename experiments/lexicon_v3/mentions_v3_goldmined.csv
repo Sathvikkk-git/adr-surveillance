@@ -1,0 +1,563 @@
+uniqueID,drugName,condition,canonical_adr,body_system,surface_form,negated,matches_condition,sentence
+167908,Minoxidil,High Blood Pressure,high blood pressure,Cardiovascular,high blood pressure,False,True,"i have been prescribed this medicine cause i have kidney disease with high blood pressure, and i am not urinating much, i work which keeps me on my feet and it has caused fluid to build up terribly around my ankles, my legs in my face , and my pressure is still high."
+85190,Ethinyl estradiol / norgestimate,Birth Control,nausea,Gastrointestinal,nauseous,False,False,i felt nauseous constantly and experienced severe anxiety.
+85190,Ethinyl estradiol / norgestimate,Birth Control,anxiety,Psychiatric,anxiety,False,False,i felt nauseous constantly and experienced severe anxiety.
+85190,Ethinyl estradiol / norgestimate,Birth Control,depression,Psychiatric,depressed,False,False,i was depressed and gained 8 pounds.
+85190,Ethinyl estradiol / norgestimate,Birth Control,weight gain,Metabolic,gained 8 pounds,False,False,i was depressed and gained 8 pounds.
+75738,Temazepam,Insomnia,drowsiness,Nervous system,sleepy,True,False,i took this the first night i felt relaxed but not sleepy at all.
+75738,Temazepam,Insomnia,fatigue,General,so tired,False,False,but i was so tired from the lack of sleep i could not even tell.
+75738,Temazepam,Insomnia,headache,Nervous system,headaches,False,False,and it was giving me headaches.
+23131,Methadone,Pain,withdrawal symptoms,General,withdrawal symptoms,True,False,"it does not cure withdrawal, it stops withdrawal symptoms when at a therapeutic level."
+23131,Methadone,Pain,withdrawal symptoms,General,withdrawal symptoms,False,False,you will experience withdrawal symptoms when methadone is tapered or discontinued.
+232120,Itraconazole,Not Listed / Other,rash,Skin,rash,False,False,"week after everything came back with a ""double kick"" the rash from my groin did not go at all."
+232120,Itraconazole,Not Listed / Other,fatigue,General,very tired,False,False,side effects: after the course i felt very tired and nervous but this went off after couple of days.
+86832,Midazolam,Unknown,anxiety,Psychiatric,anxiety,False,False,"it is given--generally without patient consent--because it reduces anxiety, makes patients compliant/obedient to orders, & causes memory loss (same effects as rohypnol, date rape drug--they are both benzodiazepines)."
+86832,Midazolam,Unknown,memory or concentration problems,Nervous system,memory loss,False,False,"it is given--generally without patient consent--because it reduces anxiety, makes patients compliant/obedient to orders, & causes memory loss (same effects as rohypnol, date rape drug--they are both benzodiazepines)."
+86832,Midazolam,Unknown,memory or concentration problems,Nervous system,memory loss,False,False,"however, there are many people who have been given versed without their consent & who have been very upset about the memory loss (see versedbusters, nomidazolam, etc.--an internet search for side effects of versed or midazolam will yield a lot of hits)."
+86832,Midazolam,Unknown,anxiety,Psychiatric,anxiety,True,False,for both surgeries i had no anxiety yet was given versed without my consent.
+197903,Metoprolol,High Blood Pressure,high blood pressure,Cardiovascular,hypertension,False,True,for hypertension ...
+197903,Metoprolol,High Blood Pressure,fatigue,General,fatigue,True,False,"issues like hoarseness for no apparent reason, occasional fatigue & occasional dizziness ..."
+197903,Metoprolol,High Blood Pressure,dizziness,Nervous system,dizziness,False,False,"issues like hoarseness for no apparent reason, occasional fatigue & occasional dizziness ..."
+197903,Metoprolol,High Blood Pressure,dizziness,Nervous system,dizzy,False,False,at times lowers my heart rate that i feel dizzy like passing out (especially in mornings) i will talk to my pcp see if can switch / experiment with another med.
+21709,Guaifenesin / pseudoephedrine,Cough and Nasal Congestion,insomnia,Nervous system,cannot sleep,False,False,i took mucinex d 7 hours ago and i cannot sleep and my sinus' did not clear up a bit.
+25708,Ethinyl estradiol / norelgestromin,Birth Control,nausea,Gastrointestinal,nauseous,False,False,but every month i would get so nauseous after putting a new patch on after my period that i would need to sit back and close my eyes for awhile.
+172835,Clonazepam,Anxiety,weakness,Musculoskeletal,weakness,False,False,"rarely causes weakness/sleepiness, but does not give the user euphoria."
+172835,Clonazepam,Anxiety,drowsiness,Nervous system,sleepiness,False,False,"rarely causes weakness/sleepiness, but does not give the user euphoria."
+143520,Etonogestrel,Birth Control,bruising,Skin,bruising,False,False,i had bruising in the insertion area for 3 weeks.
+143520,Etonogestrel,Birth Control,migraine,Nervous system,migraine,False,False,the first couple of months i had a killer migraine nearly every day they eventually stopped.
+143520,Etonogestrel,Birth Control,nausea,Gastrointestinal,nausea,False,False,"as i hit my first year mark i began getting pregnancy symptoms so i took a few tests even went to the doctor and i was not thankfully but turns out all my side effects (nausea, sensitive smell, weight gain, mood swings, excessive sleeping, and even frequent urination) were due to the nexplanon."
+143520,Etonogestrel,Birth Control,weight gain,Metabolic,weight gain,False,False,"as i hit my first year mark i began getting pregnancy symptoms so i took a few tests even went to the doctor and i was not thankfully but turns out all my side effects (nausea, sensitive smell, weight gain, mood swings, excessive sleeping, and even frequent urination) were due to the nexplanon."
+143520,Etonogestrel,Birth Control,mood swings,Psychiatric,mood swings,False,False,"as i hit my first year mark i began getting pregnancy symptoms so i took a few tests even went to the doctor and i was not thankfully but turns out all my side effects (nausea, sensitive smell, weight gain, mood swings, excessive sleeping, and even frequent urination) were due to the nexplanon."
+143520,Etonogestrel,Birth Control,frequent urination,Metabolic,frequent urination,False,False,"as i hit my first year mark i began getting pregnancy symptoms so i took a few tests even went to the doctor and i was not thankfully but turns out all my side effects (nausea, sensitive smell, weight gain, mood swings, excessive sleeping, and even frequent urination) were due to the nexplanon."
+175898,Levaquin,Otitis Media,anxiety,Psychiatric,anxiety,False,False,"after the second dose i began to experience extreme anxiety attacks, sleepless nights, total confusion, and thought i was losing my mind."
+175898,Levaquin,Otitis Media,insomnia,Nervous system,sleepless,False,False,"after the second dose i began to experience extreme anxiety attacks, sleepless nights, total confusion, and thought i was losing my mind."
+175898,Levaquin,Otitis Media,confusion,Nervous system,confusion,False,False,"after the second dose i began to experience extreme anxiety attacks, sleepless nights, total confusion, and thought i was losing my mind."
+175898,Levaquin,Otitis Media,anxiety,Psychiatric,anxiety,False,False,i have had xanax prescribed to relieve the anxiety attacks and i am hopeful that the attacks will stop now that i am done with the levaquin.
+189766,Oxycodone,Pain,migraine,Nervous system,migraines,False,False,then i got real bad migraines and the doctor thought they was caused by the pain pills.
+193261,Cyclobenzaprine,Muscle Spasm,stiffness,Musculoskeletal,stiffness,False,False,"but i did try it to help with some stiffness, as for an update, i am still taking valium as a muscle relaxant."
+202423,Lithium,Bipolar Disorder,depression,Psychiatric,depression,False,False,i have found lithium works awesome for my depression/bipolar however the side effects are causing a problem.
+202423,Lithium,Bipolar Disorder,nausea,Gastrointestinal,nausea,False,False,after couple weeks the nausea has not gone away.
+49452,Ethinyl estradiol / levonorgestrel,Premenstrual Syndrome,anxiety,Psychiatric,anxious,False,False,"technically they are the same, but i can say that for me, i felt very paranoid and anxious."
+221899,Fluconazole,Vaginal Yeast Infection,yeast infection,Reproductive and hormonal,yeast infection,False,True,it is the best choice for a yeast infection.
+221899,Fluconazole,Vaginal Yeast Infection,yeast infection,Reproductive and hormonal,yeast infection,False,True,i have had frequent uti's since giving birth and i always get a yeast infection after taking antibiotics.
+221899,Fluconazole,Vaginal Yeast Infection,itching,Skin,itching,False,False,"the downside to this medication is the itching gets more intense as the medicine works, usually this happens between day 1 and 2."
+221899,Fluconazole,Vaginal Yeast Infection,yeast infection,Reproductive and hormonal,yeast infections,False,True,"i wish that this product was available over the counter, but it is indeed a great product for yeast infections, whether the infection is mild or severe."
+138657,Phentermine,Weight Loss,mood swings,Psychiatric,moody,False,False,"i have became extremely moody, not friendly with people and everybody has a problem except me."
+1381,Sumatriptan,Migraine,migraine,Nervous system,migraine,False,True,i have now finally found the best migraine medicine out there.
+1381,Sumatriptan,Migraine,migraine,Nervous system,migraines,False,True,i strongly recommend it for migraines.
+219791,Amitriptyline,Migraine Prevention,migraine,Nervous system,migraines,False,True,two 10mg tabs before bed with my prozac (which is also supposed to help my migraines) and month three they are back and worse than ever.
+219791,Amitriptyline,Migraine Prevention,migraine,Nervous system,migraine,False,True,i take relpax for migraine as needed but cannot take more than 8 a month.
+219791,Amitriptyline,Migraine Prevention,migraine,Nervous system,migraines,True,True,"i do love the sleep from elavil though, just have not found help with migraines"
+142574,Levonorgestrel,Birth Control,sweating,Skin,sweating,False,False,"even the 30 minutes after it when i felt sick, like i was going to faint & was sweating was horrible."
+142574,Levonorgestrel,Birth Control,cramps,Reproductive and hormonal,cramps,False,False,"i had constant killer cramps for the rest of the day, but today they have settled down and they are not so bad."
+225239,Bupropion,Depression,tremor,Nervous system,shakiness,False,False,i have been on antidepressants for 5 yrs and several of them made me gain weight and i always had this feeling of shakiness.
+90710,Chateal,Birth Control,mood swings,Psychiatric,mood swings,False,False,i experienced horrible mood swings and depression while taking this.
+90710,Chateal,Birth Control,depression,Psychiatric,depression,False,False,i experienced horrible mood swings and depression while taking this.
+172828,Clonazepam,Anxiety,anxiety,Psychiatric,anxious,False,True,"my mind used to be filled with sad, negative, anxious thoughts but now they do not exist thanks to this pill."
+172828,Clonazepam,Anxiety,anxiety,Psychiatric,anxiety,False,True,i still have some social anxiety but it is definitely not as bad as it used to be.
+206124,Sansert,Cluster Headaches,headache,Nervous system,headaches,False,True,i had severe cluster headaches that were impossible to explain to my local doctor.
+206124,Sansert,Cluster Headaches,headache,Nervous system,headaches,True,True,i used the sansert for approximently 3 months and have never had reoccuring headaches since 1987.
+31162,Miconazole,Vaginal Yeast Infection,itching,Skin,itching,False,False,"i had some dryness and itching, knew it was a yeast infection (i have a low immune system) and decided to try monistat 3 for the first time."
+31162,Miconazole,Vaginal Yeast Infection,yeast infection,Reproductive and hormonal,yeast infection,False,True,"i had some dryness and itching, knew it was a yeast infection (i have a low immune system) and decided to try monistat 3 for the first time."
+31162,Miconazole,Vaginal Yeast Infection,itching,Skin,itch,False,False,i applied it and immediately felt like my vagina was on fire and there was such a deep internal itch.
+31162,Miconazole,Vaginal Yeast Infection,itching,Skin,itching,False,False,"next morning i went right to walgreens and got the miconazole (what i have used in past) after just the 1 applicator and the external cream all itching, burning, and dry feeling is gone."
+45473,Fluoxetine,Obsessive Compulsive Disorder,anxiety,Psychiatric,anxiety,False,False,"i was ok for a while until the anxiety, ocd started to bully me again, i was a nightmare to live with, countless arguments with my missus, i could not handle anything shouting, screaming at my children."
+123100,Azelastine,Allergic Rhinitis,headache,Nervous system,headache,False,False,"after three days, the congestion was not decreased, and i developed a dull headache which would last all day."
+123100,Azelastine,Allergic Rhinitis,headache,Nervous system,headache,False,False,"i stopped taking it, waited a few days, and used the spray again to see if the headache was just coincidental, but i got the ache almost instantly."
+65912,Propranolol,Performance Anxiety,anxiety,Psychiatric,anxiety,False,True,"as other users have stated, i have had severe stage fright anxiety since i was at highschool."
+65912,Propranolol,Performance Anxiety,sweating,Skin,sweats,True,False,"no rapid pounding heart, no sweats, no shakes, no nervous voice, nothing!"
+65912,Propranolol,Performance Anxiety,anxiety,Psychiatric,anxiety,False,True,would recommend to anyone suffering severe performance anxiety.
+223644,Omalizumab,Urticaria,hives,Skin,hives,False,True,"i took xolair for chronic idiopathic urticaria, the hives disappeared after the first injection."
+223644,Omalizumab,Urticaria,hives,Skin,hives,False,True,"after 3 months the hives came back… reactine, and blexten ( new antihistamin) cannot do anything for my hives."
+223644,Omalizumab,Urticaria,hives,Skin,hives,False,True,"after 3 months the hives came back… reactine, and blexten ( new antihistamin) cannot do anything for my hives."
+223644,Omalizumab,Urticaria,hives,Skin,hives,False,True,"the hives completely disappeared but, after the injections i have headaches for 3-4 days and i am so tired."
+223644,Omalizumab,Urticaria,headache,Nervous system,headaches,False,False,"the hives completely disappeared but, after the injections i have headaches for 3-4 days and i am so tired."
+223644,Omalizumab,Urticaria,fatigue,General,so tired,False,False,"the hives completely disappeared but, after the injections i have headaches for 3-4 days and i am so tired."
+223644,Omalizumab,Urticaria,hives,Skin,hives,False,True,but for the moment is more acceptable that have hives and angioeodema !
+198366,Exenatide,"Diabetes, Type 2",nausea,Gastrointestinal,nausea,False,False,"also, i take a prescription anti-nausea pill at night 30 min before i do the injection at bed time."
+198366,Exenatide,"Diabetes, Type 2",nausea,Gastrointestinal,nausea,True,False,wake up thirsty but no more nausea.
+218859,Depakote,Epilepsy,fatigue,General,lethargic,False,False,"i currently take zonegran --i love love love it!!!--- prior to this i took depakote--for me this drug sucked-- i was lethargic, my hair fell out in clumps i went from weighing 225lbs to 389lbs and i developed sleep apnea."
+218859,Depakote,Epilepsy,seizure,Nervous system,seizures,False,True,i was taking 500 mg of depakote four times per day---2000mg of this stuff-- i had several seizures in my sleep one where i fractured my ankle on the bed frame.
+151925,Chantix,Smoking Cessation,sore throat,Respiratory,sore throat,False,False,day 8 - sore throat and minor headache.
+151925,Chantix,Smoking Cessation,headache,Nervous system,headache,False,False,day 8 - sore throat and minor headache.
+194753,Pseudoephedrine,Nasal Congestion,nausea,Gastrointestinal,nauseous,False,False,the only downside is that it makes me a little bit nauseous.
+97716,Simvastatin,High Cholesterol,bruising,Skin,bruising,False,False,i began to have bruising around insulin injection sites;
+97716,Simvastatin,High Cholesterol,numbness or tingling,Nervous system,numbness,False,False,"i am having pain in my joints, and numbness and tingling throughout my body, including my face and tongue."
+97716,Simvastatin,High Cholesterol,numbness or tingling,Nervous system,tingling,False,False,"i am having pain in my joints, and numbness and tingling throughout my body, including my face and tongue."
+97716,Simvastatin,High Cholesterol,bruising,Skin,bruising,False,False,"also, i am bruising from mild injuries with dark purple areas at the site of the bruise."
+97716,Simvastatin,High Cholesterol,bruising,Skin,bruise,False,False,"also, i am bruising from mild injuries with dark purple areas at the site of the bruise."
+216241,Copper,Birth Control,nausea,Gastrointestinal,nausea,False,False,"by the second month i started having unexplained nausea and dizziness, but thought nothing of it."
+216241,Copper,Birth Control,dizziness,Nervous system,dizziness,False,False,"by the second month i started having unexplained nausea and dizziness, but thought nothing of it."
+216241,Copper,Birth Control,heavy bleeding,Reproductive and hormonal,heavy periods,False,False,by the end of the second month i started getting heavy periods every two weeks and the nausea/dizziness became more frequent.
+216241,Copper,Birth Control,nausea,Gastrointestinal,nausea,False,False,by the end of the second month i started getting heavy periods every two weeks and the nausea/dizziness became more frequent.
+216241,Copper,Birth Control,dizziness,Nervous system,dizziness,False,False,by the end of the second month i started getting heavy periods every two weeks and the nausea/dizziness became more frequent.
+216241,Copper,Birth Control,nausea,Gastrointestinal,nausea,False,False,"nausea, dizziness, fatigue, horrible labor-like cramps in my uterus and back."
+216241,Copper,Birth Control,dizziness,Nervous system,dizziness,False,False,"nausea, dizziness, fatigue, horrible labor-like cramps in my uterus and back."
+216241,Copper,Birth Control,fatigue,General,fatigue,False,False,"nausea, dizziness, fatigue, horrible labor-like cramps in my uterus and back."
+216241,Copper,Birth Control,cramps,Reproductive and hormonal,cramps,False,False,"nausea, dizziness, fatigue, horrible labor-like cramps in my uterus and back."
+229856,Femara,Breast Cancer,weight gain,Metabolic,weight gain,False,False,hand pain and weight gain.
+34667,Minocycline,Acne,acne,Skin,breakouts,False,True,my breakouts were even worse than before.
+34667,Minocycline,Acne,acne,Skin,breakouts,False,True,"however, once again, it worked for a month or so, and then my breakouts happened again."
+34667,Minocycline,Acne,acne,Skin,acne,False,True,"i do not even know what to do anymore, acne is so stressful and i am so self-conscious because of it."
+12311,Atripla,HIV Infection,nausea,Gastrointestinal,nauseous,False,False,"i never had crazy dreams, though the first weeks were kind of hard because i used to get nauseous."
+45893,Fluoxetine,Depression,depression,Psychiatric,depression,False,True,i have noticed an improvement in my depression.
+45893,Fluoxetine,Depression,dry mouth,Gastrointestinal,dry mouth,False,False,"i do have two side effects from it, dry mouth, and lack of appetite."
+45893,Fluoxetine,Depression,loss of appetite,Gastrointestinal,lack of appetite,False,False,"i do have two side effects from it, dry mouth, and lack of appetite."
+216984,Oxcarbazepine,Bipolar Disorder,depression,Psychiatric,depression,False,False,i loved the way trileptal handled my bipolar depression.
+62711,Citalopram,Anxiety and Stress,anxiety,Psychiatric,anxiety,False,True,it has helped with anxiety.
+62711,Citalopram,Anxiety and Stress,nausea,Gastrointestinal,nausea,False,False,"the side effects of nausea are controllable with watching what i eat - nothing too greasy, and no big meals."
+62711,Citalopram,Anxiety and Stress,depression,Psychiatric,depressed,False,False,i am tired a lot though and am still depressed but not as extreme as it was.
+110967,Diclegis,Nausea/Vomiting of Pregnancy,drowsiness,Nervous system,sleepy,False,False,"it makes you sleepy but it is not like you cannot get out of bed, they tell you to take 2 before bed another one in the morning and one more at noon, but i am just taking one before bed time and one in the morning so i do not feel super sleepy and it works perfectly for me!"
+110967,Diclegis,Nausea/Vomiting of Pregnancy,drowsiness,Nervous system,sleepy,True,False,"it makes you sleepy but it is not like you cannot get out of bed, they tell you to take 2 before bed another one in the morning and one more at noon, but i am just taking one before bed time and one in the morning so i do not feel super sleepy and it works perfectly for me!"
+177273,Duloxetine,Peripheral Neuropathy,fatigue,General,so tired,False,False,i am so tired of every med having such terrible side effects and it seems doc's just do not get it....
+172672,Clonazepam,Anxiety,anxiety,Psychiatric,anxiety,False,True,i have suffered with anxiety and panic attacks since i was 7.
+172672,Clonazepam,Anxiety,panic attacks,Psychiatric,panic attacks,False,False,i have suffered with anxiety and panic attacks since i was 7.
+172672,Clonazepam,Anxiety,anxiety,Psychiatric,anxiety,False,True,however my psychiatrist put me on klonopin to help ease the anxiety and it has been amazing.
+172672,Clonazepam,Anxiety,anxiety,Psychiatric,anxiety,False,True,"anxiety and panic are dibilatating and when i weigh my options, i would pick klonopin everytime."
+182994,Cymbalta,Fibromyalgia,depression,Psychiatric,depressed,False,False,"i ended up becoming very depressed and apathetic and slept for 12+ hours a day, missed work, did not clean or eat."
+99355,Doxylamine,Insomnia,insomnia,Nervous system,insomnia,False,True,great for insomnia.
+99355,Doxylamine,Insomnia,dry mouth,Gastrointestinal,dry mouth,True,False,"no annoying side effects (only dry mouth, but when you sleep you do not notice) and very effective."
+184990,Harvoni,Hepatitis C,headache,Nervous system,headache,False,False,the main one is headache.
+184990,Harvoni,Hepatitis C,nausea,Gastrointestinal,nausea,False,False,"then nausea, slight fatigue and the occasional throw up session (which lasts only a few minutes, then i am fine)."
+184990,Harvoni,Hepatitis C,fatigue,General,fatigue,False,False,"then nausea, slight fatigue and the occasional throw up session (which lasts only a few minutes, then i am fine)."
+184990,Harvoni,Hepatitis C,vomiting,Gastrointestinal,throw up,False,False,"then nausea, slight fatigue and the occasional throw up session (which lasts only a few minutes, then i am fine)."
+184990,Harvoni,Hepatitis C,dizziness,Nervous system,dizzy,False,False,"i do get a dizzy feeling, but it is not a problem at all."
+123091,Ethinyl estradiol / norgestrel,Abnormal Uterine Bleeding,migraine,Nervous system,migraine,False,False,migraine ratio increased.
+12853,Prednisolone,Bullous Pemphigoid,night sweats,Reproductive and hormonal,night sweats,False,False,"there are side effects yes, night sweats, leg twinges, mood swings, curing migraines and curing a persistent arm pain i had for 6 months!"
+12853,Prednisolone,Bullous Pemphigoid,mood swings,Psychiatric,mood swings,False,False,"there are side effects yes, night sweats, leg twinges, mood swings, curing migraines and curing a persistent arm pain i had for 6 months!"
+12853,Prednisolone,Bullous Pemphigoid,migraine,Nervous system,migraines,False,False,"there are side effects yes, night sweats, leg twinges, mood swings, curing migraines and curing a persistent arm pain i had for 6 months!"
+219965,Amitriptyline,Migraine Prevention,dizziness,Nervous system,vertigo,False,False,"i suffered with vertigo migraines for two years before i was put on 10mg of endep, felt the difference within a week and went up to 20mg a couple of months after."
+219965,Amitriptyline,Migraine Prevention,migraine,Nervous system,migraines,False,True,"i suffered with vertigo migraines for two years before i was put on 10mg of endep, felt the difference within a week and went up to 20mg a couple of months after."
+219965,Amitriptyline,Migraine Prevention,dizziness,Nervous system,vertigo,False,False,"vertigo was horrendous, no headache just vertigo and pressure in my head."
+219965,Amitriptyline,Migraine Prevention,headache,Nervous system,headache,True,True,"vertigo was horrendous, no headache just vertigo and pressure in my head."
+219965,Amitriptyline,Migraine Prevention,dizziness,Nervous system,vertigo,True,False,"vertigo was horrendous, no headache just vertigo and pressure in my head."
+219965,Amitriptyline,Migraine Prevention,dizziness,Nervous system,vertigo,False,False,"had to up the dose after being on it for two years just recently and waiting for it to kick in, but after having another attack a week ago i realised how great this drug is & how terrible i feel with vertigo migraines."
+219965,Amitriptyline,Migraine Prevention,migraine,Nervous system,migraines,False,True,"had to up the dose after being on it for two years just recently and waiting for it to kick in, but after having another attack a week ago i realised how great this drug is & how terrible i feel with vertigo migraines."
+42321,Atenolol,High Blood Pressure,fatigue,General,feel tired,False,False,i also feel tired and am hoping this does not cause weight gain.
+42321,Atenolol,High Blood Pressure,weight gain,Metabolic,weight gain,True,False,i also feel tired and am hoping this does not cause weight gain.
+72588,Tramadol,Restless Legs Syndrome,restlessness,Nervous system,restless,False,True,it works 100% for my restless legs syndrome.
+72588,Tramadol,Restless Legs Syndrome,withdrawal symptoms,General,withdrawal symptoms,False,False,the only downside to this medication is the withdrawal symptoms when you stop.
+72588,Tramadol,Restless Legs Syndrome,restlessness,Nervous system,restlessness,False,True,you have twice as bad the problem of restlessness than you had in the first place.
+220516,Amitriptyline,Pain,cramps,Reproductive and hormonal,cramps,False,False,after cortizone injection under general anesthetic i experienced cramps that disturbed my sleep.
+92636,Ondansetron,Nausea/Vomiting,nausea,Gastrointestinal,nausea,False,True,i was admitted to the hospital for nausea/vomiting due to the flu.
+92636,Ondansetron,Nausea/Vomiting,vomiting,Gastrointestinal,vomiting,False,True,i was admitted to the hospital for nausea/vomiting due to the flu.
+92636,Ondansetron,Nausea/Vomiting,nausea,Gastrointestinal,nausea,False,True,"they gave me zofran 4mg at the hospital, my nausea and urge to vomit went away in about an hour, and my appetite came back later that night."
+92636,Ondansetron,Nausea/Vomiting,vomiting,Gastrointestinal,vomit,False,True,"they gave me zofran 4mg at the hospital, my nausea and urge to vomit went away in about an hour, and my appetite came back later that night."
+182129,Clomipramine,Obsessive Compulsive Disorder,anxiety,Psychiatric,anxiety,False,False,my anxiety & ocd both increased significantly.
+51211,Azithromycin,Chlamydia Infection,vomiting,Gastrointestinal,vomit,False,False,i took the 2 pills around 10:00pm and 2 hr later vomit everywhere i hope this does not happen the second time around just use protection you cannot trust every guy that says he is clean they can lie or not even know
+4219,Codeine,Pain,drowsiness,Nervous system,drowsy,False,False,"wow, these things take all of the pain away alright, however, for about 1 - 2 hours they made me very drowsy, out of it and i could not look at anything with a screen without it being blurry or me feeling dizzy."
+4219,Codeine,Pain,dizziness,Nervous system,dizzy,False,False,"wow, these things take all of the pain away alright, however, for about 1 - 2 hours they made me very drowsy, out of it and i could not look at anything with a screen without it being blurry or me feeling dizzy."
+4219,Codeine,Pain,vomiting,Gastrointestinal,throw up,False,False,thought i was going to throw up at one point too.
+216014,Copper,Birth Control,vomiting,Gastrointestinal,throw up,False,False,"anyways, after insertion (painless) i did throw up because of all the pain killers."
+216014,Copper,Birth Control,cramps,Reproductive and hormonal,cramps,False,False,bleeding and cramps.
+224952,Bupropion,Smoking Cessation,hair loss,Skin,hair loss,False,False,the most significant side effect that has caused me stress is hair loss.
+224952,Bupropion,Smoking Cessation,hair loss,Skin,losing hair,False,False,"i am a woman and it is giving me a receding hair line and thinning at the hair line, plus i am losing hair all over my head."
+224952,Bupropion,Smoking Cessation,sweating,Skin,sweating,False,False,"i have had an increase in sweating, some loss of appetite, i have lost a little weight (i do not consider this a bad thing)."
+224952,Bupropion,Smoking Cessation,loss of appetite,Gastrointestinal,loss of appetite,False,False,"i have had an increase in sweating, some loss of appetite, i have lost a little weight (i do not consider this a bad thing)."
+224952,Bupropion,Smoking Cessation,depression,Psychiatric,depression,False,False,i am worried when the 3 months are up that a withdrawl may send me into a depression.
+155447,Metronidazole,Clostridial Infection,stomach pain,Gastrointestinal,stomach pains,False,False,within two days of taking metronidazole my bowel movements normalized and the stomach pains started to subside.
+155447,Metronidazole,Clostridial Infection,heartburn,Gastrointestinal,acid reflux,True,False,my stool was completely normal and bowel movements were pain free and i no longer experienced acid reflux.
+155447,Metronidazole,Clostridial Infection,headache,Nervous system,headaches,False,False,i did get headaches and some aches and pains but this was so much more tolerable than what i was like before.
+108051,Ethinyl estradiol / norelgestromin,Birth Control,migraine,Nervous system,migraines,False,False,"the pill gave me aura migraines and mood swings and my period was not any better, in fact my cramps got worse, bleeding was still the same."
+108051,Ethinyl estradiol / norelgestromin,Birth Control,mood swings,Psychiatric,mood swings,False,False,"the pill gave me aura migraines and mood swings and my period was not any better, in fact my cramps got worse, bleeding was still the same."
+108051,Ethinyl estradiol / norelgestromin,Birth Control,cramps,Reproductive and hormonal,cramps,False,False,"the pill gave me aura migraines and mood swings and my period was not any better, in fact my cramps got worse, bleeding was still the same."
+108051,Ethinyl estradiol / norelgestromin,Birth Control,nausea,Gastrointestinal,nausea,True,False,i honestly could not tell if it was working the first couple of months because i had no side effects like nausea or headaches.
+108051,Ethinyl estradiol / norelgestromin,Birth Control,headache,Nervous system,headaches,False,False,i honestly could not tell if it was working the first couple of months because i had no side effects like nausea or headaches.
+71820,Tramadol,Restless Legs Syndrome,fatigue,General,always tired,False,False,i am always tired barely sleep and am down alot due to lack of sleep.
+112223,Gabapentin,Fibromyalgia,depression,Psychiatric,depression,False,False,(i take 25mg of zoloft for depression) i am taking 400mg of gaba in applesauce at night (had gastric bypass).
+112223,Gabapentin,Fibromyalgia,dizziness,Nervous system,vertigo,False,False,vertigo!
+23590,Methadone,Opiate Withdrawal,depression,Psychiatric,depression,False,False,like others have said on this board and friends alike that it takes away depression and gives me motivation.
+3895,GoLYTELY,Bowel Preparation,bloating,Gastrointestinal,bloated,False,False,"felt full and kind of bloated after the first glass and by the third, i was running for the bathroom."
+172343,Clonazepam,Panic Disorder,anxiety,Psychiatric,anxiety,False,True,clonazepam best medicine for anxiety and panic disorder parson.
+54360,Bupropion / naltrexone,Obesity,nausea,Gastrointestinal,nausea,True,False,after reading the reviews i was hesitant to try this but so far no nausea.
+132531,Doxepin,Urticaria,itching,Skin,itching,False,False,"i have been taking 10mg for several months now, for chronic itching."
+132531,Doxepin,Urticaria,drowsiness,Nervous system,drowsy,False,False,it makes me very drowsy but i have gotten use to it now
+158295,Ziprasidone,Bipolar Disorder,dizziness,Nervous system,light headed,False,False,the most bothersome side effects i have found are getting light headed easily and when my dose wears off everything moves at a very fast pace.
+213884,Tioconazole,Vaginal Yeast Infection,itching,Skin,itching,False,False,immediately after applying it starts itching burning horrible sensation i have ever had ...
+170879,Quetiapine,Bipolar Disorder,vivid dreams,Nervous system,nightmares,False,False,the dreams/nightmares i have seem lucid like i cannot tell the difference between what i dreamt and what really happened.
+125973,Viibryd,Depression,anxiety,Psychiatric,anxiety,False,False,"note that i was diagnosed with co-occurring anxiety and the action of viibryd is such that it is a very effective anti-anxiety medication, at least for me."
+125973,Viibryd,Depression,anxiety,Psychiatric,anxiety,False,False,"note that i was diagnosed with co-occurring anxiety and the action of viibryd is such that it is a very effective anti-anxiety medication, at least for me."
+125973,Viibryd,Depression,anxiety,Psychiatric,anxiety,False,False,note that some people report an increase in anxiety with viibryd at higher dosages.
+122967,Ethinyl estradiol / norgestrel,Abnormal Uterine Bleeding,spotting,Reproductive and hormonal,spotting,False,False,i still had spotting after i was discharged but once i finally started taking these pills (insurance issues) the bleeding stopped all together i have had no weight gain and my skin has cleared up so much.
+122967,Ethinyl estradiol / norgestrel,Abnormal Uterine Bleeding,weight gain,Metabolic,weight gain,True,False,i still had spotting after i was discharged but once i finally started taking these pills (insurance issues) the bleeding stopped all together i have had no weight gain and my skin has cleared up so much.
+227768,Etonogestrel,Birth Control,irregular periods,Reproductive and hormonal,no period,False,False,i had no period or spotting at all for the first two months.
+227768,Etonogestrel,Birth Control,spotting,Reproductive and hormonal,spotting,True,False,i had no period or spotting at all for the first two months.
+227768,Etonogestrel,Birth Control,spotting,Reproductive and hormonal,spotting,False,False,"then, i began spotting lightly every other day or so."
+227768,Etonogestrel,Birth Control,spotting,Reproductive and hormonal,spotting,False,False,"90% of the time, the spotting is so light, there is no need for a panty liner."
+227768,Etonogestrel,Birth Control,bruising,Skin,bruise,False,False,the only downside (and it is a very small one) is the huge bruise you get the week after it is placed.
+64391,Sertraline,Social Anxiety Disorder,anxiety,Psychiatric,anxiety,False,True,was on 50mg sertraline for anxiety it helped heaps socially and was able talk away easily to people with out getting sweating hands and nervous etc.
+64391,Sertraline,Social Anxiety Disorder,sweating,Skin,sweating,False,False,was on 50mg sertraline for anxiety it helped heaps socially and was able talk away easily to people with out getting sweating hands and nervous etc.
+64391,Sertraline,Social Anxiety Disorder,anxiety,Psychiatric,anxiety,False,True,it has not helped at all with other anxiety issues though which was the main reason i got put on them but they did benifit me socially alot
+136453,Prazosin,Post Traumatic Stress Disorder,vivid dreams,Nervous system,nightmares,False,False,"i have post traumatic stress disorder, and started having nightmares about 2 months ago."
+128627,Phentermine,Weight Loss,sweating,Skin,sweaty,False,False,"i was hot, sweaty and extremely active, water was my best friend!"
+128627,Phentermine,Weight Loss,headache,Nervous system,headaches,True,False,i do not have an appetite at all and if i go without water i get headaches (shocker).
+224330,Levothyroxine,Hashimoto's disease,dizziness,Nervous system,dizziness,False,False,"absolutely terrible experience on tirosint - landed in er with chest pains, dizziness, extremely disoriented."
+224330,Levothyroxine,Hashimoto's disease,confusion,Nervous system,disoriented,False,False,"absolutely terrible experience on tirosint - landed in er with chest pains, dizziness, extremely disoriented."
+73231,Ethinyl estradiol / norethindrone,Birth Control,weight gain,Metabolic,gained a lot of weight,False,False,i gained a lot of weight and had a significant increase in headaches.
+73231,Ethinyl estradiol / norethindrone,Birth Control,headache,Nervous system,headaches,False,False,i gained a lot of weight and had a significant increase in headaches.
+73231,Ethinyl estradiol / norethindrone,Birth Control,mood swings,Psychiatric,moody,False,False,"it left me feeling moody, tired and unbalanced."
+134423,Prednisone,Ulcerative Colitis,diarrhea,Gastrointestinal,diarrhea,False,False,bouts and bouts of diarrhea.
+134423,Prednisone,Ulcerative Colitis,diarrhea,Gastrointestinal,diarrhea,False,False,at first the doctors thought it was an infection (infectious diarrhea) and put me on antibiotics of a week.
+31811,Miconazole,Vaginal Yeast Infection,itching,Skin,itching,False,False,"i used monistat 7 for the first time tonight, and the itching and burning were so severe that i had to get up and shower within 15 minutes."
+92975,Vortioxetine,Depression,nausea,Gastrointestinal,nausea,False,False,"i have had zero nausea, but zero sex drive and i have a hard time concentrating at work."
+92975,Vortioxetine,Depression,depression,Psychiatric,depression,False,True,"it has helped with my depression, but my job is suffering because i cannot concentrate at all."
+92975,Vortioxetine,Depression,memory or concentration problems,Nervous system,cannot concentrate,False,False,"it has helped with my depression, but my job is suffering because i cannot concentrate at all."
+92975,Vortioxetine,Depression,drowsiness,Nervous system,sleepy,False,False,"i no longer want to kill myself, but soon i will be obese, unemployed and sleepy."
+92975,Vortioxetine,Depression,depression,Psychiatric,depressed,False,True,then i will be more depressed...
+212255,Lamotrigine,Seizure Prevention,confusion,Nervous system,confusion,False,False,however since then i have had confusion.
+212255,Lamotrigine,Seizure Prevention,headache,Nervous system,headaches,False,False,headaches.
+212255,Lamotrigine,Seizure Prevention,insomnia,Nervous system,insomnia,False,False,insomnia.
+223214,Estradiol,Postmenopausal Symptoms,hot flashes,Reproductive and hormonal,hot flash,False,True,i generally get only one hot flash per day and i can live with that.
+223214,Estradiol,Postmenopausal Symptoms,palpitations,Cardiovascular,heart palpitations,False,False,i had terrible heart palpitations on the patch.
+72144,Tramadol,Depression,depression,Psychiatric,depression,False,True,i have been depression for over 7 years but in that short period of time i was immediately suicidal.
+72144,Tramadol,Depression,suicidal thoughts,Psychiatric,suicidal,False,True,i have been depression for over 7 years but in that short period of time i was immediately suicidal.
+72144,Tramadol,Depression,headache,Nervous system,headache,False,False,i was sitting with my mom and during all the crying i told her i had a severe headache.
+15003,Ethinyl estradiol / norethindrone,Birth Control,acne,Skin,acne,False,False,i was on this pill to make my periods lighter and clear up my acne.
+15003,Ethinyl estradiol / norethindrone,Birth Control,spotting,Reproductive and hormonal,spotting,False,False,"it made my periods very light, usually lasting less than one day of bleeding, and one day of light spotting."
+15003,Ethinyl estradiol / norethindrone,Birth Control,acne,Skin,acne,False,False,"for acne it did wonders, but only when taken with the antibiotic minocycline, together."
+15003,Ethinyl estradiol / norethindrone,Birth Control,acne,Skin,acne,True,False,"both medications on their own did not effect my acne, but when taken together they helped tremendously."
+222928,Topamax,Migraine Prevention,migraine,Nervous system,migraines,True,True,i was on corgard for 7 years and it did not control my migraines.
+222928,Topamax,Migraine Prevention,migraine,Nervous system,migraines,False,True,i get complex migraines with neuro symptoms...
+222928,Topamax,Migraine Prevention,numbness or tingling,Nervous system,numbness,False,False,numbness on one side of face/arm/hand...
+222928,Topamax,Migraine Prevention,migraine,Nervous system,migraines,True,True,no migraines except for one episode of a few days of the 'aura' but did not go into the full blown scary feeling migraine.
+222928,Topamax,Migraine Prevention,migraine,Nervous system,migraine,False,True,no migraines except for one episode of a few days of the 'aura' but did not go into the full blown scary feeling migraine.
+231299,Trazodone,Depression,depression,Psychiatric,depression,False,True,trazadone seems to be a good drug for insommnia and depression..however i am now on 50mgs alternate nights as i have put on a stone with it .
+231299,Trazodone,Depression,weight gain,Metabolic,weight gain,False,False,i had being on mitrazepam 7.5mgs prior with 2 stone weight gain..weight is now almost more depressing than how i was prior
+83819,Ethinyl estradiol / norgestimate,Birth Control,panic attacks,Psychiatric,panic attacks,False,False,gave me panic attacks .
+83819,Ethinyl estradiol / norgestimate,Birth Control,shortness of breath,Respiratory,shortness of breath,False,False,"i would shake violently, feel chest pains and shortness of breath."
+83819,Ethinyl estradiol / norgestimate,Birth Control,shortness of breath,Respiratory,shortness of breath,False,False,i always had shortness of breath and i always felt very irritated and stressed out for no reason.
+190566,Oxybutynin,Overactive Bladder,dry mouth,Gastrointestinal,dry mouth,False,False,"it helped my bladder, but i got dry mouth and severe sinus swelling."
+190566,Oxybutynin,Overactive Bladder,swelling,Cardiovascular,swelling,False,False,"it helped my bladder, but i got dry mouth and severe sinus swelling."
+92616,Ondansetron,"Nausea/Vomiting, Postoperative",nausea,Gastrointestinal,nauseous,False,True,i had surgery and the post operative narcotics made me very nauseous and i had to throw up.
+92616,Ondansetron,"Nausea/Vomiting, Postoperative",vomiting,Gastrointestinal,throw up,False,True,i had surgery and the post operative narcotics made me very nauseous and i had to throw up.
+92616,Ondansetron,"Nausea/Vomiting, Postoperative",nausea,Gastrointestinal,nausea,False,True,then i got phenergan and all the nausea was finally gone.
+92616,Ondansetron,"Nausea/Vomiting, Postoperative",nausea,Gastrointestinal,nausea,False,True,"i think, for me, phenergan is a better anti-nausea medication, but while ondansetron (zofran) barely made me sleepy, phenergan made me very sleepy."
+92616,Ondansetron,"Nausea/Vomiting, Postoperative",drowsiness,Nervous system,sleepy,False,False,"i think, for me, phenergan is a better anti-nausea medication, but while ondansetron (zofran) barely made me sleepy, phenergan made me very sleepy."
+92616,Ondansetron,"Nausea/Vomiting, Postoperative",drowsiness,Nervous system,sleepy,False,False,"i think, for me, phenergan is a better anti-nausea medication, but while ondansetron (zofran) barely made me sleepy, phenergan made me very sleepy."
+163820,Mirtazapine,Depression,suicidal thoughts,Psychiatric,suicidal,False,True,"before i felt worthless and suicidal, had no appetite, could not sleep, and when i did i suffered from night terrors, and also had a complete lack of energy."
+163820,Mirtazapine,Depression,loss of appetite,Gastrointestinal,no appetite,False,False,"before i felt worthless and suicidal, had no appetite, could not sleep, and when i did i suffered from night terrors, and also had a complete lack of energy."
+163820,Mirtazapine,Depression,insomnia,Nervous system,could not sleep,True,False,"before i felt worthless and suicidal, had no appetite, could not sleep, and when i did i suffered from night terrors, and also had a complete lack of energy."
+163820,Mirtazapine,Depression,fatigue,General,lack of energy,False,False,"before i felt worthless and suicidal, had no appetite, could not sleep, and when i did i suffered from night terrors, and also had a complete lack of energy."
+231926,Trazodone,Depression,depression,Psychiatric,depression,False,True,i was put on trazodone for depression after other antidepressants began giving me restless legs syndrome.
+231926,Trazodone,Depression,restlessness,Nervous system,restless,False,False,i was put on trazodone for depression after other antidepressants began giving me restless legs syndrome.
+231926,Trazodone,Depression,depression,Psychiatric,depression,False,True,it has been great for both sleep and depression.
+231926,Trazodone,Depression,muscle pain,Musculoskeletal,sore muscles,False,False,i am having side effects of stuffy nose and sore muscles.
+231926,Trazodone,Depression,depression,Psychiatric,depression,False,True,overall it has been the best one i have tried so far for depression.
+212008,Lamotrigine,Seizure Prevention,seizure,Nervous system,seizures,False,True,"my husband began taking this about 20 years ago after being on dilantin for 6 years, when he was on dilantin, he had horrible side effects and still had seizures...to us this is a miracle drug...not a seizure since beginning it!"
+212008,Lamotrigine,Seizure Prevention,seizure,Nervous system,seizure,True,True,"my husband began taking this about 20 years ago after being on dilantin for 6 years, when he was on dilantin, he had horrible side effects and still had seizures...to us this is a miracle drug...not a seizure since beginning it!"
+71745,Tramadol,Pain,bruising,Skin,bruise,False,False,i manged to bruise my lower back to my hip.
+71745,Tramadol,Pain,bruising,Skin,bruises,False,False,doctor gave me tramadol for the acute pain from the bruises on the hip.
+71745,Tramadol,Pain,stiffness,Musculoskeletal,stiffness,True,False,and it is been wonderful i can move no pain from stiffness i can move in ways i have not been able to in years
+166061,Levonorgestrel,Emergency Contraception,breast tenderness,Reproductive and hormonal,tender breasts,False,False,"1 week after taking the pills i had a lot of vaginal discharge and tender breasts which really scared me because they resembled early pregnancy symptoms, but exactly 2 weeks later, i got my period."
+230309,Meloxicam,Inflammatory Conditions,headache,Nervous system,headaches,False,False,i am a 43 year old female and was taken this for headaches due to post concussion syndrome from a car accident 4 months ago.
+230309,Meloxicam,Inflammatory Conditions,rash,Skin,rashes,False,False,"i also had rashes, skin tingling, bloating, not being able to empty my bladder and many more."
+230309,Meloxicam,Inflammatory Conditions,numbness or tingling,Nervous system,tingling,False,False,"i also had rashes, skin tingling, bloating, not being able to empty my bladder and many more."
+230309,Meloxicam,Inflammatory Conditions,bloating,Gastrointestinal,bloating,False,False,"i also had rashes, skin tingling, bloating, not being able to empty my bladder and many more."
+230309,Meloxicam,Inflammatory Conditions,hair loss,Skin,losing hair,False,False,losing hair is under rare side effects.
+10671,Spironolactone,Acne,acne,Skin,acne,False,True,"when i was a teenager i had *mild* cystic acne---mild meaning i would only get one or two cysts a month, but the ones i did get were huge, red, painful, ugly, and often left a scar."
+10671,Spironolactone,Acne,fatigue,General,exhausted,False,False,"years later, approaching the age of 30 and having exhausted every treatment under the sun, it was not getting any better."
+10671,Spironolactone,Acne,acne,Skin,acne,False,True,my skin is smooth and acne-free.
+10671,Spironolactone,Acne,drowsiness,Nervous system,groggy,False,False,the only side effect is i am groggy for a few hours so i take it at night.
+115336,Propofol,Anesthesia,anxiety,Psychiatric,anxious,False,False,i was quite anxious about possibly feeling pain.
+222040,Fluconazole,Vaginal Yeast Infection,yeast infection,Reproductive and hormonal,yeast infection,False,True,this is my first yeast infection and they are nasty little demons.
+143284,Etonogestrel,Birth Control,weight gain,Metabolic,gained weight,False,False,i have also gained weight even though i am incredibly active.
+143284,Etonogestrel,Birth Control,mood swings,Psychiatric,mood swings,False,False,my mood swings are insane!
+143284,Etonogestrel,Birth Control,anxiety,Psychiatric,anxiety,False,False,i have severe anxiety and depression.
+143284,Etonogestrel,Birth Control,depression,Psychiatric,depression,False,False,i have severe anxiety and depression.
+225319,Bupropion,Smoking Cessation,depression,Psychiatric,depression,False,False,i used this drug 15 years ago for situational depression.
+225319,Bupropion,Smoking Cessation,depression,Psychiatric,depressed,True,False,the freedom which comes from not being depressed or a slave to nicotine is priceless.
+172495,Clonazepam,Insomnia,restlessness,Nervous system,restless,False,False,it was not easy and there were many restless nights filled with anxiety.
+172495,Clonazepam,Insomnia,anxiety,Psychiatric,anxiety,False,False,it was not easy and there were many restless nights filled with anxiety.
+142015,Escitalopram,Depression,depression,Psychiatric,depression,False,True,"i am a 42 year old male who suffered from drug abuse, severe depression and social anxiety disorder."
+142015,Escitalopram,Depression,anxiety,Psychiatric,anxiety,False,False,"i am a 42 year old male who suffered from drug abuse, severe depression and social anxiety disorder."
+142015,Escitalopram,Depression,bruising,Skin,bruising,False,False,"minor side effects included bruising (when taken with aspirin), trouble sleeping, increased sweating and hyper-activity, all of which disappeared after lowering my dose from 20 to 10mg."
+142015,Escitalopram,Depression,insomnia,Nervous system,trouble sleeping,False,False,"minor side effects included bruising (when taken with aspirin), trouble sleeping, increased sweating and hyper-activity, all of which disappeared after lowering my dose from 20 to 10mg."
+142015,Escitalopram,Depression,sweating,Skin,sweating,False,False,"minor side effects included bruising (when taken with aspirin), trouble sleeping, increased sweating and hyper-activity, all of which disappeared after lowering my dose from 20 to 10mg."
+65812,Propranolol,Performance Anxiety,drowsiness,Nervous system,sleepy,False,False,i took it before class about 45 minutes before and started feeling relaxed and a little sleepy 20 minutes before my speech.
+65812,Propranolol,Performance Anxiety,tremor,Nervous system,shakiness,True,False,i went up and felt no nerves and gave my speech as i practiced in my room alone without any shakiness or any pauses.
+65812,Propranolol,Performance Anxiety,anxiety,Psychiatric,anxiety,False,True,i highly recommend this medication for speech anxiety.
+202492,Lithium,Bipolar Disorder,depression,Psychiatric,depression,False,False,my dosage has fluctuated because i am also medicated for manic depression.
+202492,Lithium,Bipolar Disorder,depression,Psychiatric,depression,False,False,"i am 37 and have been medicated, on and off, for depression since i was 18."
+202492,Lithium,Bipolar Disorder,depression,Psychiatric,depression,True,False,"lithium seems to help with my bipolar symptoms, not so much for my depression."
+202492,Lithium,Bipolar Disorder,increased thirst,Metabolic,increased thirst,False,False,"my side effects have been: increased thirst, tremors, weight loss & occasional stomach aches if i do not eat enough when i take my pills."
+202492,Lithium,Bipolar Disorder,tremor,Nervous system,tremors,False,False,"my side effects have been: increased thirst, tremors, weight loss & occasional stomach aches if i do not eat enough when i take my pills."
+165636,Levonorgestrel,Emergency Contraception,headache,Nervous system,headache,False,False,"day 1 was at night, gave me a slight headache and made me depressed."
+165636,Levonorgestrel,Emergency Contraception,depression,Psychiatric,depressed,False,False,"day 1 was at night, gave me a slight headache and made me depressed."
+165636,Levonorgestrel,Emergency Contraception,dizziness,Nervous system,dizziness,False,False,day 2 i felt fine all day but had a few instances of dizziness.
+165636,Levonorgestrel,Emergency Contraception,cramps,Reproductive and hormonal,cramps,False,False,about a week in i had mild cramps and slightly sore breasts.
+165636,Levonorgestrel,Emergency Contraception,breast tenderness,Reproductive and hormonal,sore breasts,False,False,about a week in i had mild cramps and slightly sore breasts.
+153496,Doxycycline,Acne,acne,Skin,acne,False,True,"it might take you a while once you start using it to notice the effects but once it does, it literally will take away any acne you have."
+30669,Miconazole,Vaginal Yeast Infection,itching,Skin,itchy,False,False,holy itchy vagina!!!
+45392,Fluoxetine,Premenstrual Dysphoric Disorder,fatigue,General,exhaustion,False,False,"i have had some side effects...in the beginning just overall weird feeling, exhaustion, wake up feeling like i had not slept, dry mouth, headaches, at the one month mark i started getting bad indigestion (now i take an acid reducer pill and half glass of milk)."
+45392,Fluoxetine,Premenstrual Dysphoric Disorder,dry mouth,Gastrointestinal,dry mouth,True,False,"i have had some side effects...in the beginning just overall weird feeling, exhaustion, wake up feeling like i had not slept, dry mouth, headaches, at the one month mark i started getting bad indigestion (now i take an acid reducer pill and half glass of milk)."
+45392,Fluoxetine,Premenstrual Dysphoric Disorder,headache,Nervous system,headaches,True,False,"i have had some side effects...in the beginning just overall weird feeling, exhaustion, wake up feeling like i had not slept, dry mouth, headaches, at the one month mark i started getting bad indigestion (now i take an acid reducer pill and half glass of milk)."
+45392,Fluoxetine,Premenstrual Dysphoric Disorder,heartburn,Gastrointestinal,indigestion,False,False,"i have had some side effects...in the beginning just overall weird feeling, exhaustion, wake up feeling like i had not slept, dry mouth, headaches, at the one month mark i started getting bad indigestion (now i take an acid reducer pill and half glass of milk)."
+45392,Fluoxetine,Premenstrual Dysphoric Disorder,depression,Psychiatric,depression,False,False,"the anger, the negative thinking, the impulsive verbal reactions, the depression, the anxiety...all gone."
+45392,Fluoxetine,Premenstrual Dysphoric Disorder,anxiety,Psychiatric,anxiety,False,False,"the anger, the negative thinking, the impulsive verbal reactions, the depression, the anxiety...all gone."
+45392,Fluoxetine,Premenstrual Dysphoric Disorder,low libido,Psychiatric,lost my sex drive,True,False,i do not have blunted feelings and i have not lost my sex drive!
+76398,Liraglutide,Weight Loss,vomiting,Gastrointestinal,vomited,False,False,"few side effects: dehydrated, vomited once, nauseous here and there."
+76398,Liraglutide,Weight Loss,nausea,Gastrointestinal,nauseous,False,False,"few side effects: dehydrated, vomited once, nauseous here and there."
+228117,Etonogestrel,Birth Control,nausea,Gastrointestinal,nauseous,False,False,the day i got it inserted and the day after i was very nauseous and dizzy.
+228117,Etonogestrel,Birth Control,dizziness,Nervous system,dizzy,False,False,the day i got it inserted and the day after i was very nauseous and dizzy.
+228117,Etonogestrel,Birth Control,loss of appetite,Gastrointestinal,lost my appetite,False,False,i also lost my appetite for about a week.
+228117,Etonogestrel,Birth Control,itching,Skin,itching,False,False,after that everything went back to normal until my arm started itching so bad that i was itching it raw.
+228117,Etonogestrel,Birth Control,itching,Skin,itching,False,False,after that everything went back to normal until my arm started itching so bad that i was itching it raw.
+228117,Etonogestrel,Birth Control,itching,Skin,itching,False,False,i had to wrap my arm to keep myself from itching it in my sleep.
+185086,Harvoni,Hepatitis C,fatigue,General,fatigue,False,False,"i have had some fatigue and a couple of mild headaches, more in the first week or two."
+185086,Harvoni,Hepatitis C,headache,Nervous system,headaches,False,False,"i have had some fatigue and a couple of mild headaches, more in the first week or two."
+72672,Ethinyl estradiol / norethindrone,Birth Control,headache,Nervous system,headaches,False,False,"at first it was ok, my headaches improved and it helped decrease my milk supply faster."
+72672,Ethinyl estradiol / norethindrone,Birth Control,headache,Nervous system,headaches,False,False,but once i got on the second pack i started having frequent headaches and migraines.
+72672,Ethinyl estradiol / norethindrone,Birth Control,migraine,Nervous system,migraines,False,False,but once i got on the second pack i started having frequent headaches and migraines.
+72672,Ethinyl estradiol / norethindrone,Birth Control,bloating,Gastrointestinal,bloated,False,False,but i get bloated almost every day and i literally have no energy.
+72672,Ethinyl estradiol / norethindrone,Birth Control,fatigue,General,no energy,False,False,but i get bloated almost every day and i literally have no energy.
+72672,Ethinyl estradiol / norethindrone,Birth Control,depression,Psychiatric,depression,True,False,"i am not prone to depression at all, yet since i have started this i get depressed for long stretches of time, and i get extremely irritable."
+72672,Ethinyl estradiol / norethindrone,Birth Control,depression,Psychiatric,depressed,False,False,"i am not prone to depression at all, yet since i have started this i get depressed for long stretches of time, and i get extremely irritable."
+72672,Ethinyl estradiol / norethindrone,Birth Control,irritability,Psychiatric,irritable,False,False,"i am not prone to depression at all, yet since i have started this i get depressed for long stretches of time, and i get extremely irritable."
+41608,Clonidine,ADHD,headache,Nervous system,headaches,True,False,"did not work, massive headaches, gross night sweats."
+41608,Clonidine,ADHD,night sweats,Reproductive and hormonal,night sweats,True,False,"did not work, massive headaches, gross night sweats."
+41608,Clonidine,ADHD,anxiety,Psychiatric,anxiety,False,False,"finally got a new doctor and she puts me on catapres because it helps with anxiety (which i have bundles of) and prescribing a stimulant would lead to ""questions about her qualifications"" (seriously tho)."
+41608,Clonidine,ADHD,fatigue,General,lethargic,False,False,"taking it at night with my trazodone does help put me to sleep, but has long-lasting lethargic effects during the day that end up causing ironic panic attacks at work because i hate feeling sedated when i need to be alert."
+41608,Clonidine,ADHD,panic attacks,Psychiatric,panic attacks,False,False,"taking it at night with my trazodone does help put me to sleep, but has long-lasting lethargic effects during the day that end up causing ironic panic attacks at work because i hate feeling sedated when i need to be alert."
+41608,Clonidine,ADHD,drowsiness,Nervous system,sedated,False,False,"taking it at night with my trazodone does help put me to sleep, but has long-lasting lethargic effects during the day that end up causing ironic panic attacks at work because i hate feeling sedated when i need to be alert."
+73431,Ethinyl estradiol / norethindrone,Birth Control,migraine,Nervous system,migraines,False,False,had bad migraines the first 5-6 months of taking it.
+73431,Ethinyl estradiol / norethindrone,Birth Control,weight gain,Metabolic,weight gain,True,False,the only good thing about these pills were that i had no weight gain.
+95910,Sertraline,Depression,anxiety,Psychiatric,anxiety,False,False,"i have tried to battle my way through significant anxiety at work, and an increase in depressive symptoms for several years."
+95910,Sertraline,Depression,anxiety,Psychiatric,anxiety,False,False,"i have taken for 5 weeks with very positive results in terms of mood and anxiety levels gradually improving, it is not perfect but i would not expect that."
+95910,Sertraline,Depression,insomnia,Nervous system,insomnia,False,False,"side effects have been increased insomnia, but without so much anxiety, so it is bearable."
+95910,Sertraline,Depression,anxiety,Psychiatric,anxiety,True,False,"side effects have been increased insomnia, but without so much anxiety, so it is bearable."
+132809,Prochlorperazine,Nausea/Vomiting,vomiting,Gastrointestinal,vomiting,False,True,i never imagined that there was a pill that could make you stop vomiting.
+132809,Prochlorperazine,Nausea/Vomiting,vomiting,Gastrointestinal,throwing up,False,True,"when i was very sick yesterday and could non stop throwing up, i took this and it stopped completely."
+20128,Macrobid,Bladder Infection,sweating,Skin,sweating,False,False,i was shaking and sweating and could not even keep water down.
+20128,Macrobid,Bladder Infection,vomiting,Gastrointestinal,vomit,False,False,"i am on my 4th dose and symptoms are subsiding..i feel like i am going to vomit, have a headache and am extremely dizzy."
+20128,Macrobid,Bladder Infection,headache,Nervous system,headache,False,False,"i am on my 4th dose and symptoms are subsiding..i feel like i am going to vomit, have a headache and am extremely dizzy."
+20128,Macrobid,Bladder Infection,dizziness,Nervous system,dizzy,False,False,"i am on my 4th dose and symptoms are subsiding..i feel like i am going to vomit, have a headache and am extremely dizzy."
+38299,Chlorhexidine,Gingivitis,sore throat,Respiratory,sore throat,False,False,"from last few months i have suffered from serious mouth problems like, problem in tongue raising, problem in right corner of tongue ,throat problem, gum and teeth problem, white and red patches in mouth, thick white film on tongue, sore throat, hard to chew and swallow, jaw locked etc.."
+123079,Ethinyl estradiol / norgestrel,Birth Control,acne,Skin,acne,False,False,"i started taking this pill over 1 week ago, ever since i have had horrible acne!"
+82738,Maxalt-MLT,Migraine,migraine,Nervous system,migraine,False,True,"when i first tried it, my migraine was being relieved in about 30 minutes."
+82738,Maxalt-MLT,Migraine,headache,Nervous system,headache,False,True,"previously, my headache pain lasted about 16 hours."
+82738,Maxalt-MLT,Migraine,drowsiness,Nervous system,drowsy,False,False,can make me a little drowsy sometimes.
+224203,Levothyroxine,Underactive Thyroid,headache,Nervous system,headache,False,False,i do have to take a particular brand of it though as the other brand give me a severe headache but luckily my pharmacist has my brand on his computer and that is the only one i am given.
+165000,Phentermine / topiramate,Weight Loss,numbness or tingling,Nervous system,tingling,False,False,only side effect is tingling in hands now and then.
+72450,Tramadol,Restless Legs Syndrome,restlessness,Nervous system,restless,False,True,i finally got immediate relief for my restless leg syndrome after suffering for many months and taking other medicines like horizant.
+203536,Carisoprodol,Muscle Spasm,muscle twitching,Nervous system,muscle spasms,False,True,experience horrible muscle spasms due to cerebral palsy was on a very high dose of zanaflex for the last eight years topped out on that and my very brave and forward thinking doc put me on soma three times a day.
+203536,Carisoprodol,Muscle Spasm,suicidal thoughts,Psychiatric,suicidal,False,False,it does wonders coupled with opiate lyrica and an nsaids i virtually have little to no spasms and wake up everyday happy instead of suicidal.
+210900,Mirtazapine,Post Traumatic Stress Disorder,dizziness,Nervous system,vertigo,False,False,after years of treatment for vertigo 'imbalance ' and 'globular' sensation my doctor prescribed me many medications.
+210900,Mirtazapine,Post Traumatic Stress Disorder,weight gain,Metabolic,gained 35 pounds,False,False,although i gained 35 pounds because it increases your appetite.
+210900,Mirtazapine,Post Traumatic Stress Disorder,dizziness,Nervous system,vertigo,True,False,i am so happy to not have vertigo or any other symptoms.
+61788,Citalopram,Generalized Anxiety Disorder,anxiety,Psychiatric,anxiety,False,True,"when i was fifteen, i was diagnosed with manic depressive disorder and generalized anxiety disorder."
+61788,Citalopram,Generalized Anxiety Disorder,suicidal thoughts,Psychiatric,suicidal,False,False,"both caused me to have suicidal tendencies, panic attacks, and vomiting."
+61788,Citalopram,Generalized Anxiety Disorder,panic attacks,Psychiatric,panic attacks,False,False,"both caused me to have suicidal tendencies, panic attacks, and vomiting."
+61788,Citalopram,Generalized Anxiety Disorder,vomiting,Gastrointestinal,vomiting,False,False,"both caused me to have suicidal tendencies, panic attacks, and vomiting."
+61788,Citalopram,Generalized Anxiety Disorder,panic attacks,Psychiatric,panic attacks,True,False,"the only issues with the medication are that it does not completely prevent panic attacks, it causes a heavy menstrual flow, and it causes drowsiness."
+61788,Citalopram,Generalized Anxiety Disorder,drowsiness,Nervous system,drowsiness,False,False,"the only issues with the medication are that it does not completely prevent panic attacks, it causes a heavy menstrual flow, and it causes drowsiness."
+223036,Topamax,Bipolar Disorder,numbness or tingling,Nervous system,tingling,False,False,"tingling in hands and feet still persist, especially when i am cold."
+220973,Neulasta,Neutropenia Associated with Chemotherapy,allergic reaction,General,allergic reaction,False,False,i am not sure how effective the shot was but i am giving a low rating due to a severe allergic reaction.
+220973,Neulasta,Neutropenia Associated with Chemotherapy,rash,Skin,rash,False,False,by 5pm my feet were burning a rash swept up my whole body.
+202782,Loperamide,Diarrhea,irritability,Psychiatric,irritable,False,False,i take this for irritable bowel syndrome control and it works very well.
+219988,Amitriptyline,Insomnia,dry mouth,Gastrointestinal,dry mouth,False,False,i do get super sticky tongue due to the dry mouth.
+118036,Apixaban,Thromboembolic Stroke Prophylaxis,itching,Skin,itching,False,False,i began itching head to toe since april 2017.
+118036,Apixaban,Thromboembolic Stroke Prophylaxis,itching,Skin,itching,False,False,i cannot wait to stop itching!!
+118036,Apixaban,Thromboembolic Stroke Prophylaxis,itching,Skin,itching,False,False,inside my ear canals are itching.
+118036,Apixaban,Thromboembolic Stroke Prophylaxis,insomnia,Nervous system,insomnia,False,False,"i am also suffering from insomnia and what do you know, it is from this drug."
+118036,Apixaban,Thromboembolic Stroke Prophylaxis,restlessness,Nervous system,restless,False,False,"restless leg syndrome, confusion, i can go on and on."
+118036,Apixaban,Thromboembolic Stroke Prophylaxis,confusion,Nervous system,confusion,False,False,"restless leg syndrome, confusion, i can go on and on."
+122573,Linaclotide,"Constipation, Chronic",weight gain,Metabolic,weight gain,False,False,"i plan on taking it only on days i want to have a bm due to negative reviews about weight gain, diarrhea, and other negative information"
+122573,Linaclotide,"Constipation, Chronic",diarrhea,Gastrointestinal,diarrhea,False,False,"i plan on taking it only on days i want to have a bm due to negative reviews about weight gain, diarrhea, and other negative information"
+21162,Paliperidone,Schizophrenia,headache,Nervous system,headache,False,False,i had severe pulsating throughout my whole body and have had a constant painful headache for 4 months straight now!
+21162,Paliperidone,Schizophrenia,headache,Nervous system,headache,False,False,"they have lowered the dose from 100mg to 75mg and the pain is still bad so next month are lowering it to 50mg and the dr is very reluctant to blame the drug!which is crazy as we did mri scan and everything and the drug company leaflet explains headache is a very common side effect!!my experience is terrible would not recommend these drugs to anyone ,"
+202339,Lithium,Schizoaffective Disorder,weight gain,Metabolic,weight gain,False,False,i have been taking lithium for about four months and finally feel normal..besides the side effects of extreme thirst and weight gain i can deal with..i just love the fact that i have my life back
+4619,Belviq,Obesity,headache,Nervous system,headaches,False,False,"i just cannot deal with the headaches, which is why i will have to stop taking them."
+45283,Fluoxetine,Hot Flashes,hot flashes,Reproductive and hormonal,hot flashes,False,True,i did not want to take hormones for hot flashes but the hot flashes were bad enough that i was going to try hormone therapy anyway.
+45283,Fluoxetine,Hot Flashes,hot flashes,Reproductive and hormonal,hot flashes,False,True,i did not want to take hormones for hot flashes but the hot flashes were bad enough that i was going to try hormone therapy anyway.
+45283,Fluoxetine,Hot Flashes,hot flashes,Reproductive and hormonal,hot flashes,False,True,my family doctor suggested fluoxetine or prozac for hot flashes.
+45283,Fluoxetine,Hot Flashes,hot flashes,Reproductive and hormonal,hot flashes,False,True,i had never heard of taking an antidepressant for hot flashes before so i studied before saying yes.
+45283,Fluoxetine,Hot Flashes,hot flashes,Reproductive and hormonal,hot flashes,False,True,i have occasional hot flashes that are milder than before an way way less frequent.
+45283,Fluoxetine,Hot Flashes,anxiety,Psychiatric,anxiety,False,False,on the flip side it has also helped with some anxiety issues i did not realize i was experiencing.
+24242,Tretinoin,Acne,acne,Skin,pimples,False,True,i have been using since the first week of august and now its october i see improvement but i still have scars and get pimples here and there and all my breakouts are gone and hopefully after 12 weeks i see more improvement.
+24242,Tretinoin,Acne,acne,Skin,breakouts,False,True,i have been using since the first week of august and now its october i see improvement but i still have scars and get pimples here and there and all my breakouts are gone and hopefully after 12 weeks i see more improvement.
+162524,Rifaximin,Hepatic Encephalopathy,depression,Psychiatric,depression,False,False,he also has more energy and less depression.
+202486,Lithium,Bipolar Disorder,tremor,Nervous system,tremor,False,False,"i became hypothyroid had to take medicines for that, tremor had to take medicines for that (did not work well)."
+184156,Hydroxyzine,Anxiety,insomnia,Nervous system,insomnia,False,False,"in the last month i was full blown with panic, sense of fear, insomnia, fear of being alone!"
+184156,Hydroxyzine,Anxiety,anxiety,Psychiatric,anxiety,False,True,"i left that state and returned to florida, my home land, and again the insane anxiety, and after 2 trips to er i was prescribed hydroxyzine."
+184156,Hydroxyzine,Anxiety,suicidal thoughts,Psychiatric,suicidal thoughts,False,False,walla my suicidal thoughts were gone!
+69742,Chlorpheniramine / hydrocodone,Cough,night sweats,Reproductive and hormonal,night sweats,False,False,"it gives me night sweats, but more concerning, i get really high levels of anxiety and i am concerned about my breathing."
+69742,Chlorpheniramine / hydrocodone,Cough,anxiety,Psychiatric,anxiety,False,False,"it gives me night sweats, but more concerning, i get really high levels of anxiety and i am concerned about my breathing."
+69742,Chlorpheniramine / hydrocodone,Cough,insomnia,Nervous system,insomnia,False,False,result is massive insomnia and i still cough.
+190517,Oxybutynin,Hyperhidrosis,sweating,Skin,sweaty,False,True,"i have been abnormally sweaty as long as i can remember - small walks in any kind of warmth i would be soaked, even shovelling snow in (actual) single digit temperatures would result with me soaking through coats."
+190517,Oxybutynin,Hyperhidrosis,sweating,Skin,sweating,False,True,i have been on it for three days and my sweating is gone.
+126055,Viibryd,Depression,depression,Psychiatric,depression,False,True,i have had depression from age 12 and am now 40.
+126055,Viibryd,Depression,depression,Psychiatric,depression,False,True,so i quit all depression medicines for 3yrs (not advisable!).
+126055,Viibryd,Depression,depression,Psychiatric,depressed,False,True,i became more depressed than i had ever been in my life.
+126055,Viibryd,Depression,nausea,Gastrointestinal,nausea,False,False,i used the gradual dose increase and i had bad nausea but it did eventually pass as long as i took it with a high protein breakfast.
+126055,Viibryd,Depression,withdrawal symptoms,General,withdrawal symptoms,False,False,i do get withdrawal symptoms if i miss a dose but to me it is still worth it!
+143939,Etonogestrel,Birth Control,spotting,Reproductive and hormonal,spotting,False,False,"i have had spotting on and off since the third week of having it in, i usually have very heavy periods, but since i have had it in i feel they got rather light."
+143939,Etonogestrel,Birth Control,heavy bleeding,Reproductive and hormonal,heavy periods,False,False,"i have had spotting on and off since the third week of having it in, i usually have very heavy periods, but since i have had it in i feel they got rather light."
+143939,Etonogestrel,Birth Control,spotting,Reproductive and hormonal,spotting,False,False,aside from the random spotting i do not mind it.
+82728,Maxalt-MLT,Migraine,headache,Nervous system,headaches,False,True,have had headaches almost daily for over 4 years.
+82728,Maxalt-MLT,Migraine,headache,Nervous system,headaches,False,True,sometimes i have 3 headaches a day so that limited amount does not keep me very functional.
+171193,Levitra,Erectile Dysfunction,headache,Nervous system,headaches,True,False,felt bigger and stronger and did not experience the headaches that i had with the others.
+32261,Lisinopril,High Blood Pressure,weight gain,Metabolic,gained 90 lbs,False,False,"i have already gained 90 lbs, my sex drive is non-existent, i break out in hives from head-to-toe several times a week, i have constant diarrhea interspersed with prolonged bouts of constipation."
+32261,Lisinopril,High Blood Pressure,hives,Skin,hives,False,False,"i have already gained 90 lbs, my sex drive is non-existent, i break out in hives from head-to-toe several times a week, i have constant diarrhea interspersed with prolonged bouts of constipation."
+32261,Lisinopril,High Blood Pressure,diarrhea,Gastrointestinal,diarrhea,False,False,"i have already gained 90 lbs, my sex drive is non-existent, i break out in hives from head-to-toe several times a week, i have constant diarrhea interspersed with prolonged bouts of constipation."
+32261,Lisinopril,High Blood Pressure,constipation,Gastrointestinal,constipation,False,False,"i have already gained 90 lbs, my sex drive is non-existent, i break out in hives from head-to-toe several times a week, i have constant diarrhea interspersed with prolonged bouts of constipation."
+32261,Lisinopril,High Blood Pressure,stomach pain,Gastrointestinal,abdominal pain,False,False,"my hair has been falling out in clumps, i have constant back and abdominal pain."
+32261,Lisinopril,High Blood Pressure,acne,Skin,acne,False,False,i have developed female breasts and facial acne as if i am still 13 years old.
+22102,Baclofen,Cervical Dystonia,stiffness,Musculoskeletal,stiffness,False,False,it also improved my sleep by lessening nighttime stiffness (i also take 500mg magnesium at bedtime) side effects are tolerable however- do not take with narcotics or alcohol
+139344,Armodafinil,Shift Work Sleep Disorder,tremor,Nervous system,jitters,False,False,"however, zero jitters and zero over active bladder."
+100345,Desogestrel / ethinyl estradiol,Birth Control,cramps,Reproductive and hormonal,cramps,False,False,"i originally went on birth control because i get really bad cramps before i get my period, during, and after."
+100345,Desogestrel / ethinyl estradiol,Birth Control,migraine,Nervous system,migraines,False,False,"it gave me migraines every 3 days, it was so bad."
+127136,Metoclopramide,Migraine,migraine,Nervous system,migraine,False,True,i went to er for a three day migraine after sumatriptan would not work.
+127136,Metoclopramide,Migraine,restlessness,Nervous system,restless,False,False,after a few minutes i became very restless and could not stop shaking.
+127136,Metoclopramide,Migraine,migraine,Nervous system,migraine,False,True,i slept great for almost 3 hours in the er and my migraine was gone when i left.
+31347,Miconazole,Vaginal Yeast Infection,itching,Skin,itchy,False,False,"currently on day 5 of 7, laying in bed miserable from the itchy burning feeling."
+31347,Miconazole,Vaginal Yeast Infection,burning sensation,General,burning feeling,False,True,"currently on day 5 of 7, laying in bed miserable from the itchy burning feeling."
+31347,Miconazole,Vaginal Yeast Infection,insomnia,Nervous system,cannot sleep,False,False,i thought as the days went by it would lessen but i cannot sleep i am on the verge of tears.
+194480,Atorvastatin,High Cholesterol,weakness,Musculoskeletal,weakness,False,False,"near the 1st year, i began experiencing significant/unusual leg weakness and knee pain when standing from a kneeling position."
+194480,Atorvastatin,High Cholesterol,weakness,Musculoskeletal,weakness,False,False,"then weakness and pain to my finger/shoulder joints and a ""forgetfulness."" overall, i felt ""rickety."" my md said to stay on it."
+194480,Atorvastatin,High Cholesterol,memory or concentration problems,Nervous system,forgetfulness,False,False,"then weakness and pain to my finger/shoulder joints and a ""forgetfulness."" overall, i felt ""rickety."" my md said to stay on it."
+112046,Gabapentin,Fibromyalgia,anxiety,Psychiatric,anxiety,False,False,i lost both parents recently within 12 months so i have immense anxiety.
+144998,Etonogestrel,Birth Control,fatigue,General,always tired,False,False,i just like the side affects of it i am always tired at work which is bad because i tend to fall asleep without even knowing it.
+144998,Etonogestrel,Birth Control,fatigue,General,no energy,False,False,i have no energy all i really want to do is stay in the bed and sleep.
+144998,Etonogestrel,Birth Control,cramps,Reproductive and hormonal,cramps,False,False,when my period comes my back hurts really bad and i get really bad cramps.
+144998,Etonogestrel,Birth Control,mood swings,Psychiatric,mood swings,False,False,i have mood swings all the time.
+144998,Etonogestrel,Birth Control,depression,Psychiatric,depressed,False,False,i cry unexpectedly i feel very depressed i sit in the dark at my house every day.
+169312,Acetazolamide,Mountain Sickness / Altitude Sickness,dizziness,Nervous system,dizziness,False,False,"we did feel some very slight dizziness/lightheadedness when we first started it, but were able to pretty much ignore it."
+169312,Acetazolamide,Mountain Sickness / Altitude Sickness,dizziness,Nervous system,lightheadedness,False,False,"we did feel some very slight dizziness/lightheadedness when we first started it, but were able to pretty much ignore it."
+231690,Trazodone,Depression,restlessness,Nervous system,restless,False,False,sometimes i have restless legs and a slight headache but i will take that over depression and loss of interest any day!
+231690,Trazodone,Depression,headache,Nervous system,headache,False,False,sometimes i have restless legs and a slight headache but i will take that over depression and loss of interest any day!
+231690,Trazodone,Depression,depression,Psychiatric,depression,False,True,sometimes i have restless legs and a slight headache but i will take that over depression and loss of interest any day!
+74003,Ethinyl estradiol / norethindrone,Birth Control,weight gain,Metabolic,weight gain,True,False,"no weight gain, no acne, no bleeding, no change in libido."
+74003,Ethinyl estradiol / norethindrone,Birth Control,acne,Skin,acne,True,False,"no weight gain, no acne, no bleeding, no change in libido."
+166302,Levonorgestrel,Emergency Contraception,headache,Nervous system,headache,False,False,"next time, save yourself the headache and wrap it up."
+150401,Sulfamethoxazole / trimethoprim,Bacterial Skin Infection,swelling,Cardiovascular,swelling,False,False,"1st day after, swelling has stopped progressing."
+150401,Sulfamethoxazole / trimethoprim,Bacterial Skin Infection,swelling,Cardiovascular,swelling,False,False,"at day 4, all swelling, tenderness, and warmth are localized to just around the cuticles and the flesh of the finger tip."
+150401,Sulfamethoxazole / trimethoprim,Bacterial Skin Infection,swelling,Cardiovascular,swelling,False,False,unsure if there is pus or just swelling.
+150401,Sulfamethoxazole / trimethoprim,Bacterial Skin Infection,headache,Nervous system,headaches,True,False,"i have not had complications, no allergies, stomach, or headaches."
+19020,Chlordiazepoxide,Anxiety,anxiety,Psychiatric,anxiety,False,True,"my doctor will not prescribe xanax, klonopin, or ativan for anxiety, but he was comfortable giving me a script for librium (chlordiazepoxide) 25mg capsules 4x a day for my anxiety."
+19020,Chlordiazepoxide,Anxiety,anxiety,Psychiatric,anxiety,False,True,"my doctor will not prescribe xanax, klonopin, or ativan for anxiety, but he was comfortable giving me a script for librium (chlordiazepoxide) 25mg capsules 4x a day for my anxiety."
+225493,Bupropion,Major Depressive Disorder,anxiety,Psychiatric,anxiety,False,False,"i take cymbalta for my major depressive disorder (mdd) and wellbutrin for mdd and anxiety, well i just started taking the wellbutrin this is my 3rd week and i have noticed that i feel more energetic and it is improved my mood."
+225493,Bupropion,Major Depressive Disorder,restlessness,Nervous system,restless,False,False,the only bad thing about it is that if you take it late in the day it will make you restless that is why i take it in the mornings otherwise i would have rated it a 10.
+50444,Gabapentin,Migraine,migraine,Nervous system,migraine,False,True,i just started taking this medication as a preventive migraine treatment this month/august 2012.
+50444,Gabapentin,Migraine,migraine,Nervous system,migraine,False,True,"i did have one migraine starting and what is usually a 10 on the pain scale was only about a 3-4, and all i did was take a percocet 5mg for the pain, got a really hot shower to relax my muscles, took one of my imitrex nasal sprays, laid down, went to sleep and it was totally gone when i woke up in a few hours."
+161930,Ciprofloxacin,Urinary Tract Infection,headache,Nervous system,headache,False,False,i had a pounding headache for the first 3 days of taking it but i did not care if it was going to help me with the pain of my uti.
+81922,Liraglutide,Obesity,fatigue,General,tiredness,False,False,"side effects are extreme tiredness, constipation & heart burn."
+81922,Liraglutide,Obesity,constipation,Gastrointestinal,constipation,False,False,"side effects are extreme tiredness, constipation & heart burn."
+2182,Metformin,Polycystic Ovary Syndrome,cramps,Reproductive and hormonal,cramps,False,False,"i have also been taking provera to try and regulate my bleeding which unfortunately is not yet giving me the desired effects, i am currently suffering a lot of cramps and heavy bleeding but am trying hard to stick with it by focusing on what i want at the end of all this which is hopefully a successful pregnancy and a healthy baby."
+2182,Metformin,Polycystic Ovary Syndrome,heavy bleeding,Reproductive and hormonal,heavy bleeding,False,False,"i have also been taking provera to try and regulate my bleeding which unfortunately is not yet giving me the desired effects, i am currently suffering a lot of cramps and heavy bleeding but am trying hard to stick with it by focusing on what i want at the end of all this which is hopefully a successful pregnancy and a healthy baby."
+30770,Miconazole,Vaginal Yeast Infection,yeast infection,Reproductive and hormonal,yeast infection,True,True,no yeast infection in the world is worse then this.
+31880,Miconazole,Vaginal Yeast Infection,itching,Skin,itch,False,False,the itch is extremely bad!!!
+31880,Miconazole,Vaginal Yeast Infection,itching,Skin,itch,False,False,the itch is coming from the inside and i am in tears of how bad it itches!
+31880,Miconazole,Vaginal Yeast Infection,itching,Skin,itching,False,False,"it is so bad i have lost track of time but i have been itching now for about 40 mins and its eased just a bit, no more crying but i will continue the product"
+197132,Paroxetine,Anxiety,panic attacks,Psychiatric,panic attacks,False,False,"this is my second time on paroxetine after suffering with severe panic attacks and depression, i was a complete wreck but had to do something quickly!"
+197132,Paroxetine,Anxiety,depression,Psychiatric,depression,False,False,"this is my second time on paroxetine after suffering with severe panic attacks and depression, i was a complete wreck but had to do something quickly!"
+197132,Paroxetine,Anxiety,insomnia,Nervous system,insomnia,False,False,"i was in a state after 3 weeks and severe insomnia, weight loss due to no appetite!"
+197132,Paroxetine,Anxiety,loss of appetite,Gastrointestinal,no appetite,False,False,"i was in a state after 3 weeks and severe insomnia, weight loss due to no appetite!"
+226508,Etonogestrel,Birth Control,mood swings,Psychiatric,mood swings,False,False,this is my 2nd implanon.1st wa out in 9 months due to mood swings and feeling sooo low all of the time.
+226508,Etonogestrel,Birth Control,migraine,Nervous system,migraine,False,False,i cannot use combined pill due to familt history of cardiac problems and migraine myself.
+226508,Etonogestrel,Birth Control,anxiety,Psychiatric,anxiety,False,False,anxiety++ depression++ stress++ weight++ making an appointment to have implanon removed.
+226508,Etonogestrel,Birth Control,depression,Psychiatric,depression,False,False,anxiety++ depression++ stress++ weight++ making an appointment to have implanon removed.
+198044,Metoprolol,Heart Failure,weakness,Musculoskeletal,weakness,False,False,"i have had some pretty bad side effects including weakness to the point of falling, extreme fatigue (to the point of not being able to walk at all and eventually falling into a depression)."
+198044,Metoprolol,Heart Failure,fatigue,General,fatigue,False,False,"i have had some pretty bad side effects including weakness to the point of falling, extreme fatigue (to the point of not being able to walk at all and eventually falling into a depression)."
+198044,Metoprolol,Heart Failure,depression,Psychiatric,depression,False,False,"i have had some pretty bad side effects including weakness to the point of falling, extreme fatigue (to the point of not being able to walk at all and eventually falling into a depression)."
+11551,Pramipexole,Restless Legs Syndrome,restlessness,Nervous system,restless,False,True,restless legs syndrome in a nut-shell: find your trigger.
+11551,Pramipexole,Restless Legs Syndrome,fatigue,General,fatigue,False,False,"after a lot of experimentation, i have found that a number of things contribute to my rls: -fatigue -iron-deficiency (possible other deficiencies) -anxiety -alcohol ..."
+11551,Pramipexole,Restless Legs Syndrome,anxiety,Psychiatric,anxiety,False,False,"after a lot of experimentation, i have found that a number of things contribute to my rls: -fatigue -iron-deficiency (possible other deficiencies) -anxiety -alcohol ..."
+11551,Pramipexole,Restless Legs Syndrome,restlessness,Nervous system,restless,False,True,it made me restless throughout the night.
+11551,Pramipexole,Restless Legs Syndrome,fatigue,General,fatigue,False,False,"finally, when the medicine started to wear off, i could barely move around from extreme fatigue as though i never slept."
+11551,Pramipexole,Restless Legs Syndrome,drowsiness,Nervous system,drowsy,False,False,"sure it will make you drowsy, but do not expect a goods nights rest."
+11551,Pramipexole,Restless Legs Syndrome,restlessness,Nervous system,restless,False,True,i have since found that fighting restless legs syndrome is best by fighting the above triggers.
+180912,Dienogest / estradiol,Birth Control,anxiety,Psychiatric,anxious,False,False,"i was less anxious, and did not gain much weight."
+16483,Ethinyl estradiol / norethindrone,Polycystic Ovary Syndrome,heavy bleeding,Reproductive and hormonal,heavy periods,False,False,periods went from maybe 4 unbelievably heavy periods a year lasting about 8-12 days.
+16483,Ethinyl estradiol / norethindrone,Polycystic Ovary Syndrome,breast tenderness,Reproductive and hormonal,sore breasts,False,False,the most obvious effect on me would have to be the sore breasts and enlargement.
+16483,Ethinyl estradiol / norethindrone,Polycystic Ovary Syndrome,acne,Skin,acne,True,False,no acne other than the occasional pimple.
+230628,Depo-Provera,Birth Control,weight gain,Metabolic,weight gain,False,False,"well i have been on depo for almost 8 years now, and the only benefit is i have no ""that time of the month"" but i have had major weight gain, no sex drive, and i break out more then i have when i was in high school!"
+230628,Depo-Provera,Birth Control,low libido,Psychiatric,no sex drive,False,False,"well i have been on depo for almost 8 years now, and the only benefit is i have no ""that time of the month"" but i have had major weight gain, no sex drive, and i break out more then i have when i was in high school!"
+186953,Famciclovir,Cold Sores,numbness or tingling,Nervous system,tingling,False,False,"used it basically at the first sign of tingling, in combination with zovirax."
+191435,Lisdexamfetamine,ADHD,mood swings,Psychiatric,mood swings,False,False,a month later if i did not take it i would get huge mood swings and usually start crying about everything.
+191435,Lisdexamfetamine,ADHD,mood swings,Psychiatric,mood swings,False,False,in those mood swings i usually felt like i was worthless and could not do any thing right.
+32631,Lisinopril,High Blood Pressure,high blood pressure,Cardiovascular,high blood pressure,False,True,i was prescribed lisinopril (10mg) to treat high blood pressure.
+177754,Duloxetine,Bipolar Disorder,depression,Psychiatric,depression,False,False,"i had tried every other medication for bipolar depression, and nothing worked, not even a little."
+177754,Duloxetine,Bipolar Disorder,depression,Psychiatric,depression,False,False,i would call this a miracle pill for those with unmanageable bipolar depression.
+117489,Nortriptyline,Pain,weight gain,Metabolic,weight gain,False,False,"side effects: weight gain (huge appetite), urinary retention, dry nose/mouth, some drowsiness (bad at first, but got better), reduced motor control (jerks), orthostatic hypotension."
+117489,Nortriptyline,Pain,drowsiness,Nervous system,drowsiness,False,False,"side effects: weight gain (huge appetite), urinary retention, dry nose/mouth, some drowsiness (bad at first, but got better), reduced motor control (jerks), orthostatic hypotension."
+117489,Nortriptyline,Pain,low blood pressure,Cardiovascular,hypotension,False,False,"side effects: weight gain (huge appetite), urinary retention, dry nose/mouth, some drowsiness (bad at first, but got better), reduced motor control (jerks), orthostatic hypotension."
+163824,Mirtazapine,Depression,anxiety,Psychiatric,anxiety,False,False,i will say that this did in fact help bring me out of a combination of anxiety and depression i fell into after attempting to ease off of medications.
+163824,Mirtazapine,Depression,depression,Psychiatric,depression,False,True,i will say that this did in fact help bring me out of a combination of anxiety and depression i fell into after attempting to ease off of medications.
+208906,Belsomra,Insomnia,drowsiness,Nervous system,groggy,False,False,i also was groggy all day at work the next day!
+50462,Gabapentin,Anxiety,anxiety,Psychiatric,anxiety,False,True,"i am taking it for anxiety, insomnia, neuropathy .i was relying heavily on benzodiazapines to curb extreme, constant anxiety accompanied by constant low- level pain."
+50462,Gabapentin,Anxiety,insomnia,Nervous system,insomnia,False,False,"i am taking it for anxiety, insomnia, neuropathy .i was relying heavily on benzodiazapines to curb extreme, constant anxiety accompanied by constant low- level pain."
+50462,Gabapentin,Anxiety,anxiety,Psychiatric,anxiety,False,True,"i am taking it for anxiety, insomnia, neuropathy .i was relying heavily on benzodiazapines to curb extreme, constant anxiety accompanied by constant low- level pain."
+217537,Clarithromycin,Sinusitis,taste changes,Gastrointestinal,metallic taste,False,False,"took this medication four times for sinusitis and it works the best for me, i feel so much better within 24hrs, it is fast acting, the only side effect i experienced was a bad but tolerable metallic taste in my mouth."
+165589,Levonorgestrel,Birth Control,cramps,Reproductive and hormonal,cramping,False,False,"i had a very light period for first three months and occasional cramping but no worse than before i had the mirena inserted, after that i have had 4 and a half years period/cramp free."
+165589,Levonorgestrel,Birth Control,cramps,Reproductive and hormonal,cramp,False,False,"i had a very light period for first three months and occasional cramping but no worse than before i had the mirena inserted, after that i have had 4 and a half years period/cramp free."
+213940,Tioconazole,Vaginal Yeast Infection,hives,Skin,hives,False,False,day 3 hives on my thighs and hips.
+213940,Tioconazole,Vaginal Yeast Infection,itching,Skin,itch,False,False,the only relief for the itch was ice but i was a little afraid to get frostbite on my burning deformed lady bits.
+36281,Imiquimod,Human Papilloma Virus,constipation,Gastrointestinal,constipation,True,False,i do not eat a typical crap (no pun intended) human diet but one of high fiber for nutrition and have never experienced constipation.
+220228,Amitriptyline,Depression,anxiety,Psychiatric,anxiety,False,False,i have had severe anxiety my whole life paired with depression and bipolar disorder.
+220228,Amitriptyline,Depression,depression,Psychiatric,depression,False,True,i have had severe anxiety my whole life paired with depression and bipolar disorder.
+220228,Amitriptyline,Depression,migraine,Nervous system,migraines,False,False,"ever since i was a child, i have had chronic migraines and headaches, especially at ages where i just should not be having them."
+220228,Amitriptyline,Depression,headache,Nervous system,headaches,False,False,"ever since i was a child, i have had chronic migraines and headaches, especially at ages where i just should not be having them."
+220228,Amitriptyline,Depression,anxiety,Psychiatric,anxiety,False,False,"my doctor prescribed me this to calm me down and help stabilize my brain activity, so as to halt the anxiety and depression he thought was causing my headaches and migraines."
+220228,Amitriptyline,Depression,depression,Psychiatric,depression,False,True,"my doctor prescribed me this to calm me down and help stabilize my brain activity, so as to halt the anxiety and depression he thought was causing my headaches and migraines."
+220228,Amitriptyline,Depression,headache,Nervous system,headaches,False,False,"my doctor prescribed me this to calm me down and help stabilize my brain activity, so as to halt the anxiety and depression he thought was causing my headaches and migraines."
+220228,Amitriptyline,Depression,migraine,Nervous system,migraines,False,False,"my doctor prescribed me this to calm me down and help stabilize my brain activity, so as to halt the anxiety and depression he thought was causing my headaches and migraines."
+220228,Amitriptyline,Depression,headache,Nervous system,headaches,False,False,my headaches and migraines never went away.
+220228,Amitriptyline,Depression,migraine,Nervous system,migraines,False,False,my headaches and migraines never went away.
+148210,Norethindrone,Birth Control,mood swings,Psychiatric,mood swings,False,False,"everything was fine at first, in the last 2 months i have had serious mood swings which is atypical for me but the worst of it all is i have had serious hair loss!!"
+148210,Norethindrone,Birth Control,hair loss,Skin,hair loss,False,False,"everything was fine at first, in the last 2 months i have had serious mood swings which is atypical for me but the worst of it all is i have had serious hair loss!!"
+154651,Metronidazole,Trichomoniasis,muscle pain,Musculoskeletal,body aches,False,False,so i wanna know if anybody else have symptoms of body aches and feeling loss of appetite after taking this antibiotic.
+154651,Metronidazole,Trichomoniasis,loss of appetite,Gastrointestinal,loss of appetite,False,False,so i wanna know if anybody else have symptoms of body aches and feeling loss of appetite after taking this antibiotic.
+154651,Metronidazole,Trichomoniasis,joint pain,Musculoskeletal,joint pain,False,False,after a day i started having joint pain could not eat and i feel very fatigue my body hurts.
+154651,Metronidazole,Trichomoniasis,fatigue,General,fatigue,False,False,after a day i started having joint pain could not eat and i feel very fatigue my body hurts.
+13810,Bydureon,"Diabetes, Type 2",headache,Nervous system,headache,False,False,"i had a headache constantly, stomach ache, diarrhea, upper respiratory infection, sinus drainage, joint pain, leg pain, feet hurt, my stomach felt full or stuffed all the time."
+13810,Bydureon,"Diabetes, Type 2",stomach pain,Gastrointestinal,stomach ache,False,False,"i had a headache constantly, stomach ache, diarrhea, upper respiratory infection, sinus drainage, joint pain, leg pain, feet hurt, my stomach felt full or stuffed all the time."
+13810,Bydureon,"Diabetes, Type 2",diarrhea,Gastrointestinal,diarrhea,False,False,"i had a headache constantly, stomach ache, diarrhea, upper respiratory infection, sinus drainage, joint pain, leg pain, feet hurt, my stomach felt full or stuffed all the time."
+13810,Bydureon,"Diabetes, Type 2",joint pain,Musculoskeletal,joint pain,False,False,"i had a headache constantly, stomach ache, diarrhea, upper respiratory infection, sinus drainage, joint pain, leg pain, feet hurt, my stomach felt full or stuffed all the time."
+68741,Medroxyprogesterone,Birth Control,spotting,Reproductive and hormonal,spotting,False,False,then the spotting started (and lasted about three weeks) and i was steadily gaining weight despite eating healthier and working out five times a week.
+68741,Medroxyprogesterone,Birth Control,weight gain,Metabolic,gaining weight,False,False,then the spotting started (and lasted about three weeks) and i was steadily gaining weight despite eating healthier and working out five times a week.
+68741,Medroxyprogesterone,Birth Control,acne,Skin,zits,False,False,i developed small zits in my forehead and horrible mood swings.
+68741,Medroxyprogesterone,Birth Control,mood swings,Psychiatric,mood swings,False,False,i developed small zits in my forehead and horrible mood swings.
+134052,Prednisone,Ulcerative Colitis,acne,Skin,acne,False,False,"this steroid gave me my life back, albeit with unfortunate side-effects (acne, mood swings, depression)."
+134052,Prednisone,Ulcerative Colitis,mood swings,Psychiatric,mood swings,False,False,"this steroid gave me my life back, albeit with unfortunate side-effects (acne, mood swings, depression)."
+134052,Prednisone,Ulcerative Colitis,depression,Psychiatric,depression,False,False,"this steroid gave me my life back, albeit with unfortunate side-effects (acne, mood swings, depression)."
+27485,Requip,Restless Legs Syndrome,restlessness,Nervous system,restless,False,True,i cannot forget to take it because my legs start getting restless.
+231288,Trazodone,Insomnia,insomnia,Nervous system,insomnia,False,True,i have struggled with insomnia for as long as i can remember.
+231288,Trazodone,Insomnia,depression,Psychiatric,depression,False,False,"i also take 100mg of zoloft for depression, general and social anxiety, and ocd."
+231288,Trazodone,Insomnia,anxiety,Psychiatric,anxiety,False,False,"i also take 100mg of zoloft for depression, general and social anxiety, and ocd."
+231288,Trazodone,Insomnia,drowsiness,Nervous system,drowsy,False,False,the only downsides for trazodone are the fact that it makes you a little drowsy for an hour or so after you wake up and it also can give you really weird dreams.
+231288,Trazodone,Insomnia,vivid dreams,Nervous system,weird dreams,False,False,the only downsides for trazodone are the fact that it makes you a little drowsy for an hour or so after you wake up and it also can give you really weird dreams.
+231288,Trazodone,Insomnia,vivid dreams,Nervous system,nightmares,True,False,"not nightmares, just strange dreams."
+231288,Trazodone,Insomnia,vivid dreams,Nervous system,strange dreams,True,False,"not nightmares, just strange dreams."
+231288,Trazodone,Insomnia,drowsiness,Nervous system,drowsiness,False,False,i feel very energized after the drowsiness wears off.
+121324,Venlafaxine,Depression,anxiety,Psychiatric,anxiety,False,False,i started this medication a month ago for anxiety and depression.
+121324,Venlafaxine,Depression,depression,Psychiatric,depression,False,True,i started this medication a month ago for anxiety and depression.
+121324,Venlafaxine,Depression,anxiety,Psychiatric,anxiety,False,False,"i still had episodes of anxiety, stress, and depression, but they were more manageable."
+121324,Venlafaxine,Depression,depression,Psychiatric,depression,False,True,"i still had episodes of anxiety, stress, and depression, but they were more manageable."
+121324,Venlafaxine,Depression,dry mouth,Gastrointestinal,dry mouth,False,False,"the only negative side effects were yawning, dry mouth and inability to remain asleep during the night."
+126369,Carvedilol,High Blood Pressure,dizziness,Nervous system,dizziness,False,False,"have had serious issues with dizziness, nausea and severe pressure in the back of my head and neck."
+126369,Carvedilol,High Blood Pressure,nausea,Gastrointestinal,nausea,False,False,"have had serious issues with dizziness, nausea and severe pressure in the back of my head and neck."
+30716,Miconazole,Vaginal Yeast Infection,itching,Skin,itchy,True,False,that is not justifying how horribly itchy this is!!
+30716,Miconazole,Vaginal Yeast Infection,itching,Skin,itching,False,False,my head hit the pillow and i started itching a little...
+163294,Acetaminophen / dichloralphenazone / isometheptene mucate,Headache,migraine,Nervous system,migraines,False,False,"been taking midrin for 6 years, migraines are getting worse with age."
+163294,Acetaminophen / dichloralphenazone / isometheptene mucate,Headache,numbness or tingling,Nervous system,numbness,False,False,"auras, numbness in arms, cluster headaches."
+163294,Acetaminophen / dichloralphenazone / isometheptene mucate,Headache,headache,Nervous system,headaches,False,True,"auras, numbness in arms, cluster headaches."
+163294,Acetaminophen / dichloralphenazone / isometheptene mucate,Headache,drowsiness,Nervous system,zombie,False,False,"so, the day after i take this i feel like a zombie."
+199296,Depo-Provera,Abnormal Uterine Bleeding,weight gain,Metabolic,weight gain,False,False,i can deal with the weight gain but they told me the bleeding would most likely stop after a year of use or after my body got used to depo but i am still having non-stop bleeding and have also been having nausea and heart palpitations along with numerous other side effects.
+199296,Depo-Provera,Abnormal Uterine Bleeding,nausea,Gastrointestinal,nausea,False,False,i can deal with the weight gain but they told me the bleeding would most likely stop after a year of use or after my body got used to depo but i am still having non-stop bleeding and have also been having nausea and heart palpitations along with numerous other side effects.
+199296,Depo-Provera,Abnormal Uterine Bleeding,palpitations,Cardiovascular,heart palpitations,False,False,i can deal with the weight gain but they told me the bleeding would most likely stop after a year of use or after my body got used to depo but i am still having non-stop bleeding and have also been having nausea and heart palpitations along with numerous other side effects.
+87616,Naproxen,Period Pain,cramps,Reproductive and hormonal,cramps,False,False,so when i started getting my period at about 13 i had the worst cramps ever.
+87616,Naproxen,Period Pain,blood clots,Cardiovascular,blood clots,True,False,this is mostly because i did not have blood clots so she wanted to make sure there was not something that needed attention pronto.
+50108,Gabapentin,Restless Legs Syndrome,restlessness,Nervous system,restless,False,True,"after just a week, it started to exacerbate my restless leg."
+223118,Estradiol,Postmenopausal Symptoms,flatulence,Gastrointestinal,gassy,False,False,"this medication saved my life...i actually like the mylan better than the vivelle as far as the way i feel, the vivelle caused sinus problems and gassy bloat, the mylan product did not for me, however the mylan product does not stick as well or last as long....overall: i love estrogen replacement and it is a tragedy that women are suffering and their docs are not offering hrt when it is now proven that hrt prolongs life and has a protective influence on heart, bones and brain."
+100039,Desogestrel / ethinyl estradiol,Birth Control,depression,Psychiatric,depression,False,False,"depression, constant aches and pains, bloating, decrease in sex drive, and yeast infections are most of my symptoms."
+100039,Desogestrel / ethinyl estradiol,Birth Control,bloating,Gastrointestinal,bloating,False,False,"depression, constant aches and pains, bloating, decrease in sex drive, and yeast infections are most of my symptoms."
+100039,Desogestrel / ethinyl estradiol,Birth Control,yeast infection,Reproductive and hormonal,yeast infections,False,False,"depression, constant aches and pains, bloating, decrease in sex drive, and yeast infections are most of my symptoms."
+20681,Nucynta,Pain,dizziness,Nervous system,dizziness,False,False,"rapid heart, dizziness, shortness of breath."
+20681,Nucynta,Pain,shortness of breath,Respiratory,shortness of breath,False,False,"rapid heart, dizziness, shortness of breath."
+186291,Desvenlafaxine,Depression,drowsiness,Nervous system,sleepiness,False,False,"i had many side effects from the other medicines such as sleepiness, headaches, overeating, agitation, and crying spells."
+186291,Desvenlafaxine,Depression,headache,Nervous system,headaches,False,False,"i had many side effects from the other medicines such as sleepiness, headaches, overeating, agitation, and crying spells."
+186291,Desvenlafaxine,Depression,headache,Nervous system,headaches,True,False,i read about the side effects and was not looking forward to headaches.
+201995,Benzoyl peroxide / clindamycin,Acne,acne,Skin,acne,False,True,i have only used this one day and can already tell a difference in the redness of my acne and scars.
+11965,Fastin,Weight Loss,nausea,Gastrointestinal,nauseous,False,False,i am also nauseous and would be at the emergency room right now if not so terrified i would crash my car if i tried to drive.
+114905,Diazepam,Seizures,seizure,Nervous system,seizures,False,True,i was in the er due to a series of seizures occurring once every 1-5 minutes.
+114905,Diazepam,Seizures,seizure,Nervous system,seizures,False,True,"within a few minutes, my cluster of seizures were no more."

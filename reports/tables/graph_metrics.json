@@ -1,0 +1,196 @@
+{
+  "n_drugs": 3638,
+  "n_conditions": 816,
+  "n_edges": 8304,
+  "total_edge_weight": 211756,
+  "bipartite_density": 0.0027972706399767163,
+  "n_connected_components": 64,
+  "largest_component_nodes": 4155,
+  "drugs_in_exactly_one_condition": 2033,
+  "conditions_with_exactly_one_drug": 120,
+  "top_drugs_by_n_conditions": [
+    [
+      "Prednisone",
+      38
+    ],
+    [
+      "Gabapentin",
+      30
+    ],
+    [
+      "Ciprofloxacin",
+      24
+    ],
+    [
+      "Doxycycline",
+      24
+    ],
+    [
+      "Amitriptyline",
+      22
+    ],
+    [
+      "Metronidazole",
+      22
+    ],
+    [
+      "Dexamethasone",
+      21
+    ],
+    [
+      "Venlafaxine",
+      21
+    ],
+    [
+      "Azithromycin",
+      19
+    ],
+    [
+      "Triamcinolone",
+      19
+    ]
+  ],
+  "top_conditions_by_n_drugs": [
+    [
+      "Pain",
+      219
+    ],
+    [
+      "Birth Control",
+      181
+    ],
+    [
+      "High Blood Pressure",
+      146
+    ],
+    [
+      "Acne",
+      127
+    ],
+    [
+      "Depression",
+      115
+    ],
+    [
+      "Rheumatoid Arthritis",
+      107
+    ],
+    [
+      "Diabetes, Type 2",
+      97
+    ],
+    [
+      "Allergic Rhinitis",
+      95
+    ],
+    [
+      "Insomnia",
+      85
+    ],
+    [
+      "Osteoarthritis",
+      84
+    ]
+  ],
+  "top_conditions_by_reviews": [
+    [
+      "Birth Control",
+      38436
+    ],
+    [
+      "Depression",
+      12164
+    ],
+    [
+      "Pain",
+      8245
+    ],
+    [
+      "Anxiety",
+      7812
+    ],
+    [
+      "Acne",
+      7435
+    ],
+    [
+      "Bipolar Disorder",
+      5604
+    ],
+    [
+      "Insomnia",
+      4904
+    ],
+    [
+      "Weight Loss",
+      4857
+    ],
+    [
+      "Obesity",
+      4757
+    ],
+    [
+      "ADHD",
+      4509
+    ]
+  ],
+  "top_edges_by_reviews": [
+    [
+      "Etonogestrel",
+      "Birth Control",
+      4394
+    ],
+    [
+      "Ethinyl estradiol / norethindrone",
+      "Birth Control",
+      3081
+    ],
+    [
+      "Levonorgestrel",
+      "Birth Control",
+      2884
+    ],
+    [
+      "Nexplanon",
+      "Birth Control",
+      2883
+    ],
+    [
+      "Ethinyl estradiol / levonorgestrel",
+      "Birth Control",
+      2107
+    ],
+    [
+      "Ethinyl estradiol / norgestimate",
+      "Birth Control",
+      2097
+    ],
+    [
+      "Levonorgestrel",
+      "Emergency Contraception",
+      1651
+    ],
+    [
+      "Phentermine",
+      "Weight Loss",
+      1650
+    ],
+    [
+      "Implanon",
+      "Birth Control",
+      1496
+    ],
+    [
+      "Miconazole",
+      "Vaginal Yeast Infection",
+      1338
+    ]
+  ],
+  "share_of_reviews_in_top10_conditions": 0.46621111090122597,
+  "reviews_total": 215063,
+  "reviews_excluded_catch_all_condition": 3307,
+  "excluded_condition_labels": [
+    "Unknown",
+    "Not Listed / Other"
+  ]
+}

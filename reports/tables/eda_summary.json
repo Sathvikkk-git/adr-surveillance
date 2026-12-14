@@ -1,0 +1,77 @@
+{
+  "rows_all": 215063,
+  "rows_one_per_text": 128478,
+  "rating_mean": 6.995586793069631,
+  "rating_mode": 10,
+  "rating_mode_n": 40683,
+  "share_rating_9_10": 0.4871417674621336,
+  "share_rating_1_2": 0.17778141004685627,
+  "useful_zero_share": 0.04168807110945064,
+  "useful_median": 15.0,
+  "useful_max": 1291,
+  "words_median": 84.0,
+  "words_p99": 154.0,
+  "words_max": 1912,
+  "top_drug": [
+    "Levonorgestrel",
+    4930
+  ],
+  "top_drug_2": [
+    "Etonogestrel",
+    4421
+  ],
+  "known_condition_rows": 127092,
+  "unknown_condition_rows": 1386,
+  "top_condition": [
+    "Birth Control",
+    19522
+  ],
+  "top_condition_2": [
+    "Depression",
+    7101
+  ],
+  "top_condition_share": 0.15360526232965097,
+  "busiest_year": [
+    2016,
+    28982
+  ],
+  "first_date": "2008-02-24",
+  "last_date": "2017-12-12",
+  "box_highest_mean": [
+    "Weight Loss",
+    8.17690575747829
+  ],
+  "box_lowest_mean": [
+    "Birth Control",
+    6.082932076631493
+  ],
+  "box_conditions": [
+    "Birth Control",
+    "Depression",
+    "Pain",
+    "Anxiety",
+    "Acne",
+    "Insomnia",
+    "Bipolar Disorder",
+    "Weight Loss"
+  ],
+  "corr_strongest_pair": [
+    "rating",
+    "usefulCount",
+    0.27718788337615
+  ],
+  "skew_excess_kurtosis": {
+    "rating": [
+      -0.8017891715035312,
+      -0.8847655047901899
+    ],
+    "usefulCount": [
+      4.430318742014465,
+      55.36847085634107
+    ],
+    "n_words_clean": [
+      1.1516113507063572,
+      31.4488879787513
+    ]
+  }
+}

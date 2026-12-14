@@ -1,0 +1,101 @@
+drugName,n_reviews_of_drug,rank,canonical_adr,n_reviews_with_adr,per_100_reviews_of_drug
+Levonorgestrel,4930,1,cramps,2410,48.88
+Levonorgestrel,4930,2,spotting,985,19.98
+Levonorgestrel,4930,3,nausea,474,9.61
+Levonorgestrel,4930,4,acne,421,8.54
+Levonorgestrel,4930,5,mood swings,378,7.67
+Etonogestrel,4421,1,mood swings,1138,25.74
+Etonogestrel,4421,2,weight gain,874,19.77
+Etonogestrel,4421,3,spotting,762,17.24
+Etonogestrel,4421,4,acne,689,15.58
+Etonogestrel,4421,5,depression,675,15.27
+Ethinyl estradiol / norethindrone,3753,1,mood swings,858,22.86
+Ethinyl estradiol / norethindrone,3753,2,acne,813,21.66
+Ethinyl estradiol / norethindrone,3753,3,cramps,811,21.61
+Ethinyl estradiol / norethindrone,3753,4,nausea,525,13.99
+Ethinyl estradiol / norethindrone,3753,5,weight gain,525,13.99
+Nexplanon,2892,1,mood swings,746,25.8
+Nexplanon,2892,2,weight gain,569,19.67
+Nexplanon,2892,3,spotting,556,19.23
+Nexplanon,2892,4,acne,492,17.01
+Nexplanon,2892,5,depression,484,16.74
+Ethinyl estradiol / norgestimate,2790,1,acne,652,23.37
+Ethinyl estradiol / norgestimate,2790,2,mood swings,614,22.01
+Ethinyl estradiol / norgestimate,2790,3,nausea,601,21.54
+Ethinyl estradiol / norgestimate,2790,4,cramps,548,19.64
+Ethinyl estradiol / norgestimate,2790,5,depression,411,14.73
+Ethinyl estradiol / levonorgestrel,2503,1,acne,604,24.13
+Ethinyl estradiol / levonorgestrel,2503,2,cramps,601,24.01
+Ethinyl estradiol / levonorgestrel,2503,3,mood swings,539,21.53
+Ethinyl estradiol / levonorgestrel,2503,4,spotting,348,13.9
+Ethinyl estradiol / levonorgestrel,2503,5,nausea,333,13.3
+Phentermine,2085,1,dry mouth,546,26.19
+Phentermine,2085,2,insomnia,182,8.73
+Phentermine,2085,3,headache,138,6.62
+Phentermine,2085,4,tremor,104,4.99
+Phentermine,2085,5,constipation,99,4.75
+Sertraline,1868,1,anxiety,408,21.84
+Sertraline,1868,2,depression,316,16.92
+Sertraline,1868,3,nausea,170,9.1
+Sertraline,1868,4,insomnia,168,8.99
+Sertraline,1868,5,panic attacks,146,7.82
+Escitalopram,1747,1,depression,328,18.78
+Escitalopram,1747,2,anxiety,290,16.6
+Escitalopram,1747,3,panic attacks,273,15.63
+Escitalopram,1747,4,nausea,197,11.28
+Escitalopram,1747,5,insomnia,178,10.19
+Mirena,1673,1,cramps,802,47.94
+Mirena,1673,2,spotting,422,25.22
+Mirena,1673,3,acne,218,13.03
+Mirena,1673,4,weight gain,212,12.67
+Mirena,1673,5,mood swings,194,11.6
+Implanon,1506,1,mood swings,389,25.83
+Implanon,1506,2,weight gain,304,20.19
+Implanon,1506,3,spotting,203,13.48
+Implanon,1506,4,acne,192,12.75
+Implanon,1506,5,depression,189,12.55
+Gabapentin,1415,1,depression,128,9.05
+Gabapentin,1415,2,drowsiness,125,8.83
+Gabapentin,1415,3,anxiety,111,7.84
+Gabapentin,1415,4,dizziness,99,7.0
+Gabapentin,1415,5,insomnia,55,3.89
+Bupropion,1369,1,anxiety,296,21.62
+Bupropion,1369,2,insomnia,131,9.57
+Bupropion,1369,3,depression,105,7.67
+Bupropion,1369,4,headache,99,7.23
+Bupropion,1369,5,fatigue,89,6.5
+Miconazole,1344,1,itching,743,55.28
+Miconazole,1344,2,insomnia,36,2.68
+Miconazole,1344,3,swelling,27,2.01
+Miconazole,1344,4,allergic reaction,16,1.19
+Miconazole,1344,5,numbness or tingling,15,1.12
+Venlafaxine,1338,1,anxiety,244,18.24
+Venlafaxine,1338,2,depression,155,11.58
+Venlafaxine,1338,3,nausea,151,11.29
+Venlafaxine,1338,4,dizziness,134,10.01
+Venlafaxine,1338,5,fatigue,111,8.3
+Citalopram,1308,1,anxiety,200,15.29
+Citalopram,1308,2,depression,180,13.76
+Citalopram,1308,3,fatigue,132,10.09
+Citalopram,1308,4,insomnia,129,9.86
+Citalopram,1308,5,nausea,128,9.79
+Medroxyprogesterone,1308,1,spotting,259,19.8
+Medroxyprogesterone,1308,2,mood swings,254,19.42
+Medroxyprogesterone,1308,3,cramps,238,18.2
+Medroxyprogesterone,1308,4,weight gain,223,17.05
+Medroxyprogesterone,1308,5,depression,165,12.61
+Duloxetine,1256,1,depression,186,14.81
+Duloxetine,1256,2,anxiety,179,14.25
+Duloxetine,1256,3,nausea,173,13.77
+Duloxetine,1256,4,fatigue,131,10.43
+Duloxetine,1256,5,insomnia,97,7.72
+Lexapro,1250,1,depression,231,18.48
+Lexapro,1250,2,anxiety,202,16.16
+Lexapro,1250,3,panic attacks,198,15.84
+Lexapro,1250,4,nausea,127,10.16
+Lexapro,1250,5,insomnia,125,10.0
+Bupropion / naltrexone,1249,1,nausea,371,29.7
+Bupropion / naltrexone,1249,2,headache,198,15.85
+Bupropion / naltrexone,1249,3,dizziness,149,11.93
+Bupropion / naltrexone,1249,4,constipation,141,11.29
+Bupropion / naltrexone,1249,5,dry mouth,104,8.33

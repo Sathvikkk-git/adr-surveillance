@@ -1,0 +1,220 @@
+{
+  "train": {
+    "rows": 161297,
+    "columns": 7,
+    "dtypes": {
+      "uniqueID": "int64",
+      "drugName": "object",
+      "condition": "object",
+      "review": "object",
+      "rating": "float64",
+      "date": "object",
+      "usefulCount": "int64"
+    },
+    "missing": {
+      "uniqueID": 0,
+      "drugName": 0,
+      "condition": 899,
+      "review": 0,
+      "rating": 0,
+      "date": 0,
+      "usefulCount": 0
+    },
+    "duplicates": {
+      "exact_duplicate_rows": 0,
+      "exact_duplicate_rows_ignoring_id": 0,
+      "rows_with_repeated_review_text": 97603,
+      "distinct_repeated_review_texts": 48635,
+      "extra_copies_of_review_text": 48968
+    },
+    "repeated_text": {
+      "groups": 48635,
+      "groups_spanning_multiple_drug_names": 48619,
+      "groups_same_drug_name": 16,
+      "groups_rating_differs": 72,
+      "groups_date_differs": 106,
+      "largest_group": 33
+    },
+    "uniqueID_unique": true,
+    "unique_drugs": 3436,
+    "unique_conditions": 884,
+    "unique_conditions_incl_missing": 885,
+    "condition_html_fragment_rows": 900,
+    "condition_html_fragment_values": 73,
+    "condition_strip_evidence": {
+      "distinct_labels": 811,
+      "labels_starting_with_space": 0,
+      "labels_ending_with_space": 0,
+      "labels_starting_with_F": 0,
+      "labels_ending_with_F": 0,
+      "labels_starting_with_o": 0,
+      "labels_ending_with_o": 0,
+      "labels_starting_with_r": 0,
+      "labels_ending_with_r": 0,
+      "labels_starting_lowercase": 37
+    },
+    "numeric_ranges": {
+      "rating": {
+        "min": 1.0,
+        "max": 10.0,
+        "mean": 6.9944,
+        "median": 8.0
+      },
+      "usefulCount": {
+        "min": 0.0,
+        "max": 1291.0,
+        "mean": 28.0048,
+        "median": 16.0
+      }
+    },
+    "rating_counts": {
+      "1": 21619,
+      "2": 6931,
+      "3": 6513,
+      "4": 5012,
+      "5": 8013,
+      "6": 6343,
+      "7": 9456,
+      "8": 18890,
+      "9": 27531,
+      "10": 50989
+    },
+    "review_length": {
+      "characters": {
+        "mean": 458.73,
+        "median": 455.0,
+        "min": 3,
+        "max": 10787
+      },
+      "words": {
+        "mean": 84.7,
+        "median": 84.0,
+        "min": 1,
+        "max": 1894
+      }
+    },
+    "reviews_equal_to_dash": 2,
+    "date": {
+      "format": "%B %d, %Y",
+      "unparsed": 0,
+      "min_date": "2008-02-24",
+      "max_date": "2017-12-12"
+    },
+    "source_file": "drugsComTrain_raw.tsv"
+  },
+  "test": {
+    "rows": 53766,
+    "columns": 7,
+    "dtypes": {
+      "uniqueID": "int64",
+      "drugName": "object",
+      "condition": "object",
+      "review": "object",
+      "rating": "int64",
+      "date": "object",
+      "usefulCount": "int64"
+    },
+    "missing": {
+      "uniqueID": 0,
+      "drugName": 0,
+      "condition": 295,
+      "review": 0,
+      "rating": 0,
+      "date": 0,
+      "usefulCount": 0
+    },
+    "duplicates": {
+      "exact_duplicate_rows": 0,
+      "exact_duplicate_rows_ignoring_id": 0,
+      "rows_with_repeated_review_text": 10931,
+      "distinct_repeated_review_texts": 5445,
+      "extra_copies_of_review_text": 5486
+    },
+    "repeated_text": {
+      "groups": 5445,
+      "groups_spanning_multiple_drug_names": 5439,
+      "groups_same_drug_name": 6,
+      "groups_rating_differs": 18,
+      "groups_date_differs": 29,
+      "largest_group": 8
+    },
+    "uniqueID_unique": true,
+    "unique_drugs": 2637,
+    "unique_conditions": 708,
+    "unique_conditions_incl_missing": 709,
+    "condition_html_fragment_rows": 271,
+    "condition_html_fragment_values": 44,
+    "condition_strip_evidence": {
+      "distinct_labels": 664,
+      "labels_starting_with_space": 0,
+      "labels_ending_with_space": 0,
+      "labels_starting_with_F": 0,
+      "labels_ending_with_F": 0,
+      "labels_starting_with_o": 0,
+      "labels_ending_with_o": 0,
+      "labels_starting_with_r": 0,
+      "labels_ending_with_r": 0,
+      "labels_starting_lowercase": 26
+    },
+    "numeric_ranges": {
+      "rating": {
+        "min": 1.0,
+        "max": 10.0,
+        "mean": 6.9769,
+        "median": 8.0
+      },
+      "usefulCount": {
+        "min": 0.0,
+        "max": 949.0,
+        "mean": 27.9898,
+        "median": 16.0
+      }
+    },
+    "rating_counts": {
+      "1": 7299,
+      "2": 2334,
+      "3": 2205,
+      "4": 1659,
+      "5": 2710,
+      "6": 2119,
+      "7": 3091,
+      "8": 6156,
+      "9": 9177,
+      "10": 17016
+    },
+    "review_length": {
+      "characters": {
+        "mean": 458.3,
+        "median": 457.0,
+        "min": 3,
+        "max": 6192
+      },
+      "words": {
+        "mean": 84.63,
+        "median": 84.0,
+        "min": 1,
+        "max": 1162
+      }
+    },
+    "reviews_equal_to_dash": 0,
+    "date": {
+      "format": "%d-%b-%y",
+      "unparsed": 0,
+      "min_date": "2008-02-25",
+      "max_date": "2017-12-12"
+    },
+    "source_file": "drugsComTest_raw.csv"
+  },
+  "cross_split": {
+    "ids_in_both_splits": 0,
+    "review_texts_in_both_splits": 32131,
+    "test_rows_whose_text_is_in_train": 32216,
+    "matching_train_test_pairs": 33246,
+    "pairs_with_different_drug_name": 33201,
+    "pairs_with_same_drug_name": 45,
+    "total_rows_both_splits": 215063,
+    "distinct_review_texts_both_splits": 128478
+  },
+  "generated_utc": "2026-11-27T01:32:23+00:00",
+  "splits_missing": []
+}

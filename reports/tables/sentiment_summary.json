@@ -1,0 +1,46 @@
+{
+  "rows_all": 215063,
+  "rows_one_per_text_scored": 128476,
+  "nan_polarity_rows": 4,
+  "nan_polarity_are_exactly_the_empty_reviews": true,
+  "neutral_band": 0.05,
+  "spearman_polarity_vs_rating_one_per_text": {
+    "rho": 0.33678164817928063,
+    "p": 0.0,
+    "n": 128476
+  },
+  "spearman_polarity_vs_rating_all_rows": {
+    "rho": 0.33975524972768256,
+    "p": 0.0,
+    "n": 215059
+  },
+  "categories_all_rows": {
+    "positive": 110204,
+    "neutral": 53249,
+    "negative": 51606
+  },
+  "categories_one_per_text": {
+    "positive": 65396,
+    "neutral": 31885,
+    "negative": 31195
+  },
+  "mean_polarity_by_rating": {
+    "1": -0.0847,
+    "2": -0.0432,
+    "3": -0.023,
+    "4": -0.0026,
+    "5": 0.0082,
+    "6": 0.0367,
+    "7": 0.058,
+    "8": 0.0862,
+    "9": 0.1067,
+    "10": 0.1316
+  },
+  "rating_steps_where_mean_polarity_decreases": [],
+  "share_polarity_exactly_zero_one_per_text": 0.0437669292319188,
+  "subjectivity_mean_one_per_text": 0.4985479028541475,
+  "disagreement_pool_sizes": {
+    "rating_9_10_but_negative": 8996,
+    "rating_1_2_but_positive": 5847
+  }
+}

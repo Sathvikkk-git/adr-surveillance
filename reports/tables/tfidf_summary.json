@@ -1,0 +1,54 @@
+{
+  "params": {
+    "max_features": 10000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 5,
+    "max_df": 0.95,
+    "stop_words": "scikit-learn English list minus 9 negation words and 10 domain words (299 words)"
+  },
+  "train": {
+    "rows": 112328,
+    "columns": 10000,
+    "nonzeros": 4463081,
+    "sparsity_pct": 99.603,
+    "avg_nonzeros_per_review": 39.73,
+    "train_rows_in_split": 161297,
+    "dropped_empty_review_clean": 2,
+    "dropped_repeated_text_rows": 48967
+  },
+  "test": {
+    "rows": 53764,
+    "columns": 10000,
+    "nonzeros": 2138375,
+    "sparsity_pct": 99.602,
+    "avg_nonzeros_per_review": 39.77,
+    "unseen_text_rows": 21548,
+    "dropped_empty_review_clean": 2
+  },
+  "first_run_for_comparison": {
+    "features": 10000,
+    "nonzeros_train": 6729491,
+    "train_rows": 161295,
+    "avg_nonzeros_per_review": 41.72,
+    "note": "first Colab run, before the cleaning fixes and before D29 (F2)"
+  },
+  "checks": {
+    "num_not_in_vocabulary": true,
+    "ve_not_in_vocabulary": true,
+    "no_and_not_in_vocabulary": true,
+    "bigram_no_side_present": true,
+    "bigram_side_effects_present": true,
+    "ids_train_match_rows": true,
+    "ids_test_match_rows": true,
+    "same_columns_train_test": true,
+    "no_id_in_both_splits": true,
+    "train_one_row_per_text": true,
+    "train_rows_are_train_split": true,
+    "test_rows_are_test_split": true,
+    "vectorizer_fitted_on_train_only": true
+  },
+  "seconds": 20.1
+}

@@ -1,0 +1,37 @@
+{
+  "train_rows": 112328,
+  "weak_positive_rate": 0.5629406737411865,
+  "positives": 63234,
+  "logreg": {
+    "best_C": 10.0,
+    "cv_f1": 0.892691397387556,
+    "oof_at_recall90_threshold": {
+      "n": 112328,
+      "positives": 63234,
+      "precision": 0.896730481367683,
+      "recall": 0.9000063257108517,
+      "f1": 0.898365417248755,
+      "accuracy": 0.8853625097927498,
+      "confusion_rows_true_0_1_cols_pred_0_1": [
+        [
+          42540,
+          6554
+        ],
+        [
+          6323,
+          56911
+        ]
+      ],
+      "roc_auc": 0.9538907263588131,
+      "average_precision": 0.9631460958985889
+    },
+    "threshold": -0.3397590632887564,
+    "seconds": 15.6
+  },
+  "rf": {
+    "n_trees": 150,
+    "k_features": 2000,
+    "train_accuracy": 0.902054696958906,
+    "seconds": 43.5
+  }
+}

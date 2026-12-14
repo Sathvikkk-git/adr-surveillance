@@ -1,0 +1,350 @@
+surface_form,canonical_adr,body_system,condition_terms,status,notes
+nausea,nausea,Gastrointestinal,nausea,DRAFT,
+nauseous,nausea,Gastrointestinal,nausea,DRAFT,
+nauseated,nausea,Gastrointestinal,nausea,DRAFT,
+nauseating,nausea,Gastrointestinal,nausea,DRAFT,
+queasy,nausea,Gastrointestinal,nausea,DRAFT,
+sick to my stomach,nausea,Gastrointestinal,nausea,DRAFT,
+sick to the stomach,nausea,Gastrointestinal,nausea,DRAFT,
+vomit,vomiting,Gastrointestinal,vomiting,DRAFT,
+vomits,vomiting,Gastrointestinal,vomiting,DRAFT,
+vomited,vomiting,Gastrointestinal,vomiting,DRAFT,
+vomiting,vomiting,Gastrointestinal,vomiting,DRAFT,
+threw up,vomiting,Gastrointestinal,vomiting,DRAFT,
+throwing up,vomiting,Gastrointestinal,vomiting,DRAFT,
+throw up,vomiting,Gastrointestinal,vomiting,DRAFT,
+diarrhea,diarrhea,Gastrointestinal,diarrhea;diarrhoea,DRAFT,
+diarrhoea,diarrhea,Gastrointestinal,diarrhea;diarrhoea,DRAFT,
+loose stools,diarrhea,Gastrointestinal,diarrhea;diarrhoea,DRAFT,
+loose stool,diarrhea,Gastrointestinal,diarrhea;diarrhoea,DRAFT,
+runny stools,diarrhea,Gastrointestinal,diarrhea;diarrhoea,DRAFT,
+constipation,constipation,Gastrointestinal,constipation,DRAFT,
+constipated,constipation,Gastrointestinal,constipation,DRAFT,
+stomach pain,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+stomach pains,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+stomach ache,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+stomachache,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+stomach cramps,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+abdominal pain,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+abdominal cramps,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+belly pain,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+tummy ache,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+upset stomach,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,DRAFT,
+heartburn,heartburn,Gastrointestinal,reflux;gerd;heartburn;indigestion;dyspepsia,DRAFT,
+acid reflux,heartburn,Gastrointestinal,reflux;gerd;heartburn;indigestion;dyspepsia,DRAFT,
+indigestion,heartburn,Gastrointestinal,reflux;gerd;heartburn;indigestion;dyspepsia,DRAFT,
+bloating,bloating,Gastrointestinal,bloating,DRAFT,
+bloated,bloating,Gastrointestinal,bloating,DRAFT,
+flatulence,flatulence,Gastrointestinal,flatulence,DRAFT,
+gassy,flatulence,Gastrointestinal,flatulence,DRAFT,
+excessive gas,flatulence,Gastrointestinal,flatulence,DRAFT,
+a lot of gas,flatulence,Gastrointestinal,flatulence,DRAFT,
+loss of appetite,loss of appetite,Gastrointestinal,appetite;anorexia,DRAFT,For weight-loss drugs this is the intended effect.
+lost my appetite,loss of appetite,Gastrointestinal,appetite;anorexia,DRAFT,For weight-loss drugs this is the intended effect.
+no appetite,loss of appetite,Gastrointestinal,appetite;anorexia,DRAFT,For weight-loss drugs this is the intended effect.
+decreased appetite,loss of appetite,Gastrointestinal,appetite;anorexia,DRAFT,For weight-loss drugs this is the intended effect.
+lack of appetite,loss of appetite,Gastrointestinal,appetite;anorexia,DRAFT,For weight-loss drugs this is the intended effect.
+appetite loss,loss of appetite,Gastrointestinal,appetite;anorexia,DRAFT,For weight-loss drugs this is the intended effect.
+reduced appetite,loss of appetite,Gastrointestinal,appetite;anorexia,DRAFT,For weight-loss drugs this is the intended effect.
+increased appetite,increased appetite,Gastrointestinal,appetite;binge,DRAFT,
+increase in appetite,increased appetite,Gastrointestinal,appetite;binge,DRAFT,
+hungry all the time,increased appetite,Gastrointestinal,appetite;binge,DRAFT,
+constantly hungry,increased appetite,Gastrointestinal,appetite;binge,DRAFT,
+always hungry,increased appetite,Gastrointestinal,appetite;binge,DRAFT,
+ravenous,increased appetite,Gastrointestinal,appetite;binge,DRAFT,
+dry mouth,dry mouth,Gastrointestinal,dry mouth;xerostomia,DRAFT,
+cotton mouth,dry mouth,Gastrointestinal,dry mouth;xerostomia,DRAFT,
+cottonmouth,dry mouth,Gastrointestinal,dry mouth;xerostomia,DRAFT,
+metallic taste,taste changes,Gastrointestinal,taste,DRAFT,
+bad taste in my mouth,taste changes,Gastrointestinal,taste,DRAFT,
+bitter taste,taste changes,Gastrointestinal,taste,DRAFT,
+taste in my mouth,taste changes,Gastrointestinal,taste,DRAFT,
+headache,headache,Nervous system,headache;migraine,DRAFT,
+headaches,headache,Nervous system,headache;migraine,DRAFT,
+head ache,headache,Nervous system,headache;migraine,DRAFT,
+head aches,headache,Nervous system,headache;migraine,DRAFT,
+migraine,migraine,Nervous system,migraine,DRAFT,Often the illness being treated. Condition rule covers reviews filed under Migraine only.
+migraines,migraine,Nervous system,migraine,DRAFT,Often the illness being treated. Condition rule covers reviews filed under Migraine only.
+dizzy,dizziness,Nervous system,dizziness;vertigo,DRAFT,
+dizziness,dizziness,Nervous system,dizziness;vertigo,DRAFT,
+lightheaded,dizziness,Nervous system,dizziness;vertigo,DRAFT,
+lightheadedness,dizziness,Nervous system,dizziness;vertigo,DRAFT,
+light headed,dizziness,Nervous system,dizziness;vertigo,DRAFT,
+light-headed,dizziness,Nervous system,dizziness;vertigo,DRAFT,
+vertigo,dizziness,Nervous system,dizziness;vertigo,DRAFT,
+drowsy,drowsiness,Nervous system,sleep;narcolepsy;drowsi,DRAFT,
+drowsiness,drowsiness,Nervous system,sleep;narcolepsy;drowsi,DRAFT,
+sleepy,drowsiness,Nervous system,sleep;narcolepsy;drowsi,DRAFT,
+sleepiness,drowsiness,Nervous system,sleep;narcolepsy;drowsi,DRAFT,
+sedated,drowsiness,Nervous system,sleep;narcolepsy;drowsi,DRAFT,
+sedation,drowsiness,Nervous system,sleep;narcolepsy;drowsi,DRAFT,
+groggy,drowsiness,Nervous system,sleep;narcolepsy;drowsi,DRAFT,
+zombie,drowsiness,Nervous system,sleep;narcolepsy;drowsi,DRAFT,
+insomnia,insomnia,Nervous system,insomnia;sleep,DRAFT,
+could not sleep,insomnia,Nervous system,insomnia;sleep,DRAFT,
+cannot sleep,insomnia,Nervous system,insomnia;sleep,DRAFT,
+unable to sleep,insomnia,Nervous system,insomnia;sleep,DRAFT,
+trouble sleeping,insomnia,Nervous system,insomnia;sleep,DRAFT,
+difficulty sleeping,insomnia,Nervous system,insomnia;sleep,DRAFT,
+trouble falling asleep,insomnia,Nervous system,insomnia;sleep,DRAFT,
+trouble staying asleep,insomnia,Nervous system,insomnia;sleep,DRAFT,
+sleepless,insomnia,Nervous system,insomnia;sleep,DRAFT,
+sleeplessness,insomnia,Nervous system,insomnia;sleep,DRAFT,
+vivid dreams,vivid dreams,Nervous system,dream;nightmare,DRAFT,
+nightmares,vivid dreams,Nervous system,dream;nightmare,DRAFT,
+bad dreams,vivid dreams,Nervous system,dream;nightmare,DRAFT,
+weird dreams,vivid dreams,Nervous system,dream;nightmare,DRAFT,
+strange dreams,vivid dreams,Nervous system,dream;nightmare,DRAFT,
+tremor,tremor,Nervous system,tremor;parkinson,DRAFT,
+tremors,tremor,Nervous system,tremor;parkinson,DRAFT,
+shaky,tremor,Nervous system,tremor;parkinson,DRAFT,
+jittery,tremor,Nervous system,tremor;parkinson,DRAFT,
+jitters,tremor,Nervous system,tremor;parkinson,DRAFT,
+shakiness,tremor,Nervous system,tremor;parkinson,DRAFT,
+numbness,numbness or tingling,Nervous system,numbness;neuropath,DRAFT,
+tingling,numbness or tingling,Nervous system,numbness;neuropath,DRAFT,
+pins and needles,numbness or tingling,Nervous system,numbness;neuropath,DRAFT,
+numb,numbness or tingling,Nervous system,numbness;neuropath,DRAFT,
+memory loss,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,DRAFT,
+memory problems,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,DRAFT,
+brain fog,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,DRAFT,
+foggy,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,DRAFT,
+forgetful,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,DRAFT,
+forgetfulness,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,DRAFT,
+trouble concentrating,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,DRAFT,
+difficulty concentrating,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,DRAFT,
+cannot concentrate,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,DRAFT,
+seizure,seizure,Nervous system,seizure;epilep,DRAFT,
+seizures,seizure,Nervous system,seizure;epilep,DRAFT,
+confused,confusion,Nervous system,confusion;dementia,DRAFT,'confused' is also everyday talk ('I was confused about the dose').
+confusion,confusion,Nervous system,confusion;dementia,DRAFT,'confused' is also everyday talk ('I was confused about the dose').
+disoriented,confusion,Nervous system,confusion;dementia,DRAFT,'confused' is also everyday talk ('I was confused about the dose').
+fainted,fainting,Nervous system,syncope;faint,DRAFT,
+fainting,fainting,Nervous system,syncope;faint,DRAFT,
+passed out,fainting,Nervous system,syncope;faint,DRAFT,
+blacked out,fainting,Nervous system,syncope;faint,DRAFT,
+restless,restlessness,Nervous system,restless;akathisia,DRAFT,'agitated' and 'restless' can describe the illness.
+restlessness,restlessness,Nervous system,restless;akathisia,DRAFT,'agitated' and 'restless' can describe the illness.
+agitation,restlessness,Nervous system,restless;akathisia,DRAFT,'agitated' and 'restless' can describe the illness.
+agitated,restlessness,Nervous system,restless;akathisia,DRAFT,'agitated' and 'restless' can describe the illness.
+twitching,muscle twitching,Nervous system,twitch;spasm;tic,DRAFT,
+muscle twitches,muscle twitching,Nervous system,twitch;spasm;tic,DRAFT,
+muscle spasms,muscle twitching,Nervous system,twitch;spasm;tic,DRAFT,
+spasms,muscle twitching,Nervous system,twitch;spasm;tic,DRAFT,
+hallucinations,hallucinations,Psychiatric,hallucinat;schizophren;psychosis,DRAFT,'paranoid' is also everyday talk ('my paranoid self'). Consider dropping 'paranoid' and 'paranoia'.
+hallucinating,hallucinations,Psychiatric,hallucinat;schizophren;psychosis,DRAFT,'paranoid' is also everyday talk ('my paranoid self'). Consider dropping 'paranoid' and 'paranoia'.
+paranoid,hallucinations,Psychiatric,hallucinat;schizophren;psychosis,DRAFT,'paranoid' is also everyday talk ('my paranoid self'). Consider dropping 'paranoid' and 'paranoia'.
+paranoia,hallucinations,Psychiatric,hallucinat;schizophren;psychosis,DRAFT,'paranoid' is also everyday talk ('my paranoid self'). Consider dropping 'paranoid' and 'paranoia'.
+tinnitus,tinnitus,Nervous system,tinnitus,DRAFT,
+ringing in my ears,tinnitus,Nervous system,tinnitus,DRAFT,
+ringing in the ears,tinnitus,Nervous system,tinnitus,DRAFT,
+ringing in my ear,tinnitus,Nervous system,tinnitus,DRAFT,
+anxiety,anxiety,Psychiatric,anxiety;panic,DRAFT,"Often the patient's own illness, not a side effect. Same question as depression."
+anxious,anxiety,Psychiatric,anxiety;panic,DRAFT,"Often the patient's own illness, not a side effect. Same question as depression."
+panic attack,panic attacks,Psychiatric,panic,DRAFT,Often the patient's own illness. Same question as depression.
+panic attacks,panic attacks,Psychiatric,panic,DRAFT,Often the patient's own illness. Same question as depression.
+depression,depression,Psychiatric,depress,DRAFT,"Often the patient's own illness, not a side effect. Keep, drop, or keep only when the review is about another condition?"
+depressed,depression,Psychiatric,depress,DRAFT,"Often the patient's own illness, not a side effect. Keep, drop, or keep only when the review is about another condition?"
+mood swings,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,DRAFT,
+mood swing,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,DRAFT,
+moodiness,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,DRAFT,
+moody,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,DRAFT,
+mood changes,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,DRAFT,
+irritable,irritability,Psychiatric,irritab;anger;aggress,DRAFT,"'angry', 'anger', 'rage' also describe the patient's mood before treatment."
+irritability,irritability,Psychiatric,irritab;anger;aggress,DRAFT,"'angry', 'anger', 'rage' also describe the patient's mood before treatment."
+angry,irritability,Psychiatric,irritab;anger;aggress,DRAFT,"'angry', 'anger', 'rage' also describe the patient's mood before treatment."
+anger,irritability,Psychiatric,irritab;anger;aggress,DRAFT,"'angry', 'anger', 'rage' also describe the patient's mood before treatment."
+rage,irritability,Psychiatric,irritab;anger;aggress,DRAFT,"'angry', 'anger', 'rage' also describe the patient's mood before treatment."
+crying,crying,Psychiatric,depress,DRAFT,Can be a symptom of the illness (depression) or ordinary words ('crying myself to sleep').
+cried,crying,Psychiatric,depress,DRAFT,Can be a symptom of the illness (depression) or ordinary words ('crying myself to sleep').
+crying spells,crying,Psychiatric,depress,DRAFT,Can be a symptom of the illness (depression) or ordinary words ('crying myself to sleep').
+tearful,crying,Psychiatric,depress,DRAFT,Can be a symptom of the illness (depression) or ordinary words ('crying myself to sleep').
+suicidal,suicidal thoughts,Psychiatric,suicid;depress,DRAFT,"Serious ADR for some drugs, but also appears when patients describe their illness before treatment."
+suicidal thoughts,suicidal thoughts,Psychiatric,suicid;depress,DRAFT,"Serious ADR for some drugs, but also appears when patients describe their illness before treatment."
+suicide,suicidal thoughts,Psychiatric,suicid;depress,DRAFT,"Serious ADR for some drugs, but also appears when patients describe their illness before treatment."
+low libido,low libido,Psychiatric,libido;sexual,DRAFT,
+loss of libido,low libido,Psychiatric,libido;sexual,DRAFT,
+decreased libido,low libido,Psychiatric,libido;sexual,DRAFT,
+low sex drive,low libido,Psychiatric,libido;sexual,DRAFT,
+no sex drive,low libido,Psychiatric,libido;sexual,DRAFT,
+loss of sex drive,low libido,Psychiatric,libido;sexual,DRAFT,
+decreased sex drive,low libido,Psychiatric,libido;sexual,DRAFT,
+lower sex drive,low libido,Psychiatric,libido;sexual,DRAFT,
+lost my sex drive,low libido,Psychiatric,libido;sexual,DRAFT,
+erectile dysfunction,sexual dysfunction,Reproductive and hormonal,sexual;erectile,DRAFT,
+delayed orgasm,sexual dysfunction,Reproductive and hormonal,sexual;erectile,DRAFT,
+anorgasmia,sexual dysfunction,Reproductive and hormonal,sexual;erectile,DRAFT,
+unable to orgasm,sexual dysfunction,Reproductive and hormonal,sexual;erectile,DRAFT,
+cannot orgasm,sexual dysfunction,Reproductive and hormonal,sexual;erectile,DRAFT,
+sexual side effects,sexual dysfunction,Reproductive and hormonal,sexual;erectile,DRAFT,
+spotting,spotting,Reproductive and hormonal,spotting,DRAFT,
+irregular periods,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,DRAFT,'no period' can also be the intended result of birth control.
+irregular period,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,DRAFT,'no period' can also be the intended result of birth control.
+missed period,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,DRAFT,'no period' can also be the intended result of birth control.
+missed periods,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,DRAFT,'no period' can also be the intended result of birth control.
+missed my period,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,DRAFT,'no period' can also be the intended result of birth control.
+no period,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,DRAFT,'no period' can also be the intended result of birth control.
+periods stopped,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,DRAFT,'no period' can also be the intended result of birth control.
+stopped having periods,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,DRAFT,'no period' can also be the intended result of birth control.
+amenorrhea,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,DRAFT,'no period' can also be the intended result of birth control.
+heavy bleeding,heavy bleeding,Reproductive and hormonal,menorrhagia;heavy;bleeding,DRAFT,
+heavy periods,heavy bleeding,Reproductive and hormonal,menorrhagia;heavy;bleeding,DRAFT,
+heavy period,heavy bleeding,Reproductive and hormonal,menorrhagia;heavy;bleeding,DRAFT,
+bleeding heavily,heavy bleeding,Reproductive and hormonal,menorrhagia;heavy;bleeding,DRAFT,
+breakthrough bleeding,breakthrough bleeding,Reproductive and hormonal,bleeding,DRAFT,
+bleeding for weeks,prolonged bleeding,Reproductive and hormonal,bleeding,DRAFT,
+bleeding for months,prolonged bleeding,Reproductive and hormonal,bleeding,DRAFT,
+constant bleeding,prolonged bleeding,Reproductive and hormonal,bleeding,DRAFT,
+continuous bleeding,prolonged bleeding,Reproductive and hormonal,bleeding,DRAFT,
+bleeding non stop,prolonged bleeding,Reproductive and hormonal,bleeding,DRAFT,
+bleeding nonstop,prolonged bleeding,Reproductive and hormonal,bleeding,DRAFT,
+bleeding all the time,prolonged bleeding,Reproductive and hormonal,bleeding,DRAFT,
+cramps,cramps,Reproductive and hormonal,cramp;dysmenorrhea;menstrua,DRAFT,"For birth control, period cramps are often described as the problem being solved, not a side effect."
+cramping,cramps,Reproductive and hormonal,cramp;dysmenorrhea;menstrua,DRAFT,"For birth control, period cramps are often described as the problem being solved, not a side effect."
+cramp,cramps,Reproductive and hormonal,cramp;dysmenorrhea;menstrua,DRAFT,"For birth control, period cramps are often described as the problem being solved, not a side effect."
+breast tenderness,breast tenderness,Reproductive and hormonal,breast,DRAFT,
+sore breasts,breast tenderness,Reproductive and hormonal,breast,DRAFT,
+breast pain,breast tenderness,Reproductive and hormonal,breast,DRAFT,
+tender breasts,breast tenderness,Reproductive and hormonal,breast,DRAFT,
+breast soreness,breast tenderness,Reproductive and hormonal,breast,DRAFT,
+vaginal dryness,vaginal dryness,Reproductive and hormonal,vaginal;menopaus,DRAFT,
+yeast infection,yeast infection,Reproductive and hormonal,yeast;vaginal;candid;vaginitis,DRAFT,
+yeast infections,yeast infection,Reproductive and hormonal,yeast;vaginal;candid;vaginitis,DRAFT,
+thrush,yeast infection,Reproductive and hormonal,yeast;vaginal;candid;vaginitis,DRAFT,
+hot flashes,hot flashes,Reproductive and hormonal,hot flash;menopaus,DRAFT,
+hot flushes,hot flashes,Reproductive and hormonal,hot flash;menopaus,DRAFT,
+hot flash,hot flashes,Reproductive and hormonal,hot flash;menopaus,DRAFT,
+flushing,hot flashes,Reproductive and hormonal,hot flash;menopaus,DRAFT,
+night sweats,night sweats,Reproductive and hormonal,menopaus;hyperhidrosis,DRAFT,
+weight gain,weight gain,Metabolic,weight;obesity,DRAFT,
+gained weight,weight gain,Metabolic,weight;obesity,DRAFT,
+gaining weight,weight gain,Metabolic,weight;obesity,DRAFT,
+put on weight,weight gain,Metabolic,weight;obesity,DRAFT,
+put on pounds,weight gain,Metabolic,weight;obesity,DRAFT,
+gained a lot of weight,weight gain,Metabolic,weight;obesity,DRAFT,
+gained <num> pounds,weight gain,Metabolic,weight;obesity,DRAFT,
+gained <num> lbs,weight gain,Metabolic,weight;obesity,DRAFT,
+gained <num> kg,weight gain,Metabolic,weight;obesity,DRAFT,
+frequent urination,frequent urination,Metabolic,urin;bladder,DRAFT,
+urinating frequently,frequent urination,Metabolic,urin;bladder,DRAFT,
+urinate more often,frequent urination,Metabolic,urin;bladder,DRAFT,
+urinating more,frequent urination,Metabolic,urin;bladder,DRAFT,
+peeing a lot,frequent urination,Metabolic,urin;bladder,DRAFT,
+urinary frequency,frequent urination,Metabolic,urin;bladder,DRAFT,
+excessive urination,frequent urination,Metabolic,urin;bladder,DRAFT,
+increased thirst,increased thirst,Metabolic,thirst;diabet,DRAFT,
+excessive thirst,increased thirst,Metabolic,thirst;diabet,DRAFT,
+thirsty all the time,increased thirst,Metabolic,thirst;diabet,DRAFT,
+acne,acne,Skin,acne,DRAFT,
+breakouts,acne,Skin,acne,DRAFT,
+breakout,acne,Skin,acne,DRAFT,
+pimples,acne,Skin,acne,DRAFT,
+zits,acne,Skin,acne,DRAFT,
+hair loss,hair loss,Skin,hair;alopecia,DRAFT,
+hair falling out,hair loss,Skin,hair;alopecia,DRAFT,
+losing hair,hair loss,Skin,hair;alopecia,DRAFT,
+losing my hair,hair loss,Skin,hair;alopecia,DRAFT,
+hair thinning,hair loss,Skin,hair;alopecia,DRAFT,
+thinning hair,hair loss,Skin,hair;alopecia,DRAFT,
+balding,hair loss,Skin,hair;alopecia,DRAFT,
+rash,rash,Skin,rash;dermatitis;eczema,DRAFT,
+rashes,rash,Skin,rash;dermatitis;eczema,DRAFT,
+hives,hives,Skin,hives;urticaria,DRAFT,Often the illness being treated (urticaria).
+itching,itching,Skin,itch;pruritus,DRAFT,
+itchy,itching,Skin,itch;pruritus,DRAFT,
+itch,itching,Skin,itch;pruritus,DRAFT,
+dry skin,dry skin,Skin,dry skin;eczema,DRAFT,
+sun sensitivity,sun sensitivity,Skin,sun,DRAFT,
+sensitive to the sun,sun sensitivity,Skin,sun,DRAFT,
+photosensitivity,sun sensitivity,Skin,sun,DRAFT,
+sun burn easily,sun sensitivity,Skin,sun,DRAFT,
+burn easily in the sun,sun sensitivity,Skin,sun,DRAFT,
+sweating,sweating,Skin,sweat;hyperhidrosis,DRAFT,
+sweats,sweating,Skin,sweat;hyperhidrosis,DRAFT,
+sweaty,sweating,Skin,sweat;hyperhidrosis,DRAFT,
+excessive sweating,sweating,Skin,sweat;hyperhidrosis,DRAFT,
+bruise,bruising,Skin,bruis,DRAFT,
+bruises,bruising,Skin,bruis,DRAFT,
+bruising,bruising,Skin,bruis,DRAFT,
+bruised easily,bruising,Skin,bruis,DRAFT,
+swelling,swelling,Cardiovascular,swelling;edema,DRAFT,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+swollen,swelling,Cardiovascular,swelling;edema,DRAFT,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+edema,swelling,Cardiovascular,swelling;edema,DRAFT,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+puffy,swelling,Cardiovascular,swelling;edema,DRAFT,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+water retention,swelling,Cardiovascular,swelling;edema,DRAFT,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+swollen ankles,swelling,Cardiovascular,swelling;edema,DRAFT,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+palpitations,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,DRAFT,
+heart palpitations,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,DRAFT,
+racing heart,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,DRAFT,
+heart racing,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,DRAFT,
+rapid heartbeat,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,DRAFT,
+fast heartbeat,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,DRAFT,
+heart pounding,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,DRAFT,
+chest pain,chest pain,Cardiovascular,chest;angina,DRAFT,
+chest tightness,chest pain,Cardiovascular,chest;angina,DRAFT,
+high blood pressure,high blood pressure,Cardiovascular,blood pressure;hypertension,DRAFT,
+increased blood pressure,high blood pressure,Cardiovascular,blood pressure;hypertension,DRAFT,
+raised blood pressure,high blood pressure,Cardiovascular,blood pressure;hypertension,DRAFT,
+hypertension,high blood pressure,Cardiovascular,blood pressure;hypertension,DRAFT,
+low blood pressure,low blood pressure,Cardiovascular,blood pressure;hypotension,DRAFT,
+hypotension,low blood pressure,Cardiovascular,blood pressure;hypotension,DRAFT,
+blood clot,blood clots,Cardiovascular,clot;thrombo;embol,DRAFT,
+blood clots,blood clots,Cardiovascular,clot;thrombo;embol,DRAFT,
+dvt,blood clots,Cardiovascular,clot;thrombo;embol,DRAFT,
+thrombosis,blood clots,Cardiovascular,clot;thrombo;embol,DRAFT,
+muscle pain,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,DRAFT,
+muscle aches,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,DRAFT,
+muscle aching,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,DRAFT,
+myalgia,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,DRAFT,
+sore muscles,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,DRAFT,
+body aches,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,DRAFT,
+joint pain,joint pain,Musculoskeletal,joint;arthritis,DRAFT,
+joint pains,joint pain,Musculoskeletal,joint;arthritis,DRAFT,
+achy joints,joint pain,Musculoskeletal,joint;arthritis,DRAFT,
+aching joints,joint pain,Musculoskeletal,joint;arthritis,DRAFT,
+back pain,back pain,Musculoskeletal,back pain,DRAFT,Often the illness being treated.
+weakness,weakness,Musculoskeletal,weakness,DRAFT,
+muscle weakness,weakness,Musculoskeletal,weakness,DRAFT,
+fatigue,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+fatigued,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+tiredness,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+exhausted,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+exhaustion,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+lethargic,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+lethargy,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+no energy,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+lack of energy,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+low energy,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+so tired,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+very tired,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+always tired,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+tired all the time,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+feel tired,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+felt tired,fatigue,General,fatigue;tired;narcolepsy,DRAFT,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+fever,fever or chills,General,fever;flu;influenza;cold,DRAFT,"Often the illness (flu, infection)."
+chills,fever or chills,General,fever;flu;influenza;cold,DRAFT,"Often the illness (flu, infection)."
+flu like symptoms,fever or chills,General,fever;flu;influenza;cold,DRAFT,"Often the illness (flu, infection)."
+flu-like symptoms,fever or chills,General,fever;flu;influenza;cold,DRAFT,"Often the illness (flu, infection)."
+injection site reaction,injection site reaction,General,injection,DRAFT,
+injection site pain,injection site reaction,General,injection,DRAFT,
+injection site reactions,injection site reaction,General,injection,DRAFT,
+site reaction,injection site reaction,General,injection,DRAFT,
+withdrawal symptoms,withdrawal symptoms,General,withdrawal;opioid;dependence;alcohol;smoking;addiction,DRAFT,Can mean the illness (opioid or alcohol withdrawal) rather than a side effect of the drug.
+withdrawals,withdrawal symptoms,General,withdrawal;opioid;dependence;alcohol;smoking;addiction,DRAFT,Can mean the illness (opioid or alcohol withdrawal) rather than a side effect of the drug.
+teeth grinding,teeth grinding,General,bruxism,DRAFT,
+grinding my teeth,teeth grinding,General,bruxism,DRAFT,
+clenching my jaw,teeth grinding,General,bruxism,DRAFT,
+allergic reaction,allergic reaction,General,allerg,DRAFT,
+allergic reactions,allergic reaction,General,allerg,DRAFT,
+blurred vision,blurred vision,Eye,vision;glaucoma,DRAFT,
+blurry vision,blurred vision,Eye,vision;glaucoma,DRAFT,
+vision problems,blurred vision,Eye,vision;glaucoma,DRAFT,
+double vision,blurred vision,Eye,vision;glaucoma,DRAFT,
+dry eyes,dry eyes,Eye,dry eye,DRAFT,
+dry eye,dry eyes,Eye,dry eye,DRAFT,
+cough,cough,Respiratory,cough;bronchitis;cold;asthma,DRAFT,"Very often the illness being treated (cold, bronchitis) or a plain symptom."
+coughing,cough,Respiratory,cough;bronchitis;cold;asthma,DRAFT,"Very often the illness being treated (cold, bronchitis) or a plain symptom."
+shortness of breath,shortness of breath,Respiratory,asthma;copd;breath,DRAFT,
+short of breath,shortness of breath,Respiratory,asthma;copd;breath,DRAFT,
+difficulty breathing,shortness of breath,Respiratory,asthma;copd;breath,DRAFT,
+trouble breathing,shortness of breath,Respiratory,asthma;copd;breath,DRAFT,

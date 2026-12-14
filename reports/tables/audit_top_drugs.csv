@@ -1,0 +1,21 @@
+drugName,reviews,split,rank
+Levonorgestrel,3657,train,1
+Etonogestrel,3336,train,2
+Ethinyl estradiol / norethindrone,2850,train,3
+Nexplanon,2156,train,4
+Ethinyl estradiol / norgestimate,2117,train,5
+Ethinyl estradiol / levonorgestrel,1888,train,6
+Phentermine,1543,train,7
+Sertraline,1360,train,8
+Escitalopram,1292,train,9
+Mirena,1242,train,10
+Levonorgestrel,1273,test,1
+Etonogestrel,1085,test,2
+Ethinyl estradiol / norethindrone,903,test,3
+Nexplanon,736,test,4
+Ethinyl estradiol / norgestimate,673,test,5
+Ethinyl estradiol / levonorgestrel,615,test,6
+Phentermine,542,test,7
+Sertraline,508,test,8
+Escitalopram,455,test,9
+Mirena,431,test,10

@@ -1,0 +1,187 @@
+raw_value,fixed_value,reason,reviews,source,status,note
+Bipolar Disorde,Bipolar Disorder,lost_end_chars,5604,audit,APPROVED,review text supports this spelling
+ibromyalgia,Fibromyalgia,lost_start_chars,2370,audit,APPROVED,review text supports this spelling
+Major Depressive Disorde,Major Depressive Disorder,lost_end_chars,2131,audit,APPROVED,review text supports this spelling
+Panic Disorde,Panic Disorder,lost_end_chars,1932,audit,APPROVED,review text supports this spelling
+Generalized Anxiety Disorde,Generalized Anxiety Disorder,lost_end_chars,1542,audit,APPROVED,review text supports this spelling
+Overactive Bladde,Overactive Bladder,lost_end_chars,917,audit,APPROVED,review text supports this spelling
+Obsessive Compulsive Disorde,Obsessive Compulsive Disorder,lost_end_chars,752,audit,APPROVED,review text supports this spelling
+Not Listed / Othe,Not Listed / Other,lost_end_chars,592,audit,APPROVED,review text supports this spelling
+Schizoaffective Disorde,Schizoaffective Disorder,lost_end_chars,523,audit,APPROVED,review text supports this spelling
+Social Anxiety Disorde,Social Anxiety Disorder,lost_end_chars,522,audit,APPROVED,review text supports this spelling
+Post Traumatic Stress Disorde,Post Traumatic Stress Disorder,lost_end_chars,432,audit,APPROVED,review text supports this spelling
+Premenstrual Dysphoric Disorde,Premenstrual Dysphoric Disorder,lost_end_chars,396,audit,APPROVED,review text supports this spelling
+Breast Cance,Breast Cancer,lost_end_chars,371,audit,APPROVED,review text supports this spelling
+mance Anxiety,Performance Anxiety,lost_start_chars,259,claude_guess,APPROVED,approved 2026-10-27: 'Performance Anxiety' (unambiguous term; 259 reviews) despite F/o/r mechanism mismatch
+Borderline Personality Disorde,Borderline Personality Disorder,lost_end_chars,201,audit,APPROVED,review text supports this spelling
+Prostate Cance,Prostate Cancer,lost_end_chars,170,audit,APPROVED,review text supports this spelling
+Non-Small Cell Lung Cance,Non-Small Cell Lung Cancer,lost_end_chars,134,audit,APPROVED,review text supports this spelling
+0</span> users found this comment helpful.,Unknown,html_fragment,128,audit,APPROVED,"scraped HTML, not a condition"
+Vertig,Vertigo,lost_end_chars,124,audit,APPROVED,review text supports this spelling
+Benign Essential Trem,Benign Essential Tremor,lost_end_chars,117,audit,APPROVED,review text supports this spelling
+1</span> users found this comment helpful.,Unknown,html_fragment,114,audit,APPROVED,"scraped HTML, not a condition"
+moterol),Unknown,lost_start_chars,113,claude_guess,APPROVED,"drug-name fragment, not a condition"
+2</span> users found this comment helpful.,Unknown,html_fragment,105,audit,APPROVED,"scraped HTML, not a condition"
+3</span> users found this comment helpful.,Unknown,html_fragment,101,audit,APPROVED,"scraped HTML, not a condition"
+Binge Eating Disorde,Binge Eating Disorder,lost_end_chars,101,audit,APPROVED,review text supports this spelling
+Stomach Ulce,Stomach Ulcer,lost_end_chars,93,audit,APPROVED,review text supports this spelling
+4</span> users found this comment helpful.,Unknown,html_fragment,87,audit,APPROVED,"scraped HTML, not a condition"
+emale Infertility,Female Infertility,lost_start_chars,87,audit,APPROVED,review text supports this spelling
+Shift Work Sleep Disorde,Shift Work Sleep Disorder,lost_end_chars,84,audit,APPROVED,review text supports this spelling
+atigue,Fatigue,lost_start_chars,74,audit,APPROVED,review text supports this spelling
+6</span> users found this comment helpful.,Unknown,html_fragment,64,audit,APPROVED,"scraped HTML, not a condition"
+Periodic Limb Movement Disorde,Periodic Limb Movement Disorder,lost_end_chars,60,audit,APPROVED,review text supports this spelling
+min),Unknown,lost_start_chars,60,claude_guess,APPROVED,"drug-name fragment, not a condition"
+5</span> users found this comment helpful.,Unknown,html_fragment,59,audit,APPROVED,"scraped HTML, not a condition"
+7</span> users found this comment helpful.,Unknown,html_fragment,50,audit,APPROVED,"scraped HTML, not a condition"
+Paranoid Disorde,Paranoid Disorder,lost_end_chars,48,audit,APPROVED,review text supports this spelling
+acial Wrinkles,Facial Wrinkles,lost_start_chars,43,audit,APPROVED,review text supports this spelling
+Temporomandibular Joint Disorde,Temporomandibular Joint Disorder,lost_end_chars,40,audit,APPROVED,review text supports this spelling
+Colorectal Cance,Colorectal Cancer,lost_end_chars,39,audit,APPROVED,review text supports this spelling
+ge (amlodipine / valsartan),Unknown,lost_start_chars,39,claude_guess,APPROVED,"drug-name fragment, not a condition"
+9</span> users found this comment helpful.,Unknown,html_fragment,39,audit,APPROVED,"scraped HTML, not a condition"
+8</span> users found this comment helpful.,Unknown,html_fragment,38,audit,APPROVED,"scraped HTML, not a condition"
+10</span> users found this comment helpful.,Unknown,html_fragment,38,audit,APPROVED,"scraped HTML, not a condition"
+Duodenal Ulce,Duodenal Ulcer,lost_end_chars,36,audit,APPROVED,review text supports this spelling
+moterol / mometasone),Unknown,lost_start_chars,36,claude_guess,APPROVED,"drug-name fragment, not a condition"
+Extrapyramidal Reaction,Extrapyramidal Reactions,possible_variant,35,audit,APPROVED,approved 2026-10-27: merged singular -> plural 'Extrapyramidal Reactions'
+min / sitagliptin),Unknown,lost_start_chars,34,claude_guess,APPROVED,"drug-name fragment, not a condition"
+Atrial Flutte,Atrial Flutter,lost_end_chars,29,audit,APPROVED,review text supports this spelling
+12</span> users found this comment helpful.,Unknown,html_fragment,27,audit,APPROVED,"scraped HTML, not a condition"
+13</span> users found this comment helpful.,Unknown,html_fragment,26,audit,APPROVED,"scraped HTML, not a condition"
+Skin Cance,Skin Cancer,lost_end_chars,26,audit,APPROVED,review text supports this spelling
+15</span> users found this comment helpful.,Unknown,html_fragment,22,audit,APPROVED,"scraped HTML, not a condition"
+zen Shoulde,Frozen Shoulder,lost_end_chars+lost_start_chars,21,audit,APPROVED,review text supports this spelling
+Seasonal Affective Disorde,Seasonal Affective Disorder,lost_end_chars,19,audit,APPROVED,review text supports this spelling
+17</span> users found this comment helpful.,Unknown,html_fragment,19,audit,APPROVED,"scraped HTML, not a condition"
+14</span> users found this comment helpful.,Unknown,html_fragment,18,audit,APPROVED,"scraped HTML, not a condition"
+Ovarian Cance,Ovarian Cancer,lost_end_chars,18,audit,APPROVED,review text supports this spelling
+16</span> users found this comment helpful.,Unknown,html_fragment,16,audit,APPROVED,"scraped HTML, not a condition"
+18</span> users found this comment helpful.,Unknown,html_fragment,16,audit,APPROVED,"scraped HTML, not a condition"
+eve,Fever,lost_end_chars+lost_start_chars,16,claude_guess,APPROVED,both ends cut; guessed
+Pancreatic Cance,Pancreatic Cancer,lost_end_chars,16,audit,APPROVED,review text supports this spelling
+Persistent Depressive Disorde,Persistent Depressive Disorder,lost_end_chars,15,audit,APPROVED,review text supports this spelling
+mulation) (phenylephrine),Unknown,lost_start_chars,15,claude_guess,APPROVED,drug-name fragment; audit suggestion 'Formulation) (phenylephrine)' rejected
+20</span> users found this comment helpful.,Unknown,html_fragment,15,audit,APPROVED,"scraped HTML, not a condition"
+11</span> users found this comment helpful.,Unknown,html_fragment,14,audit,APPROVED,"scraped HTML, not a condition"
+Pain/Feve,Pain/Fever,lost_end_chars,14,audit,APPROVED,review text supports this spelling
+Dermatologic Lesion,Dermatologic Lesions,possible_variant,14,audit,APPROVED,approved 2026-10-27: merged singular -> plural 'Dermatologic Lesions'
+min / saxagliptin),Unknown,lost_start_chars,14,claude_guess,APPROVED,"drug-name fragment, not a condition"
+Thyroid Cance,Thyroid Cancer,lost_end_chars,14,audit,APPROVED,review text supports this spelling
+Impetig,Impetigo,lost_end_chars,13,audit,APPROVED,review text supports this spelling
+21</span> users found this comment helpful.,Unknown,html_fragment,12,audit,APPROVED,"scraped HTML, not a condition"
+23</span> users found this comment helpful.,Unknown,html_fragment,12,audit,APPROVED,"scraped HTML, not a condition"
+Gastrointestinal Stromal Tum,Gastrointestinal Stromal Tumor,lost_end_chars,12,audit,APPROVED,review text supports this spelling
+19</span> users found this comment helpful.,Unknown,html_fragment,11,audit,APPROVED,"scraped HTML, not a condition"
+lic Acid Deficiency,Folic Acid Deficiency,lost_start_chars,11,audit,APPROVED,review text supports this spelling
+NSAID-Induced Gastric Ulce,NSAID-Induced Gastric Ulcer,lost_end_chars,10,audit,APPROVED,review text supports this spelling
+Endometrial Cance,Endometrial Cancer,lost_end_chars,10,audit,APPROVED,review text supports this spelling
+Peptic Ulce,Peptic Ulcer,lost_end_chars,10,audit,APPROVED,review text supports this spelling
+von Willebrand's Disease,von Willebrand's Disease,lost_start_chars,10,claude_guess,APPROVED,correct as is (name is lower-case); keep
+Body Dysmorphic Disorde,Body Dysmorphic Disorder,lost_end_chars,10,audit,APPROVED,review text supports this spelling
+25</span> users found this comment helpful.,Unknown,html_fragment,9,audit,APPROVED,"scraped HTML, not a condition"
+Auditory Processing Disorde,Auditory Processing Disorder,lost_end_chars,9,audit,APPROVED,review text supports this spelling
+Bleeding Disorde,Bleeding Disorder,lost_end_chars,9,audit,APPROVED,review text supports this spelling
+Pe,Unknown,lost_end_chars,9,claude_guess,APPROVED,too short to recover; audit suggestion 'Per' rejected
+Brain Tum,Brain Tumor,lost_end_chars,8,audit,APPROVED,review text supports this spelling
+39</span> users found this comment helpful.,Unknown,html_fragment,8,audit,APPROVED,"scraped HTML, not a condition"
+Head and Neck Cance,Head and Neck Cancer,lost_end_chars,8,audit,APPROVED,review text supports this spelling
+Hypoactive Sexual Desire Disorde,Hypoactive Sexual Desire Disorder,lost_end_chars,8,audit,APPROVED,review text supports this spelling
+27</span> users found this comment helpful.,Unknown,html_fragment,7,audit,APPROVED,"scraped HTML, not a condition"
+33</span> users found this comment helpful.,Unknown,html_fragment,7,audit,APPROVED,"scraped HTML, not a condition"
+Cance,Cancer,lost_end_chars,7,audit,APPROVED,review text supports this spelling
+Cyclothymic Disorde,Cyclothymic Disorder,lost_end_chars,6,audit,APPROVED,review text supports this spelling
+Carcinoid Tum,Carcinoid Tumor,lost_end_chars,6,audit,APPROVED,review text supports this spelling
+Aphthous Ulce,Aphthous Ulcer,lost_end_chars,6,audit,APPROVED,review text supports this spelling
+29</span> users found this comment helpful.,Unknown,html_fragment,6,audit,APPROVED,"scraped HTML, not a condition"
+32</span> users found this comment helpful.,Unknown,html_fragment,6,audit,APPROVED,"scraped HTML, not a condition"
+41</span> users found this comment helpful.,Unknown,html_fragment,6,audit,APPROVED,"scraped HTML, not a condition"
+amilial Mediterranean Feve,Familial Mediterranean Fever,lost_end_chars+lost_start_chars,6,audit,APPROVED,review text supports this spelling
+mis,Unknown,lost_start_chars,5,claude_guess,APPROVED,too short to recover
+36</span> users found this comment helpful.,Unknown,html_fragment,5,audit,APPROVED,"scraped HTML, not a condition"
+24</span> users found this comment helpful.,Unknown,html_fragment,5,audit,APPROVED,"scraped HTML, not a condition"
+28</span> users found this comment helpful.,Unknown,html_fragment,5,audit,APPROVED,"scraped HTML, not a condition"
+cal Segmental Glomerulosclerosis,Focal Segmental Glomerulosclerosis,lost_start_chars,5,claude_guess,APPROVED,guessed from medical term
+min / pioglitazone),Unknown,lost_start_chars,5,claude_guess,APPROVED,"drug-name fragment, not a condition"
+llicle Stimulation,Follicle Stimulation,lost_start_chars,4,claude_guess,APPROVED,guessed from medical term
+actor IX Deficiency,Factor IX Deficiency,lost_start_chars,4,audit,APPROVED,review text supports this spelling
+44</span> users found this comment helpful.,Unknown,html_fragment,4,audit,APPROVED,"scraped HTML, not a condition"
+ge HCT (amlodipine / hydrochlorothiazide / valsartan),Unknown,lost_start_chars,4,claude_guess,APPROVED,"drug-name fragment, not a condition"
+amilial Cold Autoinflammatory Syndrome,Familial Cold Autoinflammatory Syndrome,lost_start_chars,4,audit,APPROVED,review text supports this spelling
+31</span> users found this comment helpful.,Unknown,html_fragment,4,audit,APPROVED,"scraped HTML, not a condition"
+43</span> users found this comment helpful.,Unknown,html_fragment,4,audit,APPROVED,"scraped HTML, not a condition"
+55</span> users found this comment helpful.,Unknown,html_fragment,4,audit,APPROVED,"scraped HTML, not a condition"
+22</span> users found this comment helpful.,Unknown,html_fragment,4,audit,APPROVED,"scraped HTML, not a condition"
+35</span> users found this comment helpful.,Unknown,html_fragment,3,audit,APPROVED,"scraped HTML, not a condition"
+m Pain Disorde,Unknown,lost_end_chars+lost_start_chars,3,claude_guess,APPROVED,approved 2026-10-27: left Unknown (cannot identify which pain disorder; only 3 reviews)
+51</span> users found this comment helpful.,Unknown,html_fragment,3,audit,APPROVED,"scraped HTML, not a condition"
+34</span> users found this comment helpful.,Unknown,html_fragment,3,audit,APPROVED,"scraped HTML, not a condition"
+tic (mycophenolic acid),Unknown,lost_start_chars,3,claude_guess,APPROVED,"drug-name fragment, not a condition"
+ailure to Thrive,Failure to Thrive,lost_start_chars,3,audit,APPROVED,review text supports this spelling
+142</span> users found this comment helpful.,Unknown,html_fragment,2,audit,APPROVED,"scraped HTML, not a condition"
+85</span> users found this comment helpful.,Unknown,html_fragment,2,audit,APPROVED,"scraped HTML, not a condition"
+75</span> users found this comment helpful.,Unknown,html_fragment,2,audit,APPROVED,"scraped HTML, not a condition"
+acial Lipoatrophy,Facial Lipoatrophy,lost_start_chars,2,audit,APPROVED,review text supports this spelling
+t Care,Unknown,lost_start_chars,2,claude_guess,APPROVED,too short to recover
+mist (,Unknown,lost_start_chars,2,claude_guess,APPROVED,"drug-name fragment, not a condition"
+me,Unknown,lost_start_chars,2,claude_guess,APPROVED,too short to recover
+ibrocystic Breast Disease,Fibrocystic Breast Disease,lost_start_chars,2,claude_guess,APPROVED,guessed from medical term
+Tic Disorde,Tic Disorder,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+t Pac with Cyclobenzaprine (cyclobenzaprine),Unknown,lost_start_chars,2,claude_guess,APPROVED,"drug-name fragment, not a condition"
+min / rosiglitazone),Unknown,lost_start_chars,2,claude_guess,APPROVED,"drug-name fragment, not a condition"
+Stomach Cance,Stomach Cancer,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+74</span> users found this comment helpful.,Unknown,html_fragment,2,audit,APPROVED,"scraped HTML, not a condition"
+99</span> users found this comment helpful.,Unknown,html_fragment,2,audit,APPROVED,"scraped HTML, not a condition"
+42</span> users found this comment helpful.,Unknown,html_fragment,2,audit,APPROVED,"scraped HTML, not a condition"
+45</span> users found this comment helpful.,Unknown,html_fragment,2,audit,APPROVED,"scraped HTML, not a condition"
+46</span> users found this comment helpful.,Unknown,html_fragment,2,audit,APPROVED,"scraped HTML, not a condition"
+Dissociative Identity Disorde,Dissociative Identity Disorder,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+Intermittent Explosive Disorde,Intermittent Explosive Disorder,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+Aggressive Behavi,Aggressive Behavior,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+Oppositional Defiant Disorde,Oppositional Defiant Disorder,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+Hepatic Tum,Hepatic Tumor,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+Testicular Cance,Testicular Cancer,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+Typhoid Feve,Typhoid Fever,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+Salivary Gland Cance,Salivary Gland Cancer,lost_end_chars,2,audit,APPROVED,review text supports this spelling
+63</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+54</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+94</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+30</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+48</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+110</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+146</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+64</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+79</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+135</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+37</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+92</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+62</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+145</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+61</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+95</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+121</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+77</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+76</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+47</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+98</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+84</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+26</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+123</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+40</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+72</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+70</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+83</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+38</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+105</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+100</span> users found this comment helpful.,Unknown,html_fragment,1,audit,APPROVED,"scraped HTML, not a condition"
+Q Feve,Q Fever,lost_end_chars,1,audit,APPROVED,review text supports this spelling
+Parkinsonian Trem,Parkinsonian Tremor,lost_end_chars,1,audit,APPROVED,review text supports this spelling
+Somatoform Pain Disorde,Somatoform Pain Disorder,lost_end_chars,1,audit,APPROVED,review text supports this spelling
+"Uveitis, Posteri","Uveitis, Posterior",lost_end_chars,1,audit,APPROVED,review text supports this spelling
+unctional Gastric Disorde,Functional Gastric Disorder,lost_end_chars+lost_start_chars,1,audit,APPROVED,review text supports this spelling
+Gastric Cance,Gastric Cancer,lost_end_chars,1,audit,APPROVED,review text supports this spelling
+Rat-bite Feve,Rat-bite Fever,lost_end_chars,1,audit,APPROVED,review text supports this spelling
+Corneal Ulce,Corneal Ulcer,lost_end_chars,1,audit,APPROVED,review text supports this spelling
+llicular Lymphoma,Follicular Lymphoma,lost_start_chars,1,claude_guess,APPROVED,guessed from medical term
+ungal Pneumonia,Fungal Pneumonia,lost_start_chars,1,audit,APPROVED,review text supports this spelling
+ungal Infection Prophylaxis,Fungal Infection Prophylaxis,lost_start_chars,1,audit,APPROVED,review text supports this spelling

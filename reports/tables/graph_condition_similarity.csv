@@ -1,0 +1,16 @@
+condition_a,condition_b,shared_drugs,jaccard
+"Constipation, Drug Induced",Opioid-Induced Constipation,6,1.0
+"Hypothyroidism, After Thyroid Removal",Underactive Thyroid,12,0.8571428571428571
+"Herpes Simplex, Suppression",Herpes Zoste,6,0.8571428571428571
+Deep Vein Thrombosis,"Deep Vein Thrombosis, Prophylaxis",10,0.8333333333333334
+"Herpes Simplex, Mucocutaneous/Immunocompetent Host",Herpes Zoste,5,0.8333333333333334
+"Deep Vein Thrombosis, Prophylaxis",Pulmonary Embolism,8,0.8
+Hashimoto's disease,"Hypothyroidism, After Thyroid Removal",11,0.7333333333333333
+Hashimoto's disease,Underactive Thyroid,11,0.7333333333333333
+Barrett's Esophagus,Erosive Esophagitis,13,0.7222222222222222
+"Herpes Simplex, Mucocutaneous/Immunocompetent Host","Herpes Simplex, Suppression",5,0.7142857142857143
+Atrophic Vaginitis,Atrophic Urethritis,7,0.7
+Deep Vein Thrombosis,Pulmonary Embolism,8,0.6666666666666666
+"Crohn's Disease, Acute","Crohn's Disease, Maintenance",13,0.65
+Anxiety and Stress,Postpartum Depression,11,0.5789473684210527
+Urinary Incontinence,Overactive Bladder,20,0.5555555555555556

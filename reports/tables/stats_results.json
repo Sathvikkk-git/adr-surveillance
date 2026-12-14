@@ -1,0 +1,111 @@
+{
+  "basis": "one row per review text, train + test combined",
+  "alpha": 0.05,
+  "conditions": [
+    "Birth Control",
+    "Depression",
+    "Pain",
+    "Anxiety",
+    "Acne",
+    "Insomnia",
+    "Bipolar Disorder",
+    "Weight Loss"
+  ],
+  "n_reviews_top_conditions": 51204,
+  "H1": {
+    "groups": [
+      "Birth Control",
+      "Depression",
+      "Pain",
+      "Anxiety",
+      "Acne",
+      "Insomnia",
+      "Bipolar Disorder",
+      "Weight Loss"
+    ],
+    "n_per_group": [
+      19522,
+      7101,
+      5171,
+      5079,
+      4549,
+      3407,
+      3266,
+      3109
+    ],
+    "n": 51204,
+    "means": [
+      6.082932076631493,
+      7.12899591606816,
+      7.577837942370914,
+      7.650718645402638,
+      7.3616179380083535,
+      6.778984443792193,
+      7.164421310471525,
+      8.17690575747829
+    ],
+    "sds": [
+      3.3110576806201846,
+      3.094880819587098,
+      2.96417749242758,
+      2.99179575550264,
+      3.0293252472820806,
+      3.4097962257713657,
+      3.1404443534301576,
+      2.653322983546312
+    ],
+    "F": 359.0688734541154,
+    "p": 0.0,
+    "df_between": 7,
+    "df_within": 51196,
+    "eta_squared": 0.0467977350598075,
+    "eta_squared_size": "small",
+    "levene_stat": 236.69299045091878,
+    "levene_p": 0.0,
+    "welch_alexander_govern_stat": 2524.3911881309023,
+    "welch_alexander_govern_p": 0.0,
+    "kruskal_H": 2509.789713341821,
+    "kruskal_p": 0.0,
+    "tukey_pairs_total": 28,
+    "tukey_pairs_significant_at_alpha": 25
+  },
+  "H2": {
+    "chi2": 684.8387179426243,
+    "p": 4.434388210218161e-137,
+    "dof": 14,
+    "n": 51204,
+    "cramers_v": 0.08177625361465193,
+    "cramers_v_size": "small",
+    "min_expected": 723.4539293805171,
+    "pct_cells_expected_lt5": 0.0,
+    "n_reviews_used": 51204
+  },
+  "H3": {
+    "chi2": 7584.805266605834,
+    "p": 0.0,
+    "dof": 7,
+    "n": 51204,
+    "cramers_v": 0.3848755062005628,
+    "cramers_v_size": "medium",
+    "min_expected": 1126.8637411139755,
+    "pct_cells_expected_lt5": 0.0,
+    "n_reviews_used": 51204
+  },
+  "H4": {
+    "n_1": 72124,
+    "n_0": 56354,
+    "mean_1": 6.481698186456658,
+    "mean_0": 7.6532810448237925,
+    "mean_diff_1_minus_0": -1.1715828583671346,
+    "mean_diff_ci95": [
+      -1.2068239810864627,
+      -1.1363417356478065
+    ],
+    "t": -65.15974024687267,
+    "p": 0.0,
+    "cohens_d": -0.3634245127789175,
+    "cohens_d_size": "small",
+    "mannwhitney_U": 1557784423.0,
+    "mannwhitney_p": 0.0
+  }
+}

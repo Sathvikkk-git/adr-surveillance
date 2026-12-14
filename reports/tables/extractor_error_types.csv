@@ -1,0 +1,10 @@
+error,error_type,n
+false negative,term_not_in_lexicon,35
+false negative,unspecific_or_narrative,6
+false negative,removed_from_lexicon_D37,2
+false negative,negation_wrong,1
+false positive,condition_or_history,22
+false positive,other_drug_or_cause,5
+false positive,not_own_experience,4
+false positive,negation_missed,3
+false positive,borderline_guideline_gap,2

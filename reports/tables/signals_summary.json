@@ -1,0 +1,10 @@
+{
+  "unit": "distinct review texts",
+  "n_texts": 128478,
+  "min_drug_texts": 100,
+  "drugs_tested": 432,
+  "pairs_with_3_or_more_comentions": 8944,
+  "evans_signals": 3228,
+  "strict_signals_evans_and_ROR_lower_gt_1_and_BH_q_lt_0.05": 3110,
+  "drugs_with_at_least_one_strict_signal": 421
+}

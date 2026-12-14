@@ -1,0 +1,14 @@
+# Version ranges, not exact pins: Google Colab updates its pre-installed
+# packages often, and exact pins would force slow re-installs there.
+# Lower bounds = oldest versions whose APIs this project uses.
+pandas>=2.0,<4
+numpy>=1.24,<3
+scipy>=1.11          # stats.tukey_hsd, stats.alexandergovern
+scikit-learn>=1.3
+textblob>=0.17
+networkx>=3.0
+matplotlib>=3.7
+seaborn>=0.12
+pyarrow>=12          # Parquet files
+joblib>=1.3
+pytest>=7

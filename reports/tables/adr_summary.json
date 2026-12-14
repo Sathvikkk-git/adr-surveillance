@@ -1,0 +1,35 @@
+{
+  "lexicon_statuses_used": [
+    "APPROVED"
+  ],
+  "PREVIEW_ONLY_lexicon_not_reviewed": false,
+  "lexicon_rows": 327,
+  "canonical_adrs_in_lexicon": 77,
+  "negation_window_words": 5,
+  "mentions_total": 389677,
+  "mentions_one_row_per_text": 232021,
+  "share_mentions_negated_pct": 10.04,
+  "share_mentions_condition_overlap_pct": 18.29,
+  "share_mentions_counted_pct": 71.67,
+  "flagged_one_row_per_text": {
+    "reviews": 128478,
+    "flagged": 72124,
+    "share_flagged_pct": 56.14
+  },
+  "flagged_train_one_row_per_text_in_split": {
+    "reviews": 112329,
+    "flagged": 63234,
+    "share_flagged_pct": 56.29
+  },
+  "flagged_test_one_row_per_text_in_split": {
+    "reviews": 48280,
+    "flagged": 27274,
+    "share_flagged_pct": 56.49
+  },
+  "flagged_all_rows": {
+    "reviews": 215063,
+    "flagged": 121396,
+    "share_flagged_pct": 56.45
+  },
+  "canonical_adrs_with_zero_counted_reviews": []
+}

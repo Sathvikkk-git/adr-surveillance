@@ -1,0 +1,317 @@
+value,reason,suggested_value,reviews,split
+"Diabetes, Type 2",contains_digit,,2554,train
+"Diabetes, Type 1",contains_digit,,140,train
+Vitamin B12 Deficiency,contains_digit,,11,train
+B12 Nutritional Deficiency,contains_digit,,8,train
+Alpha-1 Proteinase Inhibitor Deficiency,contains_digit,,4,train
+0</span> users found this comment helpful.,html_fragment,Unknown,104,train
+2</span> users found this comment helpful.,html_fragment,Unknown,85,train
+3</span> users found this comment helpful.,html_fragment,Unknown,84,train
+1</span> users found this comment helpful.,html_fragment,Unknown,83,train
+4</span> users found this comment helpful.,html_fragment,Unknown,66,train
+6</span> users found this comment helpful.,html_fragment,Unknown,46,train
+5</span> users found this comment helpful.,html_fragment,Unknown,40,train
+7</span> users found this comment helpful.,html_fragment,Unknown,37,train
+8</span> users found this comment helpful.,html_fragment,Unknown,31,train
+9</span> users found this comment helpful.,html_fragment,Unknown,30,train
+10</span> users found this comment helpful.,html_fragment,Unknown,28,train
+13</span> users found this comment helpful.,html_fragment,Unknown,21,train
+12</span> users found this comment helpful.,html_fragment,Unknown,18,train
+15</span> users found this comment helpful.,html_fragment,Unknown,17,train
+16</span> users found this comment helpful.,html_fragment,Unknown,14,train
+17</span> users found this comment helpful.,html_fragment,Unknown,14,train
+14</span> users found this comment helpful.,html_fragment,Unknown,14,train
+20</span> users found this comment helpful.,html_fragment,Unknown,13,train
+18</span> users found this comment helpful.,html_fragment,Unknown,11,train
+19</span> users found this comment helpful.,html_fragment,Unknown,11,train
+11</span> users found this comment helpful.,html_fragment,Unknown,10,train
+23</span> users found this comment helpful.,html_fragment,Unknown,9,train
+21</span> users found this comment helpful.,html_fragment,Unknown,9,train
+25</span> users found this comment helpful.,html_fragment,Unknown,7,train
+36</span> users found this comment helpful.,html_fragment,Unknown,5,train
+33</span> users found this comment helpful.,html_fragment,Unknown,5,train
+29</span> users found this comment helpful.,html_fragment,Unknown,5,train
+27</span> users found this comment helpful.,html_fragment,Unknown,5,train
+41</span> users found this comment helpful.,html_fragment,Unknown,5,train
+43</span> users found this comment helpful.,html_fragment,Unknown,4,train
+24</span> users found this comment helpful.,html_fragment,Unknown,4,train
+32</span> users found this comment helpful.,html_fragment,Unknown,4,train
+44</span> users found this comment helpful.,html_fragment,Unknown,4,train
+39</span> users found this comment helpful.,html_fragment,Unknown,3,train
+28</span> users found this comment helpful.,html_fragment,Unknown,3,train
+31</span> users found this comment helpful.,html_fragment,Unknown,3,train
+42</span> users found this comment helpful.,html_fragment,Unknown,2,train
+85</span> users found this comment helpful.,html_fragment,Unknown,2,train
+46</span> users found this comment helpful.,html_fragment,Unknown,2,train
+75</span> users found this comment helpful.,html_fragment,Unknown,2,train
+142</span> users found this comment helpful.,html_fragment,Unknown,2,train
+35</span> users found this comment helpful.,html_fragment,Unknown,2,train
+55</span> users found this comment helpful.,html_fragment,Unknown,2,train
+22</span> users found this comment helpful.,html_fragment,Unknown,2,train
+74</span> users found this comment helpful.,html_fragment,Unknown,2,train
+45</span> users found this comment helpful.,html_fragment,Unknown,2,train
+99</span> users found this comment helpful.,html_fragment,Unknown,2,train
+51</span> users found this comment helpful.,html_fragment,Unknown,1,train
+62</span> users found this comment helpful.,html_fragment,Unknown,1,train
+64</span> users found this comment helpful.,html_fragment,Unknown,1,train
+54</span> users found this comment helpful.,html_fragment,Unknown,1,train
+110</span> users found this comment helpful.,html_fragment,Unknown,1,train
+79</span> users found this comment helpful.,html_fragment,Unknown,1,train
+61</span> users found this comment helpful.,html_fragment,Unknown,1,train
+95</span> users found this comment helpful.,html_fragment,Unknown,1,train
+92</span> users found this comment helpful.,html_fragment,Unknown,1,train
+98</span> users found this comment helpful.,html_fragment,Unknown,1,train
+30</span> users found this comment helpful.,html_fragment,Unknown,1,train
+63</span> users found this comment helpful.,html_fragment,Unknown,1,train
+94</span> users found this comment helpful.,html_fragment,Unknown,1,train
+48</span> users found this comment helpful.,html_fragment,Unknown,1,train
+84</span> users found this comment helpful.,html_fragment,Unknown,1,train
+34</span> users found this comment helpful.,html_fragment,Unknown,1,train
+77</span> users found this comment helpful.,html_fragment,Unknown,1,train
+72</span> users found this comment helpful.,html_fragment,Unknown,1,train
+40</span> users found this comment helpful.,html_fragment,Unknown,1,train
+121</span> users found this comment helpful.,html_fragment,Unknown,1,train
+47</span> users found this comment helpful.,html_fragment,Unknown,1,train
+76</span> users found this comment helpful.,html_fragment,Unknown,1,train
+146</span> users found this comment helpful.,html_fragment,Unknown,1,train
+123</span> users found this comment helpful.,html_fragment,Unknown,1,train
+26</span> users found this comment helpful.,html_fragment,Unknown,1,train
+145</span> users found this comment helpful.,html_fragment,Unknown,1,train
+Bipolar Disorde,lost_end_chars,Bipolar Disorder,4224,train
+Major Depressive Disorde,lost_end_chars,Major Depressive Disorder,1607,train
+Panic Disorde,lost_end_chars,Panic Disorder,1463,train
+Generalized Anxiety Disorde,lost_end_chars,Generalized Anxiety Disorder,1164,train
+Overactive Bladde,lost_end_chars,Overactive Bladder,683,train
+Obsessive Compulsive Disorde,lost_end_chars,Obsessive Compulsive Disorder,579,train
+Not Listed / Othe,lost_end_chars,Not Listed / Other,439,train
+Schizoaffective Disorde,lost_end_chars,Schizoaffective Disorder,396,train
+Social Anxiety Disorde,lost_end_chars,Social Anxiety Disorder,389,train
+Post Traumatic Stress Disorde,lost_end_chars,Post Traumatic Stress Disorder,314,train
+Premenstrual Dysphoric Disorde,lost_end_chars,Premenstrual Dysphoric Disorder,298,train
+Breast Cance,lost_end_chars,Breast Cancer,272,train
+Borderline Personality Disorde,lost_end_chars,Borderline Personality Disorder,151,train
+Prostate Cance,lost_end_chars,Prostate Cancer,123,train
+Vertig,lost_end_chars,Vertigo,101,train
+Non-Small Cell Lung Cance,lost_end_chars,Non-Small Cell Lung Cancer,94,train
+Benign Essential Trem,lost_end_chars,Benign Essential Tremor,89,train
+Stomach Ulce,lost_end_chars,Stomach Ulcer,72,train
+Binge Eating Disorde,lost_end_chars,Binge Eating Disorder,72,train
+Shift Work Sleep Disorde,lost_end_chars,Shift Work Sleep Disorder,60,train
+Periodic Limb Movement Disorde,lost_end_chars,Periodic Limb Movement Disorder,43,train
+Paranoid Disorde,lost_end_chars,Paranoid Disorder,38,train
+Colorectal Cance,lost_end_chars,Colorectal Cancer,37,train
+Temporomandibular Joint Disorde,lost_end_chars,Temporomandibular Joint Disorder,30,train
+Duodenal Ulce,lost_end_chars,Duodenal Ulcer,29,train
+Skin Cance,lost_end_chars,Skin Cancer,22,train
+Atrial Flutte,lost_end_chars,Atrial Flutter,21,train
+Ovarian Cance,lost_end_chars,Ovarian Cancer,17,train
+Seasonal Affective Disorde,lost_end_chars,Seasonal Affective Disorder,16,train
+Pancreatic Cance,lost_end_chars,Pancreatic Cancer,15,train
+zen Shoulde,lost_end_chars,Frozen Shoulder,14,train
+Pain/Feve,lost_end_chars,Pain/Fever,13,train
+Persistent Depressive Disorde,lost_end_chars,Persistent Depressive Disorder,12,train
+eve,lost_end_chars,,12,train
+Thyroid Cance,lost_end_chars,Thyroid Cancer,10,train
+Body Dysmorphic Disorde,lost_end_chars,Body Dysmorphic Disorder,9,train
+Gastrointestinal Stromal Tum,lost_end_chars,Gastrointestinal Stromal Tumor,8,train
+Brain Tum,lost_end_chars,Brain Tumor,8,train
+Bleeding Disorde,lost_end_chars,Bleeding Disorder,7,train
+Endometrial Cance,lost_end_chars,Endometrial Cancer,7,train
+Hypoactive Sexual Desire Disorde,lost_end_chars,Hypoactive Sexual Desire Disorder,7,train
+NSAID-Induced Gastric Ulce,lost_end_chars,NSAID-Induced Gastric Ulcer,7,train
+Head and Neck Cance,lost_end_chars,Head and Neck Cancer,7,train
+Carcinoid Tum,lost_end_chars,Carcinoid Tumor,6,train
+amilial Mediterranean Feve,lost_end_chars,,6,train
+Pe,lost_end_chars,Per,5,train
+Cyclothymic Disorde,lost_end_chars,Cyclothymic Disorder,5,train
+Cance,lost_end_chars,Cancer,5,train
+Auditory Processing Disorde,lost_end_chars,Auditory Processing Disorder,5,train
+Peptic Ulce,lost_end_chars,Peptic Ulcer,5,train
+Aphthous Ulce,lost_end_chars,Aphthous Ulcer,3,train
+Intermittent Explosive Disorde,lost_end_chars,Intermittent Explosive Disorder,2,train
+Salivary Gland Cance,lost_end_chars,Salivary Gland Cancer,2,train
+Tic Disorde,lost_end_chars,Tic Disorder,2,train
+Hepatic Tum,lost_end_chars,Hepatic Tumor,2,train
+Aggressive Behavi,lost_end_chars,Aggressive Behavior,2,train
+Testicular Cance,lost_end_chars,Testicular Cancer,2,train
+Typhoid Feve,lost_end_chars,Typhoid Fever,2,train
+unctional Gastric Disorde,lost_end_chars,Functional Gastric Disorder,1,train
+Q Feve,lost_end_chars,Q Fever,1,train
+m Pain Disorde,lost_end_chars,,1,train
+Stomach Cance,lost_end_chars,Stomach Cancer,1,train
+Dissociative Identity Disorde,lost_end_chars,Dissociative Identity Disorder,1,train
+Oppositional Defiant Disorde,lost_end_chars,Oppositional Defiant Disorder,1,train
+Parkinsonian Trem,lost_end_chars,Parkinsonian Tremor,1,train
+Gastric Cance,lost_end_chars,Gastric Cancer,1,train
+Somatoform Pain Disorde,lost_end_chars,Somatoform Pain Disorder,1,train
+Corneal Ulce,lost_end_chars,Corneal Ulcer,1,train
+ibromyalgia,lost_start_chars,Fibromyalgia,1791,train
+mance Anxiety,lost_start_chars,,187,train
+moterol),lost_start_chars,,79,train
+emale Infertility,lost_start_chars,Female Infertility,65,train
+atigue,lost_start_chars,Fatigue,53,train
+min),lost_start_chars,,45,train
+ge (amlodipine / valsartan),lost_start_chars,,33,train
+acial Wrinkles,lost_start_chars,Facial Wrinkles,32,train
+moterol / mometasone),lost_start_chars,,29,train
+min / sitagliptin),lost_start_chars,,26,train
+zen Shoulde,lost_start_chars,Frozen Shoulder,14,train
+mulation) (phenylephrine),lost_start_chars,Formulation) (phenylephrine),12,train
+eve,lost_start_chars,,12,train
+min / saxagliptin),lost_start_chars,,10,train
+lic Acid Deficiency,lost_start_chars,Folic Acid Deficiency,8,train
+von Willebrand's Disease,lost_start_chars,,7,train
+amilial Mediterranean Feve,lost_start_chars,,6,train
+min / pioglitazone),lost_start_chars,,5,train
+mis,lost_start_chars,,5,train
+cal Segmental Glomerulosclerosis,lost_start_chars,,4,train
+ge HCT (amlodipine / hydrochlorothiazide / valsartan),lost_start_chars,,4,train
+actor IX Deficiency,lost_start_chars,Factor IX Deficiency,3,train
+ailure to Thrive,lost_start_chars,Failure to Thrive,3,train
+amilial Cold Autoinflammatory Syndrome,lost_start_chars,,3,train
+tic (mycophenolic acid),lost_start_chars,,2,train
+min / rosiglitazone),lost_start_chars,,2,train
+t Care,lost_start_chars,,2,train
+t Pac with Cyclobenzaprine (cyclobenzaprine),lost_start_chars,,2,train
+unctional Gastric Disorde,lost_start_chars,Functional Gastric Disorder,1,train
+llicular Lymphoma,lost_start_chars,,1,train
+m Pain Disorde,lost_start_chars,,1,train
+me,lost_start_chars,,1,train
+ibrocystic Breast Disease,lost_start_chars,,1,train
+ungal Infection Prophylaxis,lost_start_chars,Fungal Infection Prophylaxis,1,train
+acial Lipoatrophy,lost_start_chars,Facial Lipoatrophy,1,train
+mist (,lost_start_chars,,1,train
+ungal Pneumonia,lost_start_chars,Fungal Pneumonia,1,train
+Otitis Externa,possible_variant,Otitis External,26,train
+Extrapyramidal Reaction,possible_variant,Extrapyramidal Reactions,25,train
+Dermatologic Lesion,possible_variant,Dermatologic Lesions,8,train
+"Diabetes, Type 2",contains_digit,,808,test
+"Diabetes, Type 1",contains_digit,,45,test
+Vitamin B12 Deficiency,contains_digit,,5,test
+Alpha-1 Proteinase Inhibitor Deficiency,contains_digit,,2,test
+B12 Nutritional Deficiency,contains_digit,,1,test
+1</span> users found this comment helpful.,html_fragment,Unknown,31,test
+0</span> users found this comment helpful.,html_fragment,Unknown,24,test
+4</span> users found this comment helpful.,html_fragment,Unknown,21,test
+2</span> users found this comment helpful.,html_fragment,Unknown,20,test
+5</span> users found this comment helpful.,html_fragment,Unknown,19,test
+6</span> users found this comment helpful.,html_fragment,Unknown,18,test
+3</span> users found this comment helpful.,html_fragment,Unknown,17,test
+7</span> users found this comment helpful.,html_fragment,Unknown,13,test
+10</span> users found this comment helpful.,html_fragment,Unknown,10,test
+12</span> users found this comment helpful.,html_fragment,Unknown,9,test
+9</span> users found this comment helpful.,html_fragment,Unknown,9,test
+8</span> users found this comment helpful.,html_fragment,Unknown,7,test
+39</span> users found this comment helpful.,html_fragment,Unknown,5,test
+18</span> users found this comment helpful.,html_fragment,Unknown,5,test
+17</span> users found this comment helpful.,html_fragment,Unknown,5,test
+15</span> users found this comment helpful.,html_fragment,Unknown,5,test
+13</span> users found this comment helpful.,html_fragment,Unknown,5,test
+14</span> users found this comment helpful.,html_fragment,Unknown,4,test
+11</span> users found this comment helpful.,html_fragment,Unknown,4,test
+21</span> users found this comment helpful.,html_fragment,Unknown,3,test
+23</span> users found this comment helpful.,html_fragment,Unknown,3,test
+33</span> users found this comment helpful.,html_fragment,Unknown,2,test
+51</span> users found this comment helpful.,html_fragment,Unknown,2,test
+27</span> users found this comment helpful.,html_fragment,Unknown,2,test
+16</span> users found this comment helpful.,html_fragment,Unknown,2,test
+25</span> users found this comment helpful.,html_fragment,Unknown,2,test
+55</span> users found this comment helpful.,html_fragment,Unknown,2,test
+28</span> users found this comment helpful.,html_fragment,Unknown,2,test
+22</span> users found this comment helpful.,html_fragment,Unknown,2,test
+34</span> users found this comment helpful.,html_fragment,Unknown,2,test
+20</span> users found this comment helpful.,html_fragment,Unknown,2,test
+32</span> users found this comment helpful.,html_fragment,Unknown,2,test
+105</span> users found this comment helpful.,html_fragment,Unknown,1,test
+35</span> users found this comment helpful.,html_fragment,Unknown,1,test
+38</span> users found this comment helpful.,html_fragment,Unknown,1,test
+135</span> users found this comment helpful.,html_fragment,Unknown,1,test
+29</span> users found this comment helpful.,html_fragment,Unknown,1,test
+37</span> users found this comment helpful.,html_fragment,Unknown,1,test
+41</span> users found this comment helpful.,html_fragment,Unknown,1,test
+31</span> users found this comment helpful.,html_fragment,Unknown,1,test
+24</span> users found this comment helpful.,html_fragment,Unknown,1,test
+83</span> users found this comment helpful.,html_fragment,Unknown,1,test
+70</span> users found this comment helpful.,html_fragment,Unknown,1,test
+100</span> users found this comment helpful.,html_fragment,Unknown,1,test
+Bipolar Disorde,lost_end_chars,Bipolar Disorder,1380,test
+Major Depressive Disorde,lost_end_chars,Major Depressive Disorder,524,test
+Panic Disorde,lost_end_chars,Panic Disorder,469,test
+Generalized Anxiety Disorde,lost_end_chars,Generalized Anxiety Disorder,378,test
+Overactive Bladde,lost_end_chars,Overactive Bladder,234,test
+Obsessive Compulsive Disorde,lost_end_chars,Obsessive Compulsive Disorder,173,test
+Not Listed / Othe,lost_end_chars,Not Listed / Other,153,test
+Social Anxiety Disorde,lost_end_chars,Social Anxiety Disorder,133,test
+Schizoaffective Disorde,lost_end_chars,Schizoaffective Disorder,127,test
+Post Traumatic Stress Disorde,lost_end_chars,Post Traumatic Stress Disorder,118,test
+Breast Cance,lost_end_chars,Breast Cancer,99,test
+Premenstrual Dysphoric Disorde,lost_end_chars,Premenstrual Dysphoric Disorder,98,test
+Borderline Personality Disorde,lost_end_chars,Borderline Personality Disorder,50,test
+Prostate Cance,lost_end_chars,Prostate Cancer,47,test
+Non-Small Cell Lung Cance,lost_end_chars,Non-Small Cell Lung Cancer,40,test
+Binge Eating Disorde,lost_end_chars,Binge Eating Disorder,29,test
+Benign Essential Trem,lost_end_chars,Benign Essential Tremor,28,test
+Shift Work Sleep Disorde,lost_end_chars,Shift Work Sleep Disorder,24,test
+Vertig,lost_end_chars,Vertigo,23,test
+Stomach Ulce,lost_end_chars,Stomach Ulcer,21,test
+Periodic Limb Movement Disorde,lost_end_chars,Periodic Limb Movement Disorder,17,test
+Temporomandibular Joint Disorde,lost_end_chars,Temporomandibular Joint Disorder,10,test
+Paranoid Disorde,lost_end_chars,Paranoid Disorder,10,test
+Atrial Flutte,lost_end_chars,Atrial Flutter,8,test
+zen Shoulde,lost_end_chars,Frozen Shoulder,7,test
+Duodenal Ulce,lost_end_chars,Duodenal Ulcer,7,test
+Peptic Ulce,lost_end_chars,Peptic Ulcer,5,test
+Skin Cance,lost_end_chars,Skin Cancer,4,test
+Pe,lost_end_chars,Per,4,test
+Auditory Processing Disorde,lost_end_chars,Auditory Processing Disorder,4,test
+Gastrointestinal Stromal Tum,lost_end_chars,Gastrointestinal Stromal Tumor,4,test
+eve,lost_end_chars,,4,test
+Thyroid Cance,lost_end_chars,Thyroid Cancer,4,test
+Endometrial Cance,lost_end_chars,Endometrial Cancer,3,test
+NSAID-Induced Gastric Ulce,lost_end_chars,NSAID-Induced Gastric Ulcer,3,test
+Seasonal Affective Disorde,lost_end_chars,Seasonal Affective Disorder,3,test
+Aphthous Ulce,lost_end_chars,Aphthous Ulcer,3,test
+Persistent Depressive Disorde,lost_end_chars,Persistent Depressive Disorder,3,test
+Cance,lost_end_chars,Cancer,2,test
+Bleeding Disorde,lost_end_chars,Bleeding Disorder,2,test
+Colorectal Cance,lost_end_chars,Colorectal Cancer,2,test
+m Pain Disorde,lost_end_chars,,2,test
+Ovarian Cance,lost_end_chars,Ovarian Cancer,1,test
+Head and Neck Cance,lost_end_chars,Head and Neck Cancer,1,test
+Pain/Feve,lost_end_chars,Pain/Fever,1,test
+Pancreatic Cance,lost_end_chars,Pancreatic Cancer,1,test
+Hypoactive Sexual Desire Disorde,lost_end_chars,Hypoactive Sexual Desire Disorder,1,test
+Body Dysmorphic Disorde,lost_end_chars,Body Dysmorphic Disorder,1,test
+Dissociative Identity Disorde,lost_end_chars,Dissociative Identity Disorder,1,test
+Stomach Cance,lost_end_chars,Stomach Cancer,1,test
+Rat-bite Feve,lost_end_chars,Rat-bite Fever,1,test
+Cyclothymic Disorde,lost_end_chars,Cyclothymic Disorder,1,test
+Oppositional Defiant Disorde,lost_end_chars,Oppositional Defiant Disorder,1,test
+ibromyalgia,lost_start_chars,Fibromyalgia,579,test
+mance Anxiety,lost_start_chars,,72,test
+moterol),lost_start_chars,,34,test
+emale Infertility,lost_start_chars,Female Infertility,22,test
+atigue,lost_start_chars,Fatigue,21,test
+min),lost_start_chars,,15,test
+acial Wrinkles,lost_start_chars,Facial Wrinkles,11,test
+min / sitagliptin),lost_start_chars,,8,test
+zen Shoulde,lost_start_chars,Frozen Shoulder,7,test
+moterol / mometasone),lost_start_chars,,7,test
+ge (amlodipine / valsartan),lost_start_chars,,6,test
+llicle Stimulation,lost_start_chars,,4,test
+min / saxagliptin),lost_start_chars,,4,test
+eve,lost_start_chars,,4,test
+mulation) (phenylephrine),lost_start_chars,Formulation) (phenylephrine),3,test
+lic Acid Deficiency,lost_start_chars,Folic Acid Deficiency,3,test
+von Willebrand's Disease,lost_start_chars,,3,test
+m Pain Disorde,lost_start_chars,,2,test
+ibrocystic Breast Disease,lost_start_chars,,1,test
+acial Lipoatrophy,lost_start_chars,Facial Lipoatrophy,1,test
+mist (,lost_start_chars,,1,test
+actor IX Deficiency,lost_start_chars,Factor IX Deficiency,1,test
+cal Segmental Glomerulosclerosis,lost_start_chars,,1,test
+me,lost_start_chars,,1,test
+amilial Cold Autoinflammatory Syndrome,lost_start_chars,,1,test
+tic (mycophenolic acid),lost_start_chars,,1,test
+Extrapyramidal Reaction,possible_variant,Extrapyramidal Reactions,10,test
+Dermatologic Lesion,possible_variant,Dermatologic Lesions,6,test

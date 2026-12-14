@@ -1,0 +1,21 @@
+condition,reviews,split,rank
+Birth Control,28788,train,1
+Depression,9069,train,2
+Pain,6145,train,3
+Anxiety,5904,train,4
+Acne,5588,train,5
+Bipolar Disorde,4224,train,6
+Insomnia,3673,train,7
+Weight Loss,3609,train,8
+Obesity,3568,train,9
+ADHD,3383,train,10
+Birth Control,9648,test,1
+Depression,3095,test,2
+Pain,2100,test,3
+Anxiety,1908,test,4
+Acne,1847,test,5
+Bipolar Disorde,1380,test,6
+Weight Loss,1248,test,7
+Insomnia,1231,test,8
+Obesity,1189,test,9
+ADHD,1126,test,10

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADR Drug Explorer</title>
+<style>
+:root{--bg:#fcfcfb;--card:#fff;--ink:#0b0b0b;--ink2:#55534f;--line:#e7e6e2;--blue:#2a78d6;--orange:#eb6834;--warn:#fff4e5;--ok:#1f8a4c;--bar:#c9d9f0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--card:#1d1d1b;--ink:#f1f0ec;--ink2:#b3b1aa;--line:#33322f;--warn:#2b2316;--bar:#27415f;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.6rem;margin:0 0 4px}h2{font-size:1.2rem;margin:34px 0 10px}.sub{color:var(--ink2);margin:0 0 14px}
+.notice{background:var(--warn);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.92rem;margin:12px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+label{display:block;font-weight:600;margin-bottom:6px}
+input,select,textarea,button{font:inherit;color:var(--ink)}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+textarea{min-height:110px;resize:vertical}
+button{padding:9px 16px;border:1px solid var(--blue);background:var(--blue);color:#fff;border-radius:8px;cursor:pointer}
+button.ghost{background:transparent;color:var(--blue)}button:disabled{opacity:.5;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}.row>*{flex:1 1 180px;min-width:0}.row>button{flex:0 0 auto}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}
+.tile .v{font-size:1.6rem;font-weight:700;color:var(--blue)}.tile .l{color:var(--ink2);font-size:.88rem}
+.bars{display:flex;align-items:flex-end;gap:6px;height:110px}.bar{flex:1;background:var(--bar);border-radius:4px 4px 0 0;position:relative;min-height:2px}
+.bar span{position:absolute;top:-18px;left:0;right:0;text-align:center;font-size:.72rem;color:var(--ink2)}
+.axis{display:flex;gap:6px;color:var(--ink2);font-size:.78rem}.axis div{flex:1;text-align:center}
+table{width:100%;border-collapse:collapse;font-size:.9rem}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--ink2);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}.tw{overflow-x:auto}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.78rem;border:1px solid var(--line);margin:2px 4px 2px 0}
+.pill.on{background:var(--blue);color:#fff;border-color:var(--blue)}.pill.warn{border-color:var(--orange);color:var(--orange)}
+.link{color:var(--blue);cursor:pointer;background:none;border:0;padding:0;text-align:left}
+.rev{border-top:1px solid var(--line);padding:12px 0}.rev:first-child{border-top:0}.meta{color:var(--ink2);font-size:.82rem;margin-bottom:4px}
+.txt{white-space:pre-wrap;word-wrap:break-word}.snip{color:var(--ink2);font-size:.85rem;margin:2px 0 0 0}
+.err{color:var(--orange)}.muted{color:var(--ink2)}.pager{display:flex;gap:10px;align-items:center;margin-top:10px}
+small{color:var(--ink2)}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.steps button{background:transparent;color:var(--ink);border:1px solid var(--line);padding:7px 12px}
+.steps button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.hl{border-radius:4px;padding:0 3px}.hl.yes{background:#f9c9b4;color:#3a1a0b}.hl.neg{background:#d9d8d3;color:#3b3a37;text-decoration:line-through}.hl.ill{background:#cfe0f6;color:#12304f}
+.gauge{height:14px;border-radius:99px;background:linear-gradient(90deg,#e8a290,#e7e6e2 50%,#9cc3ee);position:relative;margin:10px 0}.gauge i{position:absolute;top:-4px;width:4px;height:22px;background:var(--ink);border-radius:2px}
+.fun{display:flex;align-items:center;gap:10px;margin:6px 0}.fun .lab{flex:0 0 230px;font-size:.88rem}.fun .b{height:20px;background:var(--bar);border-radius:4px;min-width:2px}.fun .b.hi{background:var(--orange)}.fun .v{font-variant-numeric:tabular-nums;font-size:.88rem}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;white-space:pre-wrap;word-wrap:break-word}
+@media (max-width:600px){.fun .lab{flex-basis:130px}}
+</style></head><body><div class="wrap">
+<h1>ADR Drug Explorer</h1>
+<p class="sub">Pick a medicine to see its patient reviews and what the screening pipeline finds. Runs only on this computer.</p>
+<div class="notice"><b>Screening output only.</b> A flagged side effect is a hint for a human reader, not a diagnosis, a safety conclusion, or proof that the drug caused anything. Flags come from a word list that scored F1 0.77 on 300 labelled reviews (AI-drafted labels).</div>
+
+<div class="card"><label for="drug">Medicine <small id="count"></small></label>
+<input id="drug" list="druglist" placeholder="Start typing a drug name, for example Sertraline" autocomplete="off">
+<datalist id="druglist"></datalist><div id="drugerr" class="err"></div></div>
+
+<div id="out" hidden>
+ <h2 id="title"></h2>
+ <div class="card" id="walk"><b>How the pipeline processes this drug</b> <small>follow one real review through each stage, then the whole drug</small>
+  <div class="steps" id="steps"></div><div id="stepbody"></div>
+  <div class="pager"><button class="ghost" id="wprev">Back</button><button class="ghost" id="wnext">Next step</button><button class="ghost" id="wother">Show another review</button></div></div>
+ <h2>Result for the whole drug</h2>
+ <div class="tiles" id="tiles"></div>
+ <div class="row" style="align-items:stretch">
+  <div class="card" style="flex:2 1 320px"><b>Ratings</b><div class="bars" id="bars" style="margin-top:22px"></div><div class="axis" id="axis"></div></div>
+  <div class="card" style="flex:1 1 220px"><b>Used for</b><div id="conds" style="margin-top:6px"></div></div>
+ </div>
+ <h2>Potential side effects mentioned</h2>
+ <div class="card"><div class="tw"><table><thead><tr><th>Side effect</th><th class="n">Reviews</th><th class="n">% of this drug</th><th class="n">% of other drugs</th><th class="n">ROR (lower 95%)</th><th></th></tr></thead><tbody id="adrs"></tbody></table></div>
+ <small>ROR = reporting odds ratio against all other drugs. A high ROR is a pattern to look at, not a proof. Click a side effect to read the reviews that mention it. "May be the illness itself" marks a side effect that matches a condition this drug is used for: read the example sentences before treating it as a reaction.</small></div>
+ <h2>Reviews</h2>
+ <div class="card"><div class="row"><div><label for="flt">Show</label><select id="flt"><option value="">All reviews</option><option value="1">Flagged only</option><option value="0">Not flagged</option></select></div>
+ <div><label for="q">Contains the text</label><input id="q" placeholder="word or phrase"></div><button id="go">Apply</button></div>
+ <div id="chips" style="margin-top:8px"></div><div id="revs"></div>
+ <div class="pager"><button class="ghost" id="prev">Previous</button><span id="pg" class="muted"></span><button class="ghost" id="next">Next</button></div></div>
+</div>
+
+<h2>Analyze a review</h2>
+<div class="card"><label for="atext">Paste any review</label><textarea id="atext" placeholder="Paste a patient review here"></textarea>
+<div class="row" style="margin-top:8px"><div><label for="adrug">Drug (optional)</label><input id="adrug"></div><div><label for="acond">Condition (optional)</label><input id="acond"></div><button id="ago">Analyze</button></div>
+<div id="aout" style="margin-top:12px"></div></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const S={drug:'',adr:'',page:1,names:new Set()};
+async function api(path,opt){const r=await fetch(path,opt);const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);return j}
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function clear(n){while(n.firstChild)n.removeChild(n.firstChild)}
+function fmt(x,d){return x==null?'-':Number(x).toFixed(d)}
+
+async function init(){
+  try{const ds=await api('/api/drugs');const dl=$('druglist');
+    ds.forEach(d=>{S.names.add(d.name);const o=document.createElement('option');o.value=d.name;o.label=d.n+' reviews';dl.appendChild(o)});
+    $('count').textContent='('+ds.length.toLocaleString()+' drugs, most reviewed first)';
+  }catch(e){$('drugerr').textContent='Could not load the drug list: '+e.message}
+}
+$('drug').addEventListener('change',()=>{const v=$('drug').value.trim();if(S.names.has(v)){$('drugerr').textContent='';load(v)}else if(v){$('drugerr').textContent='Pick a name from the list.'}});
+
+async function load(name){
+  S.drug=name;S.adr='';S.page=1;$('adrug').value=name;
+  W.step=0;W.i=0;
+  try{const p=await api('/api/profile?drug='+encodeURIComponent(name));render(p);loadWalk();await reviews()}
+  catch(e){$('drugerr').textContent=e.message}
+}
+function render(p){
+  $('out').hidden=false;$('title').textContent=p.drug;
+  const t=$('tiles');clear(t);
+  [[p.n_reviews.toLocaleString(),'reviews'],[fmt(p.mean_rating,2)+' / 10','average rating'],[fmt(p.mean_polarity,2),'average sentiment (-1 to +1)'],[p.pct_flagged+'%','reviews with a potential side-effect flag ('+p.n_flagged.toLocaleString()+')']]
+  .forEach(([v,l])=>{const c=el('div','card tile');c.appendChild(el('div','v',v));c.appendChild(el('div','l',l));t.appendChild(c)});
+  const bars=$('bars'),axis=$('axis');clear(bars);clear(axis);
+  const mx=Math.max(1,...Object.values(p.rating_counts));
+  for(let r=1;r<=10;r++){const n=p.rating_counts[r]||0;const b=el('div','bar');b.style.height=(n/mx*100)+'%';b.appendChild(el('span',null,n));b.title=r+' stars: '+n;bars.appendChild(b);axis.appendChild(el('div',null,r))}
+  const cd=$('conds');clear(cd);p.conditions.forEach(c=>cd.appendChild(el('div',null,c.condition+' ('+c.n+')')));
+  const tb=$('adrs');clear(tb);
+  if(!p.top_adrs.length){const tr=el('tr');const td=el('td','muted','No side effect flagged in these reviews.');td.colSpan=6;tr.appendChild(td);tb.appendChild(tr)}
+  p.top_adrs.forEach(a=>{
+    const tr=el('tr');const c1=el('td');const b=el('button','link',a.adr);b.onclick=()=>{S.adr=a.adr;S.page=1;reviews()};c1.appendChild(b);c1.appendChild(el('div','muted',a.body_system));
+    a.snippets.forEach(s=>c1.appendChild(el('div','snip','"'+s.sentence+'"')));tr.appendChild(c1);
+    tr.appendChild(el('td','n',a.n_reviews));tr.appendChild(el('td','n',a.pct_of_drug+'%'));tr.appendChild(el('td','n',a.pct_other_drugs==null?'-':a.pct_other_drugs+'%'));
+    tr.appendChild(el('td','n',a.ROR==null?'-':a.ROR+' ('+a.ROR_ci_low+')'));
+    const c6=el('td');if(a.strict_signal)c6.appendChild(el('span','pill warn','strict signal'));
+    const al=a.adr.toLowerCase(),fw=al.split(' ')[0];if(p.conditions.some(c=>{const cl=c.condition.toLowerCase();return cl.includes(al)||(fw.length>=5&&cl.includes(fw))}))c6.appendChild(el('span','pill','may be the illness itself'));
+    tr.appendChild(c6);tb.appendChild(tr)});
+}
+
+/* ---- walkthrough ---- */
+const STEPS=['1  Raw review','2  Cleaning','3  Sentiment','4  Side-effect words','5  Classifier','6  Result'];
+const W={data:null,step:0,i:0};
+async function loadWalk(){try{W.data=await api('/api/walkthrough?drug='+encodeURIComponent(S.drug)+'&i='+W.i);drawWalk()}catch(e){$('stepbody').textContent=e.message}}
+function drawSteps(){const b=$('steps');clear(b);STEPS.forEach((t,k)=>{const x=el('button',k===W.step?'on':'',t);x.onclick=()=>{W.step=k;drawWalk()};b.appendChild(x)});$('wprev').disabled=W.step===0;$('wnext').disabled=W.step===STEPS.length-1}
+function note(t){return el('p','muted',t)}
+function highlight(box,text,mentions){
+  const forms=[...new Set(mentions.map(m=>m.surface_form))].sort((a,b)=>b.length-a.length);
+  if(!forms.length){box.textContent=text;return}
+  const esc=forms.map(f=>f.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));const re=new RegExp('\\b('+esc.join('|')+')\\b','gi');
+  const pool={};mentions.forEach(m=>{(pool[m.surface_form.toLowerCase()]=pool[m.surface_form.toLowerCase()]||[]).push(m)});
+  let last=0,m;while((m=re.exec(text))!==null){box.appendChild(document.createTextNode(text.slice(last,m.index)));
+    const q=pool[m[0].toLowerCase()]||[];const men=q.length>1?q.shift():q[0];const st=!men?'yes':men.negated?'neg':men.matches_condition?'ill':'yes';
+    const sp=el('span','hl '+st,m[0]);sp.title=st==='yes'?'counted as a potential side effect':st==='neg'?'negated ("no", "not"...): not counted':'the illness itself: not counted';box.appendChild(sp);last=m.index+m[0].length}
+  box.appendChild(document.createTextNode(text.slice(last)))}
+function funRow(parent,label,v,max,hi){const r=el('div','fun');r.appendChild(el('div','lab',label));const b=el('div','b'+(hi?' hi':''));b.style.width=Math.max(0.5,v/max*100)*0.5+'%';r.appendChild(b);r.appendChild(el('div','v',v.toLocaleString()));parent.appendChild(r)}
+function drawWalk(){
+  drawSteps();const d=W.data,body=$('stepbody');clear(body);if(!d||!d.example){body.textContent='No example available.';return}
+  const e=d.example,an=d.analysis;
+  const head=el('p','muted','Example review #'+e.uniqueID+'  |  '+e.date+'  |  '+e.condition+'  |  rating '+fmt(e.rating,0)+'/10  |  '+(W.i%e.n_examples+1)+' of '+e.n_examples+' examples');body.appendChild(head);
+  if(W.step===0){body.appendChild(note('This is the text exactly as a patient wrote it on Drugs.com (symbols and spelling included).'));body.appendChild(el('div','box',e.raw))}
+  else if(W.step===1){body.appendChild(note('Cleaning makes the text consistent: quotes and symbols are normalised and text is lowercased. A second, stricter version (stop words and punctuation removed) is what the TF-IDF features see.'));
+    body.appendChild(el('b',null,'Normalised text'));body.appendChild(el('div','box',e.light));body.appendChild(el('p'));body.appendChild(el('b',null,'Text the classifier sees'));body.appendChild(el('div','box',e.clean))}
+  else if(W.step===2){if(!an){body.appendChild(el('p','err','Models not loaded: '+d.analysis_error));return}
+    body.appendChild(note('TextBlob scores the tone of the text from -1 (negative) to +1 (positive). It is a blunt tool: a positive review can still describe a side effect.'));
+    const g=el('div','gauge');const mk=el('i');mk.style.left=((an.polarity+1)/2*100)+'%';g.appendChild(mk);body.appendChild(g);
+    body.appendChild(el('p',null,'Polarity '+fmt(an.polarity,2)+' = '+an.sentiment+'. The patient rated it '+fmt(e.rating,0)+'/10.'))}
+  else if(W.step===3){if(!an){body.appendChild(el('p','err','Models not loaded: '+d.analysis_error));return}
+    body.appendChild(note('The word list looks for side-effect wording. Orange = counted. Grey and struck through = negated ("no nausea"). Blue = the illness this drug treats, so not a side effect.'));
+    const b=el('div','box');highlight(b,an.review_light,an.mentions);body.appendChild(b);
+    if(an.mentions.length){const tw=el('div','tw');const tb=el('table');const h=el('tr');['Matched wording','Side effect','Decision'].forEach(x=>h.appendChild(el('th',null,x)));tb.appendChild(h);
+      an.mentions.forEach(m=>{const tr=el('tr');tr.appendChild(el('td',null,m.surface_form));tr.appendChild(el('td',null,m.canonical_adr));tr.appendChild(el('td',null,m.negated?'not counted (negated)':m.matches_condition?'not counted (the illness itself)':'counted'));tb.appendChild(tr)});tw.appendChild(tb);body.appendChild(tw)}
+    else body.appendChild(el('p',null,'No side-effect wording found in this review.'));
+    body.appendChild(el('p','muted','Known limit: the negation rule looks about five words ahead, so a "no" can wrongly cancel a term later in a comma list.'));
+    body.appendChild(el('p',null,'Rule result: '+(an.potential_adr_rule?'potential ADR flag'+(an.adr_list.length?' ('+an.adr_list.join(', ')+')':''):'no flag')))}
+  else if(W.step===4){if(!an){body.appendChild(el('p','err','Models not loaded: '+d.analysis_error));return}
+    body.appendChild(note('A logistic regression, trained only on training reviews, gives its own probability that the review has a flag. It learned the word list, so it mostly agrees with it (F1 0.74 against the labelled reviews, no better than the word list).'));
+    const p=an.model_probability_potential_adr;if(p!=null){const g=el('div','gauge');g.style.background='linear-gradient(90deg,#e7e6e2,#eb6834)';const mk=el('i');mk.style.left=(p*100)+'%';g.appendChild(mk);body.appendChild(g);body.appendChild(el('p',null,'Probability of a flag: '+fmt(p,2)))}
+    if(an.top_terms&&an.top_terms.length)body.appendChild(el('p','muted','Words that moved it most: '+an.top_terms.map(t=>t[0]+' ('+(t[1]>0?'+':'')+fmt(t[1],2)+')').join(', ')))}
+  else{const f=d.funnel,pr=d.profile;
+    body.appendChild(note('Now the same steps for all '+f.reviews.toLocaleString()+' reviews of '+d.drug+'. Each bar is the number of reviews that survive that stage.'));
+    const c=el('div');const mx=f.reviews;
+    funRow(c,'All reviews',f.reviews,mx,false);funRow(c,'Word list found a match',f.with_word_list_match,mx,false);
+    funRow(c,'...only negated ("no nausea")',f.dropped_negated,mx,false);funRow(c,'...only the illness itself',f.dropped_illness,mx,false);
+    funRow(c,'Potential-ADR flag',f.flagged,mx,true);body.appendChild(c);
+    const top=pr.top_adrs.slice(0,3).map(a=>a.adr+' ('+a.n_reviews+')').join(', ');
+    const res=el('div','box');res.textContent='Result: '+f.flagged.toLocaleString()+' of '+f.reviews.toLocaleString()+' reviews of '+d.drug+' ('+pr.pct_flagged+'%) carry a potential side-effect flag. Most mentioned: '+(top||'none')+'. Average rating '+fmt(pr.mean_rating,2)+'/10, average sentiment '+fmt(pr.mean_polarity,2)+'. These are screening hints for a human reader, not safety conclusions; the word list was checked at F1 0.77 on 300 labelled reviews and 0.88 on an outside set (CADEC).';body.appendChild(res)}
+}
+$('wprev').onclick=()=>{W.step=Math.max(0,W.step-1);drawWalk()};$('wnext').onclick=()=>{W.step=Math.min(STEPS.length-1,W.step+1);drawWalk()};$('wother').onclick=()=>{W.i++;loadWalk()};
+
+async function reviews(){
+  const u='/api/reviews?drug='+encodeURIComponent(S.drug)+'&adr='+encodeURIComponent(S.adr)+'&flagged='+$('flt').value+'&q='+encodeURIComponent($('q').value)+'&page='+S.page;
+  const r=await api(u);const box=$('revs');clear(box);
+  const ch=$('chips');clear(ch);if(S.adr){const c=el('span','pill on','side effect: '+S.adr+'  x');c.style.cursor='pointer';c.onclick=()=>{S.adr='';S.page=1;reviews()};ch.appendChild(c)}
+  if(!r.rows.length)box.appendChild(el('p','muted','No reviews match.'));
+  r.rows.forEach(v=>{const d=el('div','rev');
+    d.appendChild(el('div','meta',[v.date,v.condition,'rating '+fmt(v.rating,0)+'/10','sentiment '+fmt(v.polarity,2)].join('  |  ')));
+    const t=el('div','txt',v.text);d.appendChild(t);
+    const pl=el('div');if(v.flagged){v.adr_list.forEach(a=>pl.appendChild(el('span','pill warn',a)))}else{pl.appendChild(el('span','pill','no flag'))}d.appendChild(pl);box.appendChild(d)});
+  const pages=Math.max(1,Math.ceil(r.total/r.per_page));$('pg').textContent='page '+r.page+' of '+pages+' ('+r.total.toLocaleString()+' reviews)';
+  $('prev').disabled=r.page<=1;$('next').disabled=r.page>=pages;
+}
+$('go').onclick=()=>{S.page=1;reviews()};$('q').addEventListener('keydown',e=>{if(e.key==='Enter'){S.page=1;reviews()}});
+$('prev').onclick=()=>{S.page--;reviews()};$('next').onclick=()=>{S.page++;reviews()};
+
+$('ago').onclick=async()=>{
+  const out=$('aout');clear(out);const text=$('atext').value;
+  $('ago').disabled=true;out.appendChild(el('span','muted','Analyzing...'));
+  try{const r=await api('/api/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,drug:$('adrug').value,condition:$('acond').value})});
+    clear(out);if(r.error){out.appendChild(el('p','err',r.error));return}
+    out.appendChild(el('p',null,'Potential ADR flag (word list): '+(r.potential_adr_rule?'YES':'no')+(r.adr_list.length?'  -  '+r.adr_list.join(', '):'')));
+    out.appendChild(el('p',null,'Sentiment: '+r.sentiment+' ('+fmt(r.polarity,2)+')'));
+    if(r.model_probability_potential_adr!=null)out.appendChild(el('p',null,'Classifier probability of a flag: '+fmt(r.model_probability_potential_adr,2)));
+    if(r.mentions.length){const tw=el('div','tw');const tb=el('table');const h=el('tr');['Matched wording','Side effect','Counted?','Sentence'].forEach(x=>h.appendChild(el('th',null,x)));tb.appendChild(h);
+      r.mentions.forEach(m=>{const tr=el('tr');tr.appendChild(el('td',null,m.surface_form));tr.appendChild(el('td',null,m.canonical_adr));
+        tr.appendChild(el('td',null,m.negated?'no (negated)':m.matches_condition?'no (the illness itself)':'yes'));tr.appendChild(el('td','muted',m.sentence||''));tb.appendChild(tr)});tw.appendChild(tb);out.appendChild(tw)}
+    if(r.top_terms&&r.top_terms.length)out.appendChild(el('p','muted','Words that moved the classifier most: '+r.top_terms.map(t=>t[0]+' ('+fmt(t[1],2)+')').join(', ')));
+    out.appendChild(el('p','muted',r.disclaimer));
+  }catch(e){clear(out);out.appendChild(el('p','err',e.message))}finally{$('ago').disabled=false}
+};
+init();
+</script></body></html>

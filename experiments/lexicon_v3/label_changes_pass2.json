@@ -1,0 +1,16 @@
+[
+  {
+    "idx": 152,
+    "uniqueID": 166302,
+    "pass1": 1,
+    "pass2": 0,
+    "why": "pass2: heavy flow after emergency contraception is not framed as unwanted"
+  },
+  {
+    "idx": 44,
+    "uniqueID": 50108,
+    "pass1": 0,
+    "pass2": 1,
+    "why": "pass2: patient says the drug made the restless legs worse; same convention as gold (worsening attributed to the drug counts)"
+  }
+]

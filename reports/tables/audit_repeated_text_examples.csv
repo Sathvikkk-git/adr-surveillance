@@ -1,0 +1,21 @@
+uniqueID,drugName,condition,rating,date,usefulCount,review,split
+155963,Cialis,Benign Prostatic Hyperplasia,2.0,"November 28, 2015",43,"""2nd day on 5mg started to work with rock hard erections however experianced hea",train
+228936,Tadalafil,Benign Prostatic Hyperplasia,2.0,"November 28, 2015",43,"""2nd day on 5mg started to work with rock hard erections however experianced hea",train
+104902,Ethinyl estradiol / levonorgestrel,Birth Control,5.0,"December 14, 2009",17,"""I used to take another oral contraceptive, which had 21 pill cycle, and was ver",train
+92703,Lybrel,Birth Control,5.0,"December 14, 2009",17,"""I used to take another oral contraceptive, which had 21 pill cycle, and was ver",train
+25168,Diovan,Left Ventricular Dysfunction,9.0,"May 20, 2012",27,"""It has no side effect, I take it in combination of Bystolic 5 Mg and Fish Oil""",train
+206461,Valsartan,Left Ventricular Dysfunction,9.0,"May 20, 2012",27,"""It has no side effect, I take it in combination of Bystolic 5 Mg and Fish Oil""",train
+95260,Guanfacine,ADHD,8.0,"April 27, 2010",192,"""My son is halfway through his fourth week of Intuniv. We became concerned when ",train
+135718,Intuniv,ADHD,8.0,"April 27, 2010",192,"""My son is halfway through his fourth week of Intuniv. We became concerned when ",train
+35696,Buprenorphine / naloxone,Opiate Dependence,9.0,"November 27, 2016",37,"""Suboxone has completely turned my life around.  I feel healthier, I&#039;m exce",train
+145929,Suboxone,Opiate Dependence,9.0,"November 27, 2016",37,"""Suboxone has completely turned my life around.  I feel healthier, I&#039;m exce",train
+151674,Chantix,Smoking Cessation,10.0,14-Feb-15,26,"""I smoked for 50+ years.  Took it for one week and that was it.  I didn&#039;t t",test
+200163,Varenicline,Smoking Cessation,10.0,14-Feb-15,26,"""I smoked for 50+ years.  Took it for one week and that was it.  I didn&#039;t t",test
+15189,Ethinyl estradiol / norethindrone,Acne,3.0,22-Jun-17,1,"""So I was on Ginanvi for about 3 months before I switched over to this pill due ",test
+33173,Microgestin Fe 1 / 20,Acne,3.0,22-Jun-17,1,"""So I was on Ginanvi for about 3 months before I switched over to this pill due ",test
+173295,Clonazepam,Bipolar Disorde,6.0,14-Jul-09,24,"""This medication helped me  sleep, but eventually it became ineffective as a sle",test
+30401,Klonopin,Bipolar Disorde,6.0,14-Jul-09,24,"""This medication helped me  sleep, but eventually it became ineffective as a sle",test
+173391,Clonazepam,Panic Disorde,10.0,19-Apr-08,47,"""klonopin has definitely given me my life back!""",test
+195808,Klonopin Wafer,Panic Disorde,10.0,19-Apr-08,47,"""klonopin has definitely given me my life back!""",test
+156919,Movantik,"Constipation, Drug Induced",1.0,26-Aug-16,24,"""my advice on movantik is understand that movantik is an opioid blocker in the s",test
+54235,Naloxegol,"Constipation, Drug Induced",1.0,26-Aug-16,24,"""my advice on movantik is understand that movantik is an opioid blocker in the s",test

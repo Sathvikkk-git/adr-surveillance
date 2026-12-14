@@ -1,0 +1,328 @@
+surface_form,canonical_adr,body_system,status,n_mentions,share_negated,share_condition_overlap
+acne,acne,Skin,APPROVED,12701,0.135,0.513
+pimples,acne,Skin,APPROVED,1265,0.126,0.681
+breakouts,acne,Skin,APPROVED,1121,0.173,0.516
+breakout,acne,Skin,APPROVED,540,0.167,0.611
+zits,acne,Skin,APPROVED,202,0.119,0.619
+allergic reaction,allergic reaction,General,APPROVED,511,0.088,0.068
+allergic reactions,allergic reaction,General,APPROVED,77,0.065,0.117
+anxiety,anxiety,Psychiatric,APPROVED,20240,0.068,0.515
+anxious,anxiety,Psychiatric,APPROVED,2283,0.099,0.338
+bloating,bloating,Gastrointestinal,APPROVED,1519,0.143,0.0
+bloated,bloating,Gastrointestinal,APPROVED,1096,0.079,0.0
+blood clots,blood clots,Cardiovascular,APPROVED,292,0.065,0.041
+blood clot,blood clots,Cardiovascular,APPROVED,115,0.017,0.113
+dvt,blood clots,Cardiovascular,APPROVED,69,0.029,0.58
+thrombosis,blood clots,Cardiovascular,APPROVED,20,0.05,0.25
+blurred vision,blurred vision,Eye,APPROVED,454,0.037,0.009
+blurry vision,blurred vision,Eye,APPROVED,186,0.043,0.005
+double vision,blurred vision,Eye,APPROVED,72,0.014,0.0
+vision problems,blurred vision,Eye,APPROVED,51,0.078,0.0
+breakthrough bleeding,breakthrough bleeding,Reproductive and hormonal,APPROVED,553,0.172,0.054
+breast tenderness,breast tenderness,Reproductive and hormonal,APPROVED,460,0.087,0.0
+tender breasts,breast tenderness,Reproductive and hormonal,APPROVED,155,0.058,0.0
+sore breasts,breast tenderness,Reproductive and hormonal,APPROVED,148,0.061,0.0
+breast pain,breast tenderness,Reproductive and hormonal,APPROVED,80,0.138,0.0
+breast soreness,breast tenderness,Reproductive and hormonal,APPROVED,31,0.097,0.0
+bruising,bruising,Skin,APPROVED,278,0.108,0.0
+bruise,bruising,Skin,APPROVED,196,0.117,0.0
+bruises,bruising,Skin,APPROVED,59,0.0,0.0
+bruised easily,bruising,Skin,APPROVED,0,,
+chest pain,chest pain,Cardiovascular,APPROVED,419,0.057,0.072
+chest tightness,chest pain,Cardiovascular,APPROVED,59,0.034,0.017
+confusion,confusion,Nervous system,APPROVED,361,0.047,0.0
+disoriented,confusion,Nervous system,APPROVED,119,0.042,0.0
+constipation,constipation,Gastrointestinal,APPROVED,2580,0.048,0.313
+constipated,constipation,Gastrointestinal,APPROVED,678,0.083,0.501
+cramps,cramps,Reproductive and hormonal,APPROVED,8042,0.157,0.019
+cramping,cramps,Reproductive and hormonal,APPROVED,4299,0.15,0.009
+cramp,cramps,Reproductive and hormonal,APPROVED,669,0.109,0.013
+depression,depression,Psychiatric,APPROVED,12948,0.066,0.414
+depressed,depression,Psychiatric,APPROVED,4098,0.116,0.232
+diarrhea,diarrhea,Gastrointestinal,APPROVED,3676,0.079,0.033
+diarrhoea,diarrhea,Gastrointestinal,APPROVED,161,0.093,0.025
+loose stools,diarrhea,Gastrointestinal,APPROVED,126,0.071,0.008
+loose stool,diarrhea,Gastrointestinal,APPROVED,66,0.03,0.03
+runny stools,diarrhea,Gastrointestinal,APPROVED,2,0.5,0.0
+dizziness,dizziness,Nervous system,APPROVED,2605,0.062,0.01
+dizzy,dizziness,Nervous system,APPROVED,2576,0.052,0.012
+vertigo,dizziness,Nervous system,APPROVED,494,0.034,0.213
+light headed,dizziness,Nervous system,APPROVED,342,0.032,0.006
+lightheaded,dizziness,Nervous system,APPROVED,334,0.039,0.006
+lightheadedness,dizziness,Nervous system,APPROVED,115,0.07,0.017
+light-headed,dizziness,Nervous system,APPROVED,74,0.014,0.0
+sleepy,drowsiness,Nervous system,APPROVED,1775,0.145,0.017
+drowsy,drowsiness,Nervous system,APPROVED,1141,0.156,0.001
+drowsiness,drowsiness,Nervous system,APPROVED,959,0.15,0.001
+zombie,drowsiness,Nervous system,APPROVED,877,0.117,0.008
+groggy,drowsiness,Nervous system,APPROVED,734,0.223,0.003
+sleepiness,drowsiness,Nervous system,APPROVED,518,0.116,0.081
+sedation,drowsiness,Nervous system,APPROVED,204,0.176,0.005
+sedated,drowsiness,Nervous system,APPROVED,163,0.153,0.0
+dry eyes,dry eyes,Eye,APPROVED,191,0.052,0.105
+dry eye,dry eyes,Eye,APPROVED,84,0.036,0.321
+dry mouth,dry mouth,Gastrointestinal,APPROVED,2582,0.044,0.004
+cotton mouth,dry mouth,Gastrointestinal,APPROVED,74,0.054,0.0
+cottonmouth,dry mouth,Gastrointestinal,APPROVED,3,0.0,0.0
+dry skin,dry skin,Skin,APPROVED,366,0.049,0.038
+passed out,fainting,Nervous system,APPROVED,241,0.012,0.0
+fainting,fainting,Nervous system,APPROVED,127,0.102,0.0
+fainted,fainting,Nervous system,APPROVED,117,0.068,0.0
+blacked out,fainting,Nervous system,APPROVED,44,0.0,0.0
+fatigue,fatigue,General,APPROVED,2624,0.061,0.038
+tiredness,fatigue,General,APPROVED,886,0.055,0.01
+exhausted,fatigue,General,APPROVED,754,0.069,0.023
+very tired,fatigue,General,APPROVED,547,0.02,0.005
+so tired,fatigue,General,APPROVED,486,0.053,0.021
+fatigued,fatigue,General,APPROVED,455,0.077,0.02
+no energy,fatigue,General,APPROVED,442,0.057,0.007
+lethargic,fatigue,General,APPROVED,439,0.059,0.009
+feel tired,fatigue,General,APPROVED,301,0.15,0.013
+tired all the time,fatigue,General,APPROVED,264,0.087,0.0
+exhaustion,fatigue,General,APPROVED,240,0.058,0.017
+lethargy,fatigue,General,APPROVED,224,0.054,0.0
+always tired,fatigue,General,APPROVED,204,0.039,0.005
+felt tired,fatigue,General,APPROVED,122,0.049,0.0
+lack of energy,fatigue,General,APPROVED,117,0.043,0.009
+low energy,fatigue,General,APPROVED,109,0.028,0.028
+chills,fever or chills,General,APPROVED,734,0.056,0.065
+flu like symptoms,fever or chills,General,APPROVED,170,0.047,0.006
+flu-like symptoms,fever or chills,General,APPROVED,65,0.092,0.015
+gassy,flatulence,Gastrointestinal,APPROVED,113,0.035,0.0
+flatulence,flatulence,Gastrointestinal,APPROVED,56,0.036,0.0
+a lot of gas,flatulence,Gastrointestinal,APPROVED,20,0.0,0.0
+excessive gas,flatulence,Gastrointestinal,APPROVED,7,0.0,0.0
+frequent urination,frequent urination,Metabolic,APPROVED,138,0.014,0.101
+urinary frequency,frequent urination,Metabolic,APPROVED,9,0.444,0.333
+excessive urination,frequent urination,Metabolic,APPROVED,9,0.333,0.0
+peeing a lot,frequent urination,Metabolic,APPROVED,7,0.143,0.0
+urinating more,frequent urination,Metabolic,APPROVED,5,0.4,0.0
+urinating frequently,frequent urination,Metabolic,APPROVED,3,0.0,0.333
+urinate more often,frequent urination,Metabolic,APPROVED,3,0.0,0.0
+hair loss,hair loss,Skin,APPROVED,855,0.113,0.064
+hair thinning,hair loss,Skin,APPROVED,64,0.109,0.0
+losing my hair,hair loss,Skin,APPROVED,46,0.043,0.087
+thinning hair,hair loss,Skin,APPROVED,43,0.116,0.0
+losing hair,hair loss,Skin,APPROVED,34,0.059,0.176
+hair falling out,hair loss,Skin,APPROVED,32,0.125,0.062
+balding,hair loss,Skin,APPROVED,12,0.083,0.583
+hallucinations,hallucinations,Psychiatric,APPROVED,466,0.071,0.116
+hallucinating,hallucinations,Psychiatric,APPROVED,77,0.026,0.026
+headaches,headache,Nervous system,APPROVED,7432,0.099,0.163
+headache,headache,Nervous system,APPROVED,4651,0.076,0.181
+head aches,headache,Nervous system,APPROVED,151,0.046,0.073
+head ache,headache,Nervous system,APPROVED,66,0.076,0.091
+heartburn,heartburn,Gastrointestinal,APPROVED,760,0.107,0.197
+acid reflux,heartburn,Gastrointestinal,APPROVED,345,0.067,0.31
+indigestion,heartburn,Gastrointestinal,APPROVED,196,0.036,0.102
+heavy bleeding,heavy bleeding,Reproductive and hormonal,APPROVED,665,0.077,0.272
+heavy periods,heavy bleeding,Reproductive and hormonal,APPROVED,607,0.061,0.178
+heavy period,heavy bleeding,Reproductive and hormonal,APPROVED,211,0.1,0.109
+bleeding heavily,heavy bleeding,Reproductive and hormonal,APPROVED,71,0.0,0.31
+high blood pressure,high blood pressure,Cardiovascular,APPROVED,772,0.06,0.359
+hypertension,high blood pressure,Cardiovascular,APPROVED,255,0.035,0.467
+increased blood pressure,high blood pressure,Cardiovascular,APPROVED,19,0.105,0.053
+raised blood pressure,high blood pressure,Cardiovascular,APPROVED,6,0.0,0.0
+hives,hives,Skin,APPROVED,855,0.057,0.347
+hot flashes,hot flashes,Reproductive and hormonal,APPROVED,1313,0.079,0.388
+flushing,hot flashes,Reproductive and hormonal,APPROVED,250,0.052,0.0
+hot flushes,hot flashes,Reproductive and hormonal,APPROVED,135,0.044,0.459
+hot flash,hot flashes,Reproductive and hormonal,APPROVED,73,0.164,0.534
+increased appetite,increased appetite,Gastrointestinal,APPROVED,200,0.09,0.0
+hungry all the time,increased appetite,Gastrointestinal,APPROVED,147,0.122,0.0
+always hungry,increased appetite,Gastrointestinal,APPROVED,112,0.054,0.0
+increase in appetite,increased appetite,Gastrointestinal,APPROVED,102,0.137,0.0
+constantly hungry,increased appetite,Gastrointestinal,APPROVED,53,0.038,0.0
+ravenous,increased appetite,Gastrointestinal,APPROVED,31,0.161,0.0
+thirsty all the time,increased thirst,Metabolic,APPROVED,30,0.0,0.0
+increased thirst,increased thirst,Metabolic,APPROVED,18,0.056,0.222
+excessive thirst,increased thirst,Metabolic,APPROVED,10,0.0,0.3
+injection site reactions,injection site reaction,General,APPROVED,11,0.091,0.0
+injection site reaction,injection site reaction,General,APPROVED,9,0.111,0.0
+injection site pain,injection site reaction,General,APPROVED,5,0.0,0.0
+site reaction,injection site reaction,General,APPROVED,3,0.0,0.0
+insomnia,insomnia,Nervous system,APPROVED,3980,0.044,0.306
+could not sleep,insomnia,Nervous system,APPROVED,745,0.024,0.086
+cannot sleep,insomnia,Nervous system,APPROVED,566,0.035,0.12
+trouble sleeping,insomnia,Nervous system,APPROVED,475,0.101,0.109
+sleeplessness,insomnia,Nervous system,APPROVED,204,0.029,0.083
+sleepless,insomnia,Nervous system,APPROVED,200,0.07,0.175
+unable to sleep,insomnia,Nervous system,APPROVED,156,0.019,0.077
+trouble falling asleep,insomnia,Nervous system,APPROVED,99,0.162,0.354
+difficulty sleeping,insomnia,Nervous system,APPROVED,84,0.0,0.06
+trouble staying asleep,insomnia,Nervous system,APPROVED,29,0.0,0.414
+no period,irregular periods,Reproductive and hormonal,APPROVED,619,0.076,0.018
+irregular periods,irregular periods,Reproductive and hormonal,APPROVED,347,0.02,0.043
+irregular period,irregular periods,Reproductive and hormonal,APPROVED,52,0.019,0.019
+periods stopped,irregular periods,Reproductive and hormonal,APPROVED,44,0.045,0.023
+missed my period,irregular periods,Reproductive and hormonal,APPROVED,33,0.03,0.0
+stopped having periods,irregular periods,Reproductive and hormonal,APPROVED,22,0.045,0.0
+missed period,irregular periods,Reproductive and hormonal,APPROVED,17,0.118,0.059
+missed periods,irregular periods,Reproductive and hormonal,APPROVED,16,0.125,0.0
+amenorrhea,irregular periods,Reproductive and hormonal,APPROVED,13,0.0,0.231
+irritable,irritability,Psychiatric,APPROVED,1386,0.061,0.111
+irritability,irritability,Psychiatric,APPROVED,645,0.059,0.0
+itching,itching,Skin,APPROVED,2998,0.109,0.015
+itchy,itching,Skin,APPROVED,1265,0.059,0.006
+itch,itching,Skin,APPROVED,1006,0.121,0.017
+joint pain,joint pain,Musculoskeletal,APPROVED,776,0.059,0.093
+joint pains,joint pain,Musculoskeletal,APPROVED,69,0.058,0.072
+aching joints,joint pain,Musculoskeletal,APPROVED,12,0.083,0.083
+achy joints,joint pain,Musculoskeletal,APPROVED,6,0.0,0.167
+loss of appetite,loss of appetite,Gastrointestinal,APPROVED,701,0.041,0.001
+no appetite,loss of appetite,Gastrointestinal,APPROVED,577,0.026,0.012
+lack of appetite,loss of appetite,Gastrointestinal,APPROVED,145,0.021,0.0
+lost my appetite,loss of appetite,Gastrointestinal,APPROVED,133,0.038,0.008
+decreased appetite,loss of appetite,Gastrointestinal,APPROVED,125,0.04,0.0
+appetite loss,loss of appetite,Gastrointestinal,APPROVED,36,0.056,0.0
+reduced appetite,loss of appetite,Gastrointestinal,APPROVED,21,0.048,0.0
+low blood pressure,low blood pressure,Cardiovascular,APPROVED,89,0.0,0.112
+hypotension,low blood pressure,Cardiovascular,APPROVED,49,0.082,0.204
+no sex drive,low libido,Psychiatric,APPROVED,625,0.046,0.002
+low sex drive,low libido,Psychiatric,APPROVED,204,0.069,0.0
+decreased sex drive,low libido,Psychiatric,APPROVED,130,0.1,0.0
+low libido,low libido,Psychiatric,APPROVED,112,0.054,0.0
+loss of sex drive,low libido,Psychiatric,APPROVED,99,0.232,0.0
+lost my sex drive,low libido,Psychiatric,APPROVED,92,0.12,0.0
+loss of libido,low libido,Psychiatric,APPROVED,71,0.099,0.0
+decreased libido,low libido,Psychiatric,APPROVED,64,0.062,0.016
+lower sex drive,low libido,Psychiatric,APPROVED,60,0.05,0.0
+foggy,memory or concentration problems,Nervous system,APPROVED,424,0.108,0.021
+brain fog,memory or concentration problems,Nervous system,APPROVED,346,0.092,0.0
+memory loss,memory or concentration problems,Nervous system,APPROVED,326,0.04,0.0
+forgetful,memory or concentration problems,Nervous system,APPROVED,180,0.056,0.078
+memory problems,memory or concentration problems,Nervous system,APPROVED,101,0.079,0.01
+forgetfulness,memory or concentration problems,Nervous system,APPROVED,85,0.059,0.035
+cannot concentrate,memory or concentration problems,Nervous system,APPROVED,46,0.043,0.043
+difficulty concentrating,memory or concentration problems,Nervous system,APPROVED,32,0.062,0.031
+trouble concentrating,memory or concentration problems,Nervous system,APPROVED,30,0.033,0.167
+migraines,migraine,Nervous system,APPROVED,4820,0.07,0.536
+migraine,migraine,Nervous system,APPROVED,3085,0.094,0.625
+mood swings,mood swings,Psychiatric,APPROVED,5450,0.197,0.041
+moody,mood swings,Psychiatric,APPROVED,1730,0.102,0.018
+moodiness,mood swings,Psychiatric,APPROVED,464,0.205,0.028
+mood changes,mood swings,Psychiatric,APPROVED,238,0.345,0.025
+mood swing,mood swings,Psychiatric,APPROVED,88,0.17,0.08
+muscle pain,muscle pain,Musculoskeletal,APPROVED,447,0.069,0.204
+body aches,muscle pain,Musculoskeletal,APPROVED,340,0.044,0.021
+muscle aches,muscle pain,Musculoskeletal,APPROVED,197,0.051,0.025
+sore muscles,muscle pain,Musculoskeletal,APPROVED,24,0.042,0.0
+myalgia,muscle pain,Musculoskeletal,APPROVED,14,0.0,0.071
+muscle aching,muscle pain,Musculoskeletal,APPROVED,5,0.0,0.0
+muscle spasms,muscle twitching,Nervous system,APPROVED,456,0.053,0.535
+twitching,muscle twitching,Nervous system,APPROVED,229,0.066,0.044
+muscle twitches,muscle twitching,Nervous system,APPROVED,25,0.08,0.04
+nausea,nausea,Gastrointestinal,APPROVED,9610,0.105,0.068
+nauseous,nausea,Gastrointestinal,APPROVED,2909,0.052,0.03
+nauseated,nausea,Gastrointestinal,APPROVED,738,0.065,0.062
+sick to my stomach,nausea,Gastrointestinal,APPROVED,321,0.037,0.019
+queasy,nausea,Gastrointestinal,APPROVED,97,0.01,0.0
+nauseating,nausea,Gastrointestinal,APPROVED,36,0.028,0.0
+sick to the stomach,nausea,Gastrointestinal,APPROVED,10,0.1,0.1
+night sweats,night sweats,Reproductive and hormonal,APPROVED,568,0.07,0.12
+tingling,numbness or tingling,Nervous system,APPROVED,946,0.041,0.025
+numb,numbness or tingling,Nervous system,APPROVED,749,0.087,0.015
+numbness,numbness or tingling,Nervous system,APPROVED,531,0.034,0.058
+pins and needles,numbness or tingling,Nervous system,APPROVED,87,0.034,0.092
+heart palpitations,palpitations,Cardiovascular,APPROVED,340,0.071,0.006
+palpitations,palpitations,Cardiovascular,APPROVED,247,0.093,0.032
+racing heart,palpitations,Cardiovascular,APPROVED,141,0.099,0.014
+heart racing,palpitations,Cardiovascular,APPROVED,123,0.114,0.008
+heart pounding,palpitations,Cardiovascular,APPROVED,60,0.167,0.017
+rapid heartbeat,palpitations,Cardiovascular,APPROVED,58,0.052,0.017
+fast heartbeat,palpitations,Cardiovascular,APPROVED,22,0.0,0.0
+panic attacks,panic attacks,Psychiatric,APPROVED,3086,0.087,0.207
+panic attack,panic attacks,Psychiatric,APPROVED,956,0.161,0.19
+constant bleeding,prolonged bleeding,Reproductive and hormonal,APPROVED,166,0.06,0.199
+bleeding non stop,prolonged bleeding,Reproductive and hormonal,APPROVED,32,0.0,0.406
+bleeding all the time,prolonged bleeding,Reproductive and hormonal,APPROVED,32,0.219,0.188
+continuous bleeding,prolonged bleeding,Reproductive and hormonal,APPROVED,23,0.0,0.261
+bleeding nonstop,prolonged bleeding,Reproductive and hormonal,APPROVED,20,0.0,0.25
+bleeding for months,prolonged bleeding,Reproductive and hormonal,APPROVED,15,0.067,0.2
+bleeding for weeks,prolonged bleeding,Reproductive and hormonal,APPROVED,8,0.125,0.25
+rash,rash,Skin,APPROVED,1414,0.051,0.057
+rashes,rash,Skin,APPROVED,237,0.046,0.11
+restless,restlessness,Nervous system,APPROVED,1009,0.05,0.279
+restlessness,restlessness,Nervous system,APPROVED,302,0.05,0.036
+seizures,seizure,Nervous system,APPROVED,966,0.142,0.732
+seizure,seizure,Nervous system,APPROVED,634,0.112,0.628
+sexual side effects,sexual dysfunction,Reproductive and hormonal,APPROVED,373,0.298,0.024
+erectile dysfunction,sexual dysfunction,Reproductive and hormonal,APPROVED,209,0.134,0.464
+anorgasmia,sexual dysfunction,Reproductive and hormonal,APPROVED,22,0.091,0.091
+cannot orgasm,sexual dysfunction,Reproductive and hormonal,APPROVED,10,0.0,0.0
+delayed orgasm,sexual dysfunction,Reproductive and hormonal,APPROVED,9,0.111,0.0
+unable to orgasm,sexual dysfunction,Reproductive and hormonal,APPROVED,9,0.111,0.0
+shortness of breath,shortness of breath,Respiratory,APPROVED,407,0.047,0.061
+short of breath,shortness of breath,Respiratory,APPROVED,111,0.081,0.081
+difficulty breathing,shortness of breath,Respiratory,APPROVED,85,0.012,0.047
+trouble breathing,shortness of breath,Respiratory,APPROVED,82,0.024,0.012
+spotting,spotting,Reproductive and hormonal,APPROVED,5015,0.173,0.0
+stomach pain,stomach pain,Gastrointestinal,APPROVED,759,0.055,0.005
+abdominal pain,stomach pain,Gastrointestinal,APPROVED,533,0.056,0.0
+stomach cramps,stomach pain,Gastrointestinal,APPROVED,517,0.058,0.002
+upset stomach,stomach pain,Gastrointestinal,APPROVED,465,0.105,0.0
+stomach pains,stomach pain,Gastrointestinal,APPROVED,419,0.064,0.002
+stomach ache,stomach pain,Gastrointestinal,APPROVED,156,0.077,0.0
+abdominal cramps,stomach pain,Gastrointestinal,APPROVED,100,0.05,0.0
+stomachache,stomach pain,Gastrointestinal,APPROVED,25,0.0,0.0
+tummy ache,stomach pain,Gastrointestinal,APPROVED,22,0.045,0.0
+belly pain,stomach pain,Gastrointestinal,APPROVED,12,0.167,0.0
+suicidal,suicidal thoughts,Psychiatric,APPROVED,867,0.105,0.409
+suicidal thoughts,suicidal thoughts,Psychiatric,APPROVED,633,0.109,0.409
+sun sensitivity,sun sensitivity,Skin,APPROVED,14,0.0,0.0
+sensitive to the sun,sun sensitivity,Skin,APPROVED,13,0.0,0.0
+photosensitivity,sun sensitivity,Skin,APPROVED,9,0.111,0.0
+sun burn easily,sun sensitivity,Skin,APPROVED,0,,
+burn easily in the sun,sun sensitivity,Skin,APPROVED,0,,
+sweating,sweating,Skin,APPROVED,1369,0.084,0.24
+sweats,sweating,Skin,APPROVED,520,0.071,0.017
+sweaty,sweating,Skin,APPROVED,232,0.043,0.254
+excessive sweating,sweating,Skin,APPROVED,136,0.059,0.368
+swelling,swelling,Cardiovascular,APPROVED,1627,0.068,0.023
+water retention,swelling,Cardiovascular,APPROVED,161,0.075,0.012
+edema,swelling,Cardiovascular,APPROVED,158,0.051,0.272
+swollen ankles,swelling,Cardiovascular,APPROVED,30,0.067,0.033
+metallic taste,taste changes,Gastrointestinal,APPROVED,331,0.063,0.0
+bitter taste,taste changes,Gastrointestinal,APPROVED,84,0.048,0.0
+bad taste in my mouth,taste changes,Gastrointestinal,APPROVED,65,0.092,0.0
+teeth grinding,teeth grinding,General,APPROVED,33,0.0,0.0
+grinding my teeth,teeth grinding,General,APPROVED,24,0.042,0.0
+clenching my jaw,teeth grinding,General,APPROVED,16,0.062,0.0
+tinnitus,tinnitus,Nervous system,APPROVED,182,0.038,0.269
+ringing in my ears,tinnitus,Nervous system,APPROVED,87,0.034,0.011
+ringing in the ears,tinnitus,Nervous system,APPROVED,53,0.038,0.0
+ringing in my ear,tinnitus,Nervous system,APPROVED,9,0.0,0.111
+jittery,tremor,Nervous system,APPROVED,481,0.125,0.002
+tremors,tremor,Nervous system,APPROVED,464,0.052,0.218
+shaky,tremor,Nervous system,APPROVED,303,0.096,0.01
+tremor,tremor,Nervous system,APPROVED,180,0.078,0.344
+jitters,tremor,Nervous system,APPROVED,173,0.272,0.0
+shakiness,tremor,Nervous system,APPROVED,82,0.037,0.012
+vaginal dryness,vaginal dryness,Reproductive and hormonal,APPROVED,180,0.083,0.056
+nightmares,vivid dreams,Nervous system,APPROVED,976,0.129,0.031
+vivid dreams,vivid dreams,Nervous system,APPROVED,473,0.044,0.0
+weird dreams,vivid dreams,Nervous system,APPROVED,165,0.085,0.0
+bad dreams,vivid dreams,Nervous system,APPROVED,112,0.259,0.0
+strange dreams,vivid dreams,Nervous system,APPROVED,89,0.034,0.0
+vomiting,vomiting,Gastrointestinal,APPROVED,2253,0.102,0.158
+vomit,vomiting,Gastrointestinal,APPROVED,534,0.142,0.082
+throw up,vomiting,Gastrointestinal,APPROVED,497,0.125,0.054
+throwing up,vomiting,Gastrointestinal,APPROVED,476,0.113,0.08
+threw up,vomiting,Gastrointestinal,APPROVED,335,0.051,0.018
+vomited,vomiting,Gastrointestinal,APPROVED,297,0.098,0.064
+vomits,vomiting,Gastrointestinal,APPROVED,5,0.2,0.0
+weakness,weakness,Musculoskeletal,APPROVED,466,0.028,0.0
+muscle weakness,weakness,Musculoskeletal,APPROVED,105,0.019,0.0
+weight gain,weight gain,Metabolic,APPROVED,6114,0.354,0.011
+gained weight,weight gain,Metabolic,APPROVED,976,0.251,0.042
+gaining weight,weight gain,Metabolic,APPROVED,442,0.088,0.054
+gained a lot of weight,weight gain,Metabolic,APPROVED,170,0.024,0.076
+put on weight,weight gain,Metabolic,APPROVED,78,0.103,0.026
+put on pounds,weight gain,Metabolic,APPROVED,2,0.5,0.0
+gained <num> pounds,weight gain,Metabolic,APPROVED,0,,
+gained <num> lbs,weight gain,Metabolic,APPROVED,0,,
+gained <num> kg,weight gain,Metabolic,APPROVED,0,,
+withdrawal symptoms,withdrawal symptoms,General,APPROVED,614,0.208,0.215
+yeast infection,yeast infection,Reproductive and hormonal,APPROVED,1456,0.079,0.695
+yeast infections,yeast infection,Reproductive and hormonal,APPROVED,482,0.071,0.398
+thrush,yeast infection,Reproductive and hormonal,APPROVED,142,0.077,0.141

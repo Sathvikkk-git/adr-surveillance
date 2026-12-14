@@ -1,0 +1,8 @@
+{
+  "v3_lexicon_sha256": "240bb11f4d70278a74c9b422e8cf7f79cf33d919267352a77bdce3196e3d973b",
+  "blind_sample_sha256": "062e540046ff48d5848d73ca4a5907bcff68d00a604e0ac5cfd7b19c8927ebe9",
+  "seed": 2026,
+  "pool_after_excluding_gold": 15848,
+  "labels_sha256": "165cb2b3bd01907151fbb798a8535414d1af01d7edf6d620554b58e32a2beac0",
+  "labels_frozen_before_any_extractor_run_on_new_sample": true
+}

@@ -1,0 +1,33 @@
+# Negation triggers and scope terminators for ADR extraction (Phase 7, decision D10).
+# Text is matched AFTER contraction expansion ("don't" -> "do not"), so the apostrophe forms are not needed.
+# Format: one phrase per line; '#' starts a comment; sections are [triggers] and [terminators].
+
+[triggers]
+no
+not
+never
+without
+none
+nothing
+neither
+nor
+free of
+no more
+did not
+does not
+do not
+have not
+has not
+was not
+were not
+is not
+denies
+absence of
+
+[terminators]
+# A negation does not reach past these words (or past the end of the sentence).
+but
+however
+although
+except
+though

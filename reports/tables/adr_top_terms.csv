@@ -1,0 +1,78 @@
+canonical_adr,body_system,n_reviews,per_100_reviews
+nausea,Gastrointestinal,10258,7.98
+depression,Psychiatric,8271,6.44
+headache,Nervous system,8254,6.42
+anxiety,Psychiatric,8253,6.42
+cramps,Reproductive and hormonal,8181,6.37
+fatigue,General,6793,5.29
+weight gain,Metabolic,5832,4.54
+mood swings,Psychiatric,5794,4.51
+dizziness,Nervous system,5232,4.07
+drowsiness,Nervous system,4789,3.73
+acne,Skin,4560,3.55
+insomnia,Nervous system,4431,3.45
+itching,Skin,3589,2.79
+spotting,Reproductive and hormonal,3437,2.68
+vomiting,Gastrointestinal,3126,2.43
+diarrhea,Gastrointestinal,3104,2.42
+stomach pain,Gastrointestinal,2601,2.02
+panic attacks,Psychiatric,2436,1.9
+migraine,Nervous system,2410,1.88
+dry mouth,Gastrointestinal,2400,1.87
+bloating,Gastrointestinal,2145,1.67
+constipation,Gastrointestinal,1861,1.45
+numbness or tingling,Nervous system,1787,1.39
+irritability,Psychiatric,1687,1.31
+loss of appetite,Gastrointestinal,1626,1.27
+sweating,Skin,1572,1.22
+swelling,Cardiovascular,1518,1.18
+vivid dreams,Nervous system,1416,1.1
+memory or concentration problems,Nervous system,1322,1.03
+low libido,Psychiatric,1310,1.02
+tremor,Nervous system,1225,0.95
+rash,Skin,1187,0.92
+heavy bleeding,Reproductive and hormonal,1047,0.81
+irregular periods,Reproductive and hormonal,1015,0.79
+hot flashes,Reproductive and hormonal,972,0.76
+restlessness,Nervous system,897,0.7
+palpitations,Cardiovascular,822,0.64
+muscle pain,Musculoskeletal,819,0.64
+fever or chills,General,810,0.63
+heartburn,Gastrointestinal,802,0.62
+hair loss,Skin,791,0.62
+breast tenderness,Reproductive and hormonal,779,0.61
+suicidal thoughts,Psychiatric,764,0.59
+blurred vision,Eye,700,0.54
+joint pain,Musculoskeletal,689,0.54
+yeast infection,Reproductive and hormonal,674,0.52
+shortness of breath,Respiratory,591,0.46
+high blood pressure,Cardiovascular,579,0.45
+increased appetite,Gastrointestinal,570,0.44
+weakness,Musculoskeletal,532,0.41
+fainting,Nervous system,478,0.37
+allergic reaction,General,476,0.37
+confusion,Nervous system,450,0.35
+bruising,Skin,444,0.35
+taste changes,Gastrointestinal,427,0.33
+night sweats,Reproductive and hormonal,425,0.33
+hives,Skin,422,0.33
+hallucinations,Psychiatric,417,0.32
+chest pain,Cardiovascular,401,0.31
+breakthrough bleeding,Reproductive and hormonal,399,0.31
+muscle twitching,Nervous system,394,0.31
+withdrawal symptoms,General,368,0.29
+sexual dysfunction,Reproductive and hormonal,367,0.29
+seizure,Nervous system,360,0.28
+blood clots,Cardiovascular,345,0.27
+dry skin,Skin,315,0.25
+tinnitus,Nervous system,235,0.18
+prolonged bleeding,Reproductive and hormonal,211,0.16
+dry eyes,Eye,195,0.15
+flatulence,Gastrointestinal,182,0.14
+vaginal dryness,Reproductive and hormonal,150,0.12
+frequent urination,Metabolic,139,0.11
+low blood pressure,Cardiovascular,114,0.09
+teeth grinding,General,69,0.05
+increased thirst,Metabolic,50,0.04
+sun sensitivity,Skin,35,0.03
+injection site reaction,General,26,0.02

@@ -1,0 +1,373 @@
+surface_form,canonical_adr,body_system,condition_terms,status,notes
+nausea,nausea,Gastrointestinal,nausea,APPROVED,
+nauseous,nausea,Gastrointestinal,nausea,APPROVED,
+nauseated,nausea,Gastrointestinal,nausea,APPROVED,
+nauseating,nausea,Gastrointestinal,nausea,APPROVED,
+queasy,nausea,Gastrointestinal,nausea,APPROVED,
+sick to my stomach,nausea,Gastrointestinal,nausea,APPROVED,
+sick to the stomach,nausea,Gastrointestinal,nausea,APPROVED,
+vomit,vomiting,Gastrointestinal,vomiting,APPROVED,
+vomits,vomiting,Gastrointestinal,vomiting,APPROVED,
+vomited,vomiting,Gastrointestinal,vomiting,APPROVED,
+vomiting,vomiting,Gastrointestinal,vomiting,APPROVED,
+threw up,vomiting,Gastrointestinal,vomiting,APPROVED,
+throwing up,vomiting,Gastrointestinal,vomiting,APPROVED,
+throw up,vomiting,Gastrointestinal,vomiting,APPROVED,
+diarrhea,diarrhea,Gastrointestinal,diarrhea;diarrhoea,APPROVED,
+diarrhoea,diarrhea,Gastrointestinal,diarrhea;diarrhoea,APPROVED,
+loose stools,diarrhea,Gastrointestinal,diarrhea;diarrhoea,APPROVED,
+loose stool,diarrhea,Gastrointestinal,diarrhea;diarrhoea,APPROVED,
+runny stools,diarrhea,Gastrointestinal,diarrhea;diarrhoea,APPROVED,
+constipation,constipation,Gastrointestinal,constipation,APPROVED,
+constipated,constipation,Gastrointestinal,constipation,APPROVED,
+stomach pain,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+stomach pains,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+stomach ache,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+stomachache,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+stomach cramps,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+abdominal pain,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+abdominal cramps,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+belly pain,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+tummy ache,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+upset stomach,stomach pain,Gastrointestinal,stomach;abdominal;abdomen,APPROVED,
+heartburn,heartburn,Gastrointestinal,reflux;gerd;heartburn;indigestion;dyspepsia,APPROVED,
+acid reflux,heartburn,Gastrointestinal,reflux;gerd;heartburn;indigestion;dyspepsia,APPROVED,
+indigestion,heartburn,Gastrointestinal,reflux;gerd;heartburn;indigestion;dyspepsia,APPROVED,
+bloating,bloating,Gastrointestinal,bloating,APPROVED,
+bloated,bloating,Gastrointestinal,bloating,APPROVED,
+flatulence,flatulence,Gastrointestinal,flatulence,APPROVED,
+gassy,flatulence,Gastrointestinal,flatulence,APPROVED,
+excessive gas,flatulence,Gastrointestinal,flatulence,APPROVED,
+a lot of gas,flatulence,Gastrointestinal,flatulence,APPROVED,
+loss of appetite,loss of appetite,Gastrointestinal,appetite;anorexia,APPROVED,For weight-loss drugs this is the intended effect.
+lost my appetite,loss of appetite,Gastrointestinal,appetite;anorexia,APPROVED,For weight-loss drugs this is the intended effect.
+no appetite,loss of appetite,Gastrointestinal,appetite;anorexia,APPROVED,For weight-loss drugs this is the intended effect.
+decreased appetite,loss of appetite,Gastrointestinal,appetite;anorexia,APPROVED,For weight-loss drugs this is the intended effect.
+lack of appetite,loss of appetite,Gastrointestinal,appetite;anorexia,APPROVED,For weight-loss drugs this is the intended effect.
+appetite loss,loss of appetite,Gastrointestinal,appetite;anorexia,APPROVED,For weight-loss drugs this is the intended effect.
+reduced appetite,loss of appetite,Gastrointestinal,appetite;anorexia,APPROVED,For weight-loss drugs this is the intended effect.
+increased appetite,increased appetite,Gastrointestinal,appetite;binge,APPROVED,
+increase in appetite,increased appetite,Gastrointestinal,appetite;binge,APPROVED,
+hungry all the time,increased appetite,Gastrointestinal,appetite;binge,APPROVED,
+constantly hungry,increased appetite,Gastrointestinal,appetite;binge,APPROVED,
+always hungry,increased appetite,Gastrointestinal,appetite;binge,APPROVED,
+ravenous,increased appetite,Gastrointestinal,appetite;binge,APPROVED,
+dry mouth,dry mouth,Gastrointestinal,dry mouth;xerostomia,APPROVED,
+cotton mouth,dry mouth,Gastrointestinal,dry mouth;xerostomia,APPROVED,
+cottonmouth,dry mouth,Gastrointestinal,dry mouth;xerostomia,APPROVED,
+metallic taste,taste changes,Gastrointestinal,taste,APPROVED,
+bad taste in my mouth,taste changes,Gastrointestinal,taste,APPROVED,
+bitter taste,taste changes,Gastrointestinal,taste,APPROVED,
+taste in my mouth,taste changes,Gastrointestinal,taste,REJECTED,"REJECTED: too broad; metallic, bitter and bad taste kept"
+headache,headache,Nervous system,headache;migraine,APPROVED,
+headaches,headache,Nervous system,headache;migraine,APPROVED,
+head ache,headache,Nervous system,headache;migraine,APPROVED,
+head aches,headache,Nervous system,headache;migraine,APPROVED,
+migraine,migraine,Nervous system,migraine,APPROVED,Often the illness being treated. Condition rule covers reviews filed under Migraine only.
+migraines,migraine,Nervous system,migraine,APPROVED,Often the illness being treated. Condition rule covers reviews filed under Migraine only.
+dizzy,dizziness,Nervous system,dizziness;vertigo,APPROVED,
+dizziness,dizziness,Nervous system,dizziness;vertigo,APPROVED,
+lightheaded,dizziness,Nervous system,dizziness;vertigo,APPROVED,
+lightheadedness,dizziness,Nervous system,dizziness;vertigo,APPROVED,
+light headed,dizziness,Nervous system,dizziness;vertigo,APPROVED,
+light-headed,dizziness,Nervous system,dizziness;vertigo,APPROVED,
+vertigo,dizziness,Nervous system,dizziness;vertigo,APPROVED,
+drowsy,drowsiness,Nervous system,sleep;narcolepsy;drowsi,APPROVED,
+drowsiness,drowsiness,Nervous system,sleep;narcolepsy;drowsi,APPROVED,
+sleepy,drowsiness,Nervous system,sleep;narcolepsy;drowsi,APPROVED,
+sleepiness,drowsiness,Nervous system,sleep;narcolepsy;drowsi,APPROVED,
+sedated,drowsiness,Nervous system,sleep;narcolepsy;drowsi,APPROVED,
+sedation,drowsiness,Nervous system,sleep;narcolepsy;drowsi,APPROVED,
+groggy,drowsiness,Nervous system,sleep;narcolepsy;drowsi,APPROVED,
+zombie,drowsiness,Nervous system,sleep;narcolepsy;drowsi,APPROVED,
+insomnia,insomnia,Nervous system,insomnia;sleep,APPROVED,
+could not sleep,insomnia,Nervous system,insomnia;sleep,APPROVED,
+cannot sleep,insomnia,Nervous system,insomnia;sleep,APPROVED,
+unable to sleep,insomnia,Nervous system,insomnia;sleep,APPROVED,
+trouble sleeping,insomnia,Nervous system,insomnia;sleep,APPROVED,
+difficulty sleeping,insomnia,Nervous system,insomnia;sleep,APPROVED,
+trouble falling asleep,insomnia,Nervous system,insomnia;sleep,APPROVED,
+trouble staying asleep,insomnia,Nervous system,insomnia;sleep,APPROVED,
+sleepless,insomnia,Nervous system,insomnia;sleep,APPROVED,
+sleeplessness,insomnia,Nervous system,insomnia;sleep,APPROVED,
+vivid dreams,vivid dreams,Nervous system,dream;nightmare,APPROVED,
+nightmares,vivid dreams,Nervous system,dream;nightmare,APPROVED,
+bad dreams,vivid dreams,Nervous system,dream;nightmare,APPROVED,
+weird dreams,vivid dreams,Nervous system,dream;nightmare,APPROVED,
+strange dreams,vivid dreams,Nervous system,dream;nightmare,APPROVED,
+tremor,tremor,Nervous system,tremor;parkinson,APPROVED,
+tremors,tremor,Nervous system,tremor;parkinson,APPROVED,
+shaky,tremor,Nervous system,tremor;parkinson,APPROVED,
+jittery,tremor,Nervous system,tremor;parkinson,APPROVED,
+jitters,tremor,Nervous system,tremor;parkinson,APPROVED,
+shakiness,tremor,Nervous system,tremor;parkinson,APPROVED,
+numbness,numbness or tingling,Nervous system,numbness;neuropath,APPROVED,
+tingling,numbness or tingling,Nervous system,numbness;neuropath,APPROVED,
+pins and needles,numbness or tingling,Nervous system,numbness;neuropath,APPROVED,
+numb,numbness or tingling,Nervous system,numbness;neuropath,APPROVED,
+memory loss,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,APPROVED,
+memory problems,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,APPROVED,
+brain fog,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,APPROVED,
+foggy,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,APPROVED,
+forgetful,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,APPROVED,
+forgetfulness,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,APPROVED,
+trouble concentrating,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,APPROVED,
+difficulty concentrating,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,APPROVED,
+cannot concentrate,memory or concentration problems,Nervous system,memory;adhd;attention;concentrat,APPROVED,
+seizure,seizure,Nervous system,seizure;epilep,APPROVED,
+seizures,seizure,Nervous system,seizure;epilep,APPROVED,
+confused,confusion,Nervous system,confusion;dementia,REJECTED,'confused' is also everyday talk ('I was confused about the dose'). | REJECTED: 'confused about the dose'; 'confusion' and 'disoriented' kept
+confusion,confusion,Nervous system,confusion;dementia,APPROVED,'confused' is also everyday talk ('I was confused about the dose').
+disoriented,confusion,Nervous system,confusion;dementia,APPROVED,'confused' is also everyday talk ('I was confused about the dose').
+fainted,fainting,Nervous system,syncope;faint,APPROVED,
+fainting,fainting,Nervous system,syncope;faint,APPROVED,
+passed out,fainting,Nervous system,syncope;faint,APPROVED,
+blacked out,fainting,Nervous system,syncope;faint,APPROVED,
+restless,restlessness,Nervous system,restless;akathisia,APPROVED,'agitated' and 'restless' can describe the illness.
+restlessness,restlessness,Nervous system,restless;akathisia,APPROVED,'agitated' and 'restless' can describe the illness.
+agitation,restlessness,Nervous system,restless;akathisia,REJECTED,'agitated' and 'restless' can describe the illness. | REJECTED: describes the illness as often as a side effect
+agitated,restlessness,Nervous system,restless;akathisia,REJECTED,'agitated' and 'restless' can describe the illness. | REJECTED: describes the illness as often as a side effect
+twitching,muscle twitching,Nervous system,twitch;spasm;tic,APPROVED,
+muscle twitches,muscle twitching,Nervous system,twitch;spasm;tic,APPROVED,
+muscle spasms,muscle twitching,Nervous system,twitch;spasm;tic,APPROVED,
+spasms,muscle twitching,Nervous system,twitch;spasm;tic,REJECTED,REJECTED: muscle spasm is also a condition; 'muscle spasms' and 'twitching' kept
+hallucinations,hallucinations,Psychiatric,hallucinat;schizophren;psychosis,APPROVED,'paranoid' is also everyday talk ('my paranoid self'). Consider dropping 'paranoid' and 'paranoia'.
+hallucinating,hallucinations,Psychiatric,hallucinat;schizophren;psychosis,APPROVED,'paranoid' is also everyday talk ('my paranoid self'). Consider dropping 'paranoid' and 'paranoia'.
+paranoid,hallucinations,Psychiatric,hallucinat;schizophren;psychosis,REJECTED,'paranoid' is also everyday talk ('my paranoid self'). Consider dropping 'paranoid' and 'paranoia'. | REJECTED: everyday word ('my paranoid self')
+paranoia,hallucinations,Psychiatric,hallucinat;schizophren;psychosis,REJECTED,'paranoid' is also everyday talk ('my paranoid self'). Consider dropping 'paranoid' and 'paranoia'. | REJECTED: everyday word
+tinnitus,tinnitus,Nervous system,tinnitus,APPROVED,
+ringing in my ears,tinnitus,Nervous system,tinnitus,APPROVED,
+ringing in the ears,tinnitus,Nervous system,tinnitus,APPROVED,
+ringing in my ear,tinnitus,Nervous system,tinnitus,APPROVED,
+anxiety,anxiety,Psychiatric,anxiety;panic,APPROVED,"Often the patient's own illness, not a side effect. Same question as depression."
+anxious,anxiety,Psychiatric,anxiety;panic,APPROVED,"Often the patient's own illness, not a side effect. Same question as depression."
+panic attack,panic attacks,Psychiatric,panic,APPROVED,Often the patient's own illness. Same question as depression.
+panic attacks,panic attacks,Psychiatric,panic,APPROVED,Often the patient's own illness. Same question as depression.
+depression,depression,Psychiatric,depress,APPROVED,"Often the patient's own illness, not a side effect. Keep, drop, or keep only when the review is about another condition?"
+depressed,depression,Psychiatric,depress,APPROVED,"Often the patient's own illness, not a side effect. Keep, drop, or keep only when the review is about another condition?"
+mood swings,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,APPROVED,
+mood swing,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,APPROVED,
+moodiness,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,APPROVED,
+moody,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,APPROVED,
+mood changes,mood swings,Psychiatric,mood;bipolar;premenstrual;pmdd,APPROVED,
+irritable,irritability,Psychiatric,irritab;anger;aggress,APPROVED,"'angry', 'anger', 'rage' also describe the patient's mood before treatment."
+irritability,irritability,Psychiatric,irritab;anger;aggress,APPROVED,"'angry', 'anger', 'rage' also describe the patient's mood before treatment."
+angry,irritability,Psychiatric,irritab;anger;aggress,REJECTED,"'angry', 'anger', 'rage' also describe the patient's mood before treatment. | REJECTED: mood before treatment as often as a side effect"
+anger,irritability,Psychiatric,irritab;anger;aggress,REJECTED,"'angry', 'anger', 'rage' also describe the patient's mood before treatment. | REJECTED: mood before treatment"
+rage,irritability,Psychiatric,irritab;anger;aggress,REJECTED,"'angry', 'anger', 'rage' also describe the patient's mood before treatment. | REJECTED: mood before treatment"
+crying,crying,Psychiatric,depress,REJECTED,Can be a symptom of the illness (depression) or ordinary words ('crying myself to sleep'). | REJECTED: ordinary words ('crying myself to sleep')
+cried,crying,Psychiatric,depress,REJECTED,Can be a symptom of the illness (depression) or ordinary words ('crying myself to sleep'). | REJECTED: ordinary words
+crying spells,crying,Psychiatric,depress,REJECTED,Can be a symptom of the illness (depression) or ordinary words ('crying myself to sleep'). | REJECTED: symptom of the illness
+tearful,crying,Psychiatric,depress,REJECTED,Can be a symptom of the illness (depression) or ordinary words ('crying myself to sleep'). | REJECTED: symptom of the illness
+suicidal,suicidal thoughts,Psychiatric,suicid;depress,APPROVED,"Serious ADR for some drugs, but also appears when patients describe their illness before treatment."
+suicidal thoughts,suicidal thoughts,Psychiatric,suicid;depress,APPROVED,"Serious ADR for some drugs, but also appears when patients describe their illness before treatment."
+suicide,suicidal thoughts,Psychiatric,suicid;depress,REJECTED,"Serious ADR for some drugs, but also appears when patients describe their illness before treatment. | REJECTED: appears in 'suicide hotline' etc.; 'suicidal' and 'suicidal thoughts' kept"
+low libido,low libido,Psychiatric,libido;sexual,APPROVED,
+loss of libido,low libido,Psychiatric,libido;sexual,APPROVED,
+decreased libido,low libido,Psychiatric,libido;sexual,APPROVED,
+low sex drive,low libido,Psychiatric,libido;sexual,APPROVED,
+no sex drive,low libido,Psychiatric,libido;sexual,APPROVED,
+loss of sex drive,low libido,Psychiatric,libido;sexual,APPROVED,
+decreased sex drive,low libido,Psychiatric,libido;sexual,APPROVED,
+lower sex drive,low libido,Psychiatric,libido;sexual,APPROVED,
+lost my sex drive,low libido,Psychiatric,libido;sexual,APPROVED,
+erectile dysfunction,sexual dysfunction,Reproductive and hormonal,sexual;erectile,APPROVED,
+delayed orgasm,sexual dysfunction,Reproductive and hormonal,sexual;erectile,APPROVED,
+anorgasmia,sexual dysfunction,Reproductive and hormonal,sexual;erectile,APPROVED,
+unable to orgasm,sexual dysfunction,Reproductive and hormonal,sexual;erectile,APPROVED,
+cannot orgasm,sexual dysfunction,Reproductive and hormonal,sexual;erectile,APPROVED,
+sexual side effects,sexual dysfunction,Reproductive and hormonal,sexual;erectile,APPROVED,
+spotting,spotting,Reproductive and hormonal,spotting,APPROVED,
+irregular periods,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,APPROVED,'no period' can also be the intended result of birth control.
+irregular period,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,APPROVED,'no period' can also be the intended result of birth control.
+missed period,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,APPROVED,'no period' can also be the intended result of birth control.
+missed periods,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,APPROVED,'no period' can also be the intended result of birth control.
+missed my period,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,APPROVED,'no period' can also be the intended result of birth control.
+no period,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,APPROVED,'no period' can also be the intended result of birth control.
+periods stopped,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,APPROVED,'no period' can also be the intended result of birth control.
+stopped having periods,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,APPROVED,'no period' can also be the intended result of birth control.
+amenorrhea,irregular periods,Reproductive and hormonal,menstrua;period;amenorrhea;menorrhagia,APPROVED,'no period' can also be the intended result of birth control.
+heavy bleeding,heavy bleeding,Reproductive and hormonal,menorrhagia;heavy;bleeding,APPROVED,
+heavy periods,heavy bleeding,Reproductive and hormonal,menorrhagia;heavy;bleeding,APPROVED,
+heavy period,heavy bleeding,Reproductive and hormonal,menorrhagia;heavy;bleeding,APPROVED,
+bleeding heavily,heavy bleeding,Reproductive and hormonal,menorrhagia;heavy;bleeding,APPROVED,
+breakthrough bleeding,breakthrough bleeding,Reproductive and hormonal,bleeding,APPROVED,
+bleeding for weeks,prolonged bleeding,Reproductive and hormonal,bleeding,APPROVED,
+bleeding for months,prolonged bleeding,Reproductive and hormonal,bleeding,APPROVED,
+constant bleeding,prolonged bleeding,Reproductive and hormonal,bleeding,APPROVED,
+continuous bleeding,prolonged bleeding,Reproductive and hormonal,bleeding,APPROVED,
+bleeding non stop,prolonged bleeding,Reproductive and hormonal,bleeding,APPROVED,
+bleeding nonstop,prolonged bleeding,Reproductive and hormonal,bleeding,APPROVED,
+bleeding all the time,prolonged bleeding,Reproductive and hormonal,bleeding,APPROVED,
+cramps,cramps,Reproductive and hormonal,cramp;dysmenorrhea;menstrua,APPROVED,"For birth control, period cramps are often described as the problem being solved, not a side effect."
+cramping,cramps,Reproductive and hormonal,cramp;dysmenorrhea;menstrua,APPROVED,"For birth control, period cramps are often described as the problem being solved, not a side effect."
+cramp,cramps,Reproductive and hormonal,cramp;dysmenorrhea;menstrua,APPROVED,"For birth control, period cramps are often described as the problem being solved, not a side effect."
+breast tenderness,breast tenderness,Reproductive and hormonal,breast,APPROVED,
+sore breasts,breast tenderness,Reproductive and hormonal,breast,APPROVED,
+breast pain,breast tenderness,Reproductive and hormonal,breast,APPROVED,
+tender breasts,breast tenderness,Reproductive and hormonal,breast,APPROVED,
+breast soreness,breast tenderness,Reproductive and hormonal,breast,APPROVED,
+vaginal dryness,vaginal dryness,Reproductive and hormonal,vaginal;menopaus,APPROVED,
+yeast infection,yeast infection,Reproductive and hormonal,yeast;vaginal;candid;vaginitis,APPROVED,
+yeast infections,yeast infection,Reproductive and hormonal,yeast;vaginal;candid;vaginitis,APPROVED,
+thrush,yeast infection,Reproductive and hormonal,yeast;vaginal;candid;vaginitis,APPROVED,
+hot flashes,hot flashes,Reproductive and hormonal,hot flash;menopaus,APPROVED,
+hot flushes,hot flashes,Reproductive and hormonal,hot flash;menopaus,APPROVED,
+hot flash,hot flashes,Reproductive and hormonal,hot flash;menopaus,APPROVED,
+flushing,hot flashes,Reproductive and hormonal,hot flash;menopaus,APPROVED,
+night sweats,night sweats,Reproductive and hormonal,menopaus;hyperhidrosis,APPROVED,
+weight gain,weight gain,Metabolic,weight;obesity,APPROVED,
+gained weight,weight gain,Metabolic,weight;obesity,APPROVED,
+gaining weight,weight gain,Metabolic,weight;obesity,APPROVED,
+put on weight,weight gain,Metabolic,weight;obesity,APPROVED,
+put on pounds,weight gain,Metabolic,weight;obesity,APPROVED,
+gained a lot of weight,weight gain,Metabolic,weight;obesity,APPROVED,
+gained <num> pounds,weight gain,Metabolic,weight;obesity,APPROVED,
+gained <num> lbs,weight gain,Metabolic,weight;obesity,APPROVED,
+gained <num> kg,weight gain,Metabolic,weight;obesity,APPROVED,
+frequent urination,frequent urination,Metabolic,urin;bladder,APPROVED,
+urinating frequently,frequent urination,Metabolic,urin;bladder,APPROVED,
+urinate more often,frequent urination,Metabolic,urin;bladder,APPROVED,
+urinating more,frequent urination,Metabolic,urin;bladder,APPROVED,
+peeing a lot,frequent urination,Metabolic,urin;bladder,APPROVED,
+urinary frequency,frequent urination,Metabolic,urin;bladder,APPROVED,
+excessive urination,frequent urination,Metabolic,urin;bladder,APPROVED,
+increased thirst,increased thirst,Metabolic,thirst;diabet,APPROVED,
+excessive thirst,increased thirst,Metabolic,thirst;diabet,APPROVED,
+thirsty all the time,increased thirst,Metabolic,thirst;diabet,APPROVED,
+acne,acne,Skin,acne,APPROVED,
+breakouts,acne,Skin,acne,APPROVED,
+breakout,acne,Skin,acne,APPROVED,
+pimples,acne,Skin,acne,APPROVED,
+zits,acne,Skin,acne,APPROVED,
+hair loss,hair loss,Skin,hair;alopecia,APPROVED,
+hair falling out,hair loss,Skin,hair;alopecia,APPROVED,
+losing hair,hair loss,Skin,hair;alopecia,APPROVED,
+losing my hair,hair loss,Skin,hair;alopecia,APPROVED,
+hair thinning,hair loss,Skin,hair;alopecia,APPROVED,
+thinning hair,hair loss,Skin,hair;alopecia,APPROVED,
+balding,hair loss,Skin,hair;alopecia,APPROVED,
+rash,rash,Skin,rash;dermatitis;eczema,APPROVED,
+rashes,rash,Skin,rash;dermatitis;eczema,APPROVED,
+hives,hives,Skin,hives;urticaria,APPROVED,Often the illness being treated (urticaria).
+itching,itching,Skin,itch;pruritus,APPROVED,
+itchy,itching,Skin,itch;pruritus,APPROVED,
+itch,itching,Skin,itch;pruritus,APPROVED,
+dry skin,dry skin,Skin,dry skin;eczema,APPROVED,
+sun sensitivity,sun sensitivity,Skin,sun,APPROVED,
+sensitive to the sun,sun sensitivity,Skin,sun,APPROVED,
+photosensitivity,sun sensitivity,Skin,sun,APPROVED,
+sun burn easily,sun sensitivity,Skin,sun,APPROVED,
+burn easily in the sun,sun sensitivity,Skin,sun,APPROVED,
+sweating,sweating,Skin,sweat;hyperhidrosis,APPROVED,
+sweats,sweating,Skin,sweat;hyperhidrosis,APPROVED,
+sweaty,sweating,Skin,sweat;hyperhidrosis,APPROVED,
+excessive sweating,sweating,Skin,sweat;hyperhidrosis,APPROVED,
+bruise,bruising,Skin,bruis,APPROVED,
+bruises,bruising,Skin,bruis,APPROVED,
+bruising,bruising,Skin,bruis,APPROVED,
+bruised easily,bruising,Skin,bruis,APPROVED,
+swelling,swelling,Cardiovascular,swelling;edema,APPROVED,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+swollen,swelling,Cardiovascular,swelling;edema,REJECTED,"'swollen' and 'puffy' are broad (swollen glands, swollen gums). | REJECTED: too broad (swollen glands, gums)"
+edema,swelling,Cardiovascular,swelling;edema,APPROVED,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+puffy,swelling,Cardiovascular,swelling;edema,REJECTED,"'swollen' and 'puffy' are broad (swollen glands, swollen gums). | REJECTED: too broad"
+water retention,swelling,Cardiovascular,swelling;edema,APPROVED,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+swollen ankles,swelling,Cardiovascular,swelling;edema,APPROVED,"'swollen' and 'puffy' are broad (swollen glands, swollen gums)."
+palpitations,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,APPROVED,
+heart palpitations,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,APPROVED,
+racing heart,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,APPROVED,
+heart racing,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,APPROVED,
+rapid heartbeat,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,APPROVED,
+fast heartbeat,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,APPROVED,
+heart pounding,palpitations,Cardiovascular,palpitation;tachycardia;arrhythmia,APPROVED,
+chest pain,chest pain,Cardiovascular,chest;angina,APPROVED,
+chest tightness,chest pain,Cardiovascular,chest;angina,APPROVED,
+high blood pressure,high blood pressure,Cardiovascular,blood pressure;hypertension,APPROVED,
+increased blood pressure,high blood pressure,Cardiovascular,blood pressure;hypertension,APPROVED,
+raised blood pressure,high blood pressure,Cardiovascular,blood pressure;hypertension,APPROVED,
+hypertension,high blood pressure,Cardiovascular,blood pressure;hypertension,APPROVED,
+low blood pressure,low blood pressure,Cardiovascular,blood pressure;hypotension,APPROVED,
+hypotension,low blood pressure,Cardiovascular,blood pressure;hypotension,APPROVED,
+blood clot,blood clots,Cardiovascular,clot;thrombo;embol,APPROVED,
+blood clots,blood clots,Cardiovascular,clot;thrombo;embol,APPROVED,
+dvt,blood clots,Cardiovascular,clot;thrombo;embol,APPROVED,
+thrombosis,blood clots,Cardiovascular,clot;thrombo;embol,APPROVED,
+muscle pain,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,APPROVED,
+muscle aches,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,APPROVED,
+muscle aching,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,APPROVED,
+myalgia,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,APPROVED,
+sore muscles,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,APPROVED,
+body aches,muscle pain,Musculoskeletal,muscle;fibromyalgia;myalgia,APPROVED,
+joint pain,joint pain,Musculoskeletal,joint;arthritis,APPROVED,
+joint pains,joint pain,Musculoskeletal,joint;arthritis,APPROVED,
+achy joints,joint pain,Musculoskeletal,joint;arthritis,APPROVED,
+aching joints,joint pain,Musculoskeletal,joint;arthritis,APPROVED,
+back pain,back pain,Musculoskeletal,back pain,REJECTED,Often the illness being treated. | REJECTED: mostly the illness being treated
+weakness,weakness,Musculoskeletal,weakness,APPROVED,
+muscle weakness,weakness,Musculoskeletal,weakness,APPROVED,
+fatigue,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+fatigued,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+tiredness,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+exhausted,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+exhaustion,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+lethargic,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+lethargy,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+no energy,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+lack of energy,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+low energy,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+so tired,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+very tired,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+always tired,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+tired all the time,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+feel tired,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+felt tired,fatigue,General,fatigue;tired;narcolepsy,APPROVED,"Often a symptom of the illness (depression, thyroid, cancer) as well as a side effect."
+fever,fever or chills,General,fever;flu;influenza;cold,REJECTED,"Often the illness (flu, infection). | REJECTED: mostly the illness (flu, infection)"
+chills,fever or chills,General,fever;flu;influenza;cold,APPROVED,"Often the illness (flu, infection)."
+flu like symptoms,fever or chills,General,fever;flu;influenza;cold,APPROVED,"Often the illness (flu, infection)."
+flu-like symptoms,fever or chills,General,fever;flu;influenza;cold,APPROVED,"Often the illness (flu, infection)."
+injection site reaction,injection site reaction,General,injection,APPROVED,
+injection site pain,injection site reaction,General,injection,APPROVED,
+injection site reactions,injection site reaction,General,injection,APPROVED,
+site reaction,injection site reaction,General,injection,APPROVED,
+withdrawal symptoms,withdrawal symptoms,General,withdrawal;opioid;dependence;alcohol;smoking;addiction,APPROVED,Can mean the illness (opioid or alcohol withdrawal) rather than a side effect of the drug.
+withdrawals,withdrawal symptoms,General,withdrawal;opioid;dependence;alcohol;smoking;addiction,REJECTED,Can mean the illness (opioid or alcohol withdrawal) rather than a side effect of the drug. | REJECTED: ambiguous; 'withdrawal symptoms' kept
+teeth grinding,teeth grinding,General,bruxism,APPROVED,
+grinding my teeth,teeth grinding,General,bruxism,APPROVED,
+clenching my jaw,teeth grinding,General,bruxism,APPROVED,
+allergic reaction,allergic reaction,General,allerg,APPROVED,
+allergic reactions,allergic reaction,General,allerg,APPROVED,
+blurred vision,blurred vision,Eye,vision;glaucoma,APPROVED,
+blurry vision,blurred vision,Eye,vision;glaucoma,APPROVED,
+vision problems,blurred vision,Eye,vision;glaucoma,APPROVED,
+double vision,blurred vision,Eye,vision;glaucoma,APPROVED,
+dry eyes,dry eyes,Eye,dry eye,APPROVED,
+dry eye,dry eyes,Eye,dry eye,APPROVED,
+cough,cough,Respiratory,cough;bronchitis;cold;asthma,REJECTED,"Very often the illness being treated (cold, bronchitis) or a plain symptom. | REJECTED: mostly the illness being treated"
+coughing,cough,Respiratory,cough;bronchitis;cold;asthma,REJECTED,"Very often the illness being treated (cold, bronchitis) or a plain symptom. | REJECTED: mostly the illness being treated"
+shortness of breath,shortness of breath,Respiratory,asthma;copd;breath,APPROVED,
+short of breath,shortness of breath,Respiratory,asthma;copd;breath,APPROVED,
+difficulty breathing,shortness of breath,Respiratory,asthma;copd;breath,APPROVED,
+trouble breathing,shortness of breath,Respiratory,asthma;copd;breath,APPROVED,
+dry lips,dry lips,Skin,dry lips;chapped lips,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+chapped lips,dry lips,Skin,dry lips;chapped lips,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+sore throat,sore throat,Respiratory,throat;strep;pharyng;tonsil;cold;flu;sinus;bronchitis;infection,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+stuffy nose,nasal congestion,Respiratory,nose;nasal;cold;flu;allerg;rhinitis;sinus;congestion,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+nasal congestion,nasal congestion,Respiratory,nose;nasal;cold;flu;allerg;rhinitis;sinus;congestion,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+stomach upset,stomach pain,Gastrointestinal,stomach;abdominal;abdomen;ibs;gerd,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+stomach discomfort,stomach pain,Gastrointestinal,stomach;abdominal;abdomen;ibs;gerd,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+yawning,yawning,Nervous system,narcolepsy;sleep,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+dehydration,dehydration,Metabolic,dehydration;diarrhea,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+nervousness,anxiety,Psychiatric,anxiety;panic;nervous,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+brain zaps,brain zaps,Nervous system,brain zaps,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+nose bleeds,nosebleed,Respiratory,nose;nasal;bleed,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+nosebleeds,nosebleed,Respiratory,nose;nasal;bleed,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+nosebleed,nosebleed,Respiratory,nose;nasal;bleed,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+shaking,tremor,Nervous system,tremor;parkinson,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+shakes,tremor,Nervous system,tremor;parkinson,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+ringing in ears,tinnitus,Nervous system,tinnitus,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+racing thoughts,racing thoughts,Psychiatric,bipolar;mania;anxiety;ocd;panic;obsessive,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+low appetite,loss of appetite,Gastrointestinal,appetite;anorexia,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+dark urine,dark urine,Renal,urine;urinary;kidney;liver;hepat,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+fogginess,memory or concentration problems,Nervous system,adhd;dementia;alzheimer;memory;brain fog,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+jaw pain,jaw pain,Musculoskeletal,jaw;tmj;temporomandibular,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"
+burning sensation,burning sensation,Skin,yeast;vagin;uti;urinary;bladder;herpes;zoster;neuralgia;neuropathy;fibromyalgia;burn;cold sore;shingles;heartburn;gerd;hemorrhoid,APPROVED,"v2 (D43): mined from TRAINING reviews only, >=3 patient lists; not from the gold set"

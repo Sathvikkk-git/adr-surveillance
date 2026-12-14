@@ -1,0 +1,36 @@
+{
+  "rows_total": 215063,
+  "splits": {
+    "test": {
+      "rows": 53766,
+      "condition_changed_by_fixes_or_html": 5358,
+      "condition_missing_filled_unknown": 295,
+      "condition_unknown_total": 652,
+      "ve_fallback_fired": 14,
+      "empty_review_clean": 2,
+      "rows_with_dose_mention": 9981,
+      "dates_unparsed": 0,
+      "raw_rows": 53766
+    },
+    "train": {
+      "rows": 161297,
+      "condition_changed_by_fixes_or_html": 16398,
+      "condition_missing_filled_unknown": 899,
+      "condition_unknown_total": 2063,
+      "ve_fallback_fired": 28,
+      "empty_review_clean": 2,
+      "rows_with_dose_mention": 29602,
+      "dates_unparsed": 0,
+      "raw_rows": 161297
+    }
+  },
+  "text_groups": {
+    "distinct_texts": 128478,
+    "canonical_rows_all_data": 128478,
+    "canonical_rows_train": 112329,
+    "canonical_rows_test": 48280,
+    "test_rows_text_in_train": 32216,
+    "unseen_text_test_rows": 21550,
+    "unseen_text_test_rows_canonical": 16149
+  }
+}
